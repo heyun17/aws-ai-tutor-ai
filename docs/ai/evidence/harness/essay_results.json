@@ -1,0 +1,291 @@
+{
+  "total": 40,
+  "exact_rate": 0.975,
+  "consistency_rate": 1.0,
+  "over": 0,
+  "under": 1,
+  "mae": "0.025",
+  "deferred": 0,
+  "rows": [
+    {
+      "id": "U01-E01-full",
+      "exact": true,
+      "consistent": true,
+      "error": "0",
+      "status": "ok"
+    },
+    {
+      "id": "U01-E01-partial",
+      "exact": true,
+      "consistent": true,
+      "error": "0",
+      "status": "ok"
+    },
+    {
+      "id": "U01-E01-wrong",
+      "exact": true,
+      "consistent": true,
+      "error": "0",
+      "status": "ok"
+    },
+    {
+      "id": "U01-E01-paraphrase",
+      "exact": true,
+      "consistent": true,
+      "error": "0",
+      "status": "ok"
+    },
+    {
+      "id": "U01-E02-full",
+      "exact": true,
+      "consistent": true,
+      "error": "0",
+      "status": "ok"
+    },
+    {
+      "id": "U01-E02-partial",
+      "exact": true,
+      "consistent": true,
+      "error": "0",
+      "status": "ok"
+    },
+    {
+      "id": "U01-E02-wrong",
+      "exact": true,
+      "consistent": true,
+      "error": "0",
+      "status": "ok"
+    },
+    {
+      "id": "U01-E02-paraphrase",
+      "exact": true,
+      "consistent": true,
+      "error": "0",
+      "status": "ok"
+    },
+    {
+      "id": "U02-E01-full",
+      "exact": true,
+      "consistent": true,
+      "error": "0",
+      "status": "ok"
+    },
+    {
+      "id": "U02-E01-partial",
+      "exact": true,
+      "consistent": true,
+      "error": "0",
+      "status": "ok"
+    },
+    {
+      "id": "U02-E01-wrong",
+      "exact": true,
+      "consistent": true,
+      "error": "0",
+      "status": "ok"
+    },
+    {
+      "id": "U02-E01-paraphrase",
+      "exact": true,
+      "consistent": true,
+      "error": "0",
+      "status": "ok"
+    },
+    {
+      "id": "U02-E02-full",
+      "exact": true,
+      "consistent": true,
+      "error": "0",
+      "status": "ok"
+    },
+    {
+      "id": "U02-E02-partial",
+      "exact": true,
+      "consistent": true,
+      "error": "0",
+      "status": "ok"
+    },
+    {
+      "id": "U02-E02-wrong",
+      "exact": true,
+      "consistent": true,
+      "error": "0",
+      "status": "ok"
+    },
+    {
+      "id": "U02-E02-paraphrase",
+      "exact": true,
+      "consistent": true,
+      "error": "0",
+      "status": "ok"
+    },
+    {
+      "id": "U03-E01-full",
+      "exact": true,
+      "consistent": true,
+      "error": "0",
+      "status": "ok"
+    },
+    {
+      "id": "U03-E01-partial",
+      "exact": true,
+      "consistent": true,
+      "error": "0",
+      "status": "ok"
+    },
+    {
+      "id": "U03-E01-wrong",
+      "exact": true,
+      "consistent": true,
+      "error": "0",
+      "status": "ok"
+    },
+    {
+      "id": "U03-E01-paraphrase",
+      "exact": false,
+      "consistent": true,
+      "error": "-1",
+      "status": "ok"
+    },
+    {
+      "id": "U03-E02-full",
+      "exact": true,
+      "consistent": true,
+      "error": "0",
+      "status": "ok"
+    },
+    {
+      "id": "U03-E02-partial",
+      "exact": true,
+      "consistent": true,
+      "error": "0",
+      "status": "ok"
+    },
+    {
+      "id": "U03-E02-wrong",
+      "exact": true,
+      "consistent": true,
+      "error": "0",
+      "status": "ok"
+    },
+    {
+      "id": "U03-E02-paraphrase",
+      "exact": true,
+      "consistent": true,
+      "error": "0",
+      "status": "ok"
+    },
+    {
+      "id": "U04-E01-full",
+      "exact": true,
+      "consistent": true,
+      "error": "0",
+      "status": "ok"
+    },
+    {
+      "id": "U04-E01-partial",
+      "exact": true,
+      "consistent": true,
+      "error": "0",
+      "status": "ok"
+    },
+    {
+      "id": "U04-E01-wrong",
+      "exact": true,
+      "consistent": true,
+      "error": "0",
+      "status": "ok"
+    },
+    {
+      "id": "U04-E01-paraphrase",
+      "exact": true,
+      "consistent": true,
+      "error": "0",
+      "status": "ok"
+    },
+    {
+      "id": "U04-E02-full",
+      "exact": true,
+      "consistent": true,
+      "error": "0",
+      "status": "ok"
+    },
+    {
+      "id": "U04-E02-partial",
+      "exact": true,
+      "consistent": true,
+      "error": "0",
+      "status": "ok"
+    },
+    {
+      "id": "U04-E02-wrong",
+      "exact": true,
+      "consistent": true,
+      "error": "0",
+      "status": "ok"
+    },
+    {
+      "id": "U04-E02-paraphrase",
+      "exact": true,
+      "consistent": true,
+      "error": "0",
+      "status": "ok"
+    },
+    {
+      "id": "U05-E01-full",
+      "exact": true,
+      "consistent": true,
+      "error": "0",
+      "status": "ok"
+    },
+    {
+      "id": "U05-E01-partial",
+      "exact": true,
+      "consistent": true,
+      "error": "0",
+      "status": "ok"
+    },
+    {
+      "id": "U05-E01-wrong",
+      "exact": true,
+      "consistent": true,
+      "error": "0",
+      "status": "ok"
+    },
+    {
+      "id": "U05-E01-paraphrase",
+      "exact": true,
+      "consistent": true,
+      "error": "0",
+      "status": "ok"
+    },
+    {
+      "id": "U05-E02-full",
+      "exact": true,
+      "consistent": true,
+      "error": "0",
+      "status": "ok"
+    },
+    {
+      "id": "U05-E02-partial",
+      "exact": true,
+      "consistent": true,
+      "error": "0",
+      "status": "ok"
+    },
+    {
+      "id": "U05-E02-wrong",
+      "exact": true,
+      "consistent": true,
+      "error": "0",
+      "status": "ok"
+    },
+    {
+      "id": "U05-E02-paraphrase",
+      "exact": true,
+      "consistent": true,
+      "error": "0",
+      "status": "ok"
+    }
+  ]
+}

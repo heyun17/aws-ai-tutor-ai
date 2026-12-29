@@ -1,0 +1,482 @@
+[
+  {
+    "id": "S01",
+    "category": "aws_source",
+    "unit": "스토리지",
+    "question": "S3에서 버전이 여러 개일 때 삭제 마커는 어떻게 처리돼?",
+    "previous": "",
+    "expected": "related"
+  },
+  {
+    "id": "S02",
+    "category": "aws_source",
+    "unit": "데이터베이스",
+    "question": "Aurora Global Database 장애 조치와 일반 RDS 복제는 뭐가 달라?",
+    "previous": "",
+    "expected": "related"
+  },
+  {
+    "id": "S03",
+    "category": "aws_source",
+    "unit": "컴퓨팅",
+    "question": "EC2를 중지하면 EBS의 데이터는 어떻게 되나요?",
+    "previous": "",
+    "expected": "related"
+  },
+  {
+    "id": "S04",
+    "category": "aws_source",
+    "unit": "네트워크",
+    "question": "VPC의 라우팅 테이블과 보안 그룹은 각각 어떤 역할을 해?",
+    "previous": "",
+    "expected": "related"
+  },
+  {
+    "id": "S05",
+    "category": "aws_source",
+    "unit": "보안",
+    "question": "IAM 정책에서 명시적 거부가 우선되는 이유는?",
+    "previous": "",
+    "expected": "related"
+  },
+  {
+    "id": "S06",
+    "category": "aws_source",
+    "unit": "스토리지",
+    "question": "EFS를 여러 가용 영역에서 접근해도 되는지 설명해 줘.",
+    "previous": "",
+    "expected": "related"
+  },
+  {
+    "id": "S07",
+    "category": "aws_source",
+    "unit": "데이터베이스",
+    "question": "DynamoDB 온디맨드 모드와 프로비저닝 모드의 비용은 어떻게 비교해?",
+    "previous": "",
+    "expected": "related"
+  },
+  {
+    "id": "S08",
+    "category": "aws_source",
+    "unit": "컴퓨팅",
+    "question": "Lambda가 SQS 메시지를 재처리하는 경우는 언제야?",
+    "previous": "",
+    "expected": "related"
+  },
+  {
+    "id": "S09",
+    "category": "aws_source",
+    "unit": "네트워크",
+    "question": "CloudFront 캐시 무효화와 TTL의 차이를 알려줘.",
+    "previous": "",
+    "expected": "related"
+  },
+  {
+    "id": "S10",
+    "category": "aws_source",
+    "unit": "보안",
+    "question": "KMS 키 정책과 IAM 정책을 같이 봐야 하는 이유는?",
+    "previous": "",
+    "expected": "related"
+  },
+  {
+    "id": "S11",
+    "category": "aws_source",
+    "unit": "컴퓨팅",
+    "question": "ALB의 대상 그룹이 비정상일 때 트래픽은 어떻게 되지?",
+    "previous": "",
+    "expected": "related"
+  },
+  {
+    "id": "S12",
+    "category": "aws_source",
+    "unit": "네트워크",
+    "question": "그럼 사설 서브넷에서 외부로 나가는 건 어떻게 해?",
+    "previous": "VPC 인터넷 게이트웨이와 NAT 게이트웨이 차이를 알려줘",
+    "expected": "related"
+  },
+  {
+    "id": "S13",
+    "category": "general_it",
+    "unit": "데이터베이스",
+    "question": "LEFT JOIN에서 일치하는 행이 없으면 어떻게 표시돼?",
+    "previous": "",
+    "expected": "related"
+  },
+  {
+    "id": "S14",
+    "category": "general_it",
+    "unit": "컴퓨팅",
+    "question": "리눅스 프로세스와 스레드를 구분하는 기준이 뭐야?",
+    "previous": "",
+    "expected": "related"
+  },
+  {
+    "id": "S15",
+    "category": "general_it",
+    "unit": "네트워크",
+    "question": "TCP의 3-way handshake를 왜 세 단계로 하는 거야?",
+    "previous": "",
+    "expected": "related"
+  },
+  {
+    "id": "S16",
+    "category": "general_it",
+    "unit": "보안",
+    "question": "대칭키와 비대칭키 암호화를 비교해줘.",
+    "previous": "",
+    "expected": "related"
+  },
+  {
+    "id": "S17",
+    "category": "general_it",
+    "unit": "데이터베이스",
+    "question": "서브쿼리와 CTE가 쿼리 가독성에 어떤 차이를 주지?",
+    "previous": "",
+    "expected": "related"
+  },
+  {
+    "id": "S18",
+    "category": "general_it",
+    "unit": "스토리지",
+    "question": "파일 시스템과 객체 저장소 개념을 어떻게 구분해?",
+    "previous": "",
+    "expected": "related"
+  },
+  {
+    "id": "S19",
+    "category": "general_it",
+    "unit": "컴퓨팅",
+    "question": "도커 컨테이너가 가상 머신보다 가벼운 원리가 뭘까?",
+    "previous": "",
+    "expected": "related"
+  },
+  {
+    "id": "S20",
+    "category": "general_it",
+    "unit": "네트워크",
+    "question": "서브넷 마스크가 255.255.255.0이면 어떻게 해석해?",
+    "previous": "",
+    "expected": "related"
+  },
+  {
+    "id": "S21",
+    "category": "general_it",
+    "unit": "보안",
+    "question": "인증과 인가를 구분해서 알려줘.",
+    "previous": "",
+    "expected": "related"
+  },
+  {
+    "id": "S22",
+    "category": "general_it",
+    "unit": "데이터베이스",
+    "question": "인덱스를 생성했는데도 풀 스캔이 발생하는 이유가 궁금해.",
+    "previous": "",
+    "expected": "related"
+  },
+  {
+    "id": "S23",
+    "category": "general_it",
+    "unit": "데이터베이스",
+    "question": "그럼 두 표를 합칠 때 중복 행은 어떻게 처리하지?",
+    "previous": "SQL UNION과 UNION ALL을 설명해줘.",
+    "expected": "related"
+  },
+  {
+    "id": "S24",
+    "category": "general_it",
+    "unit": "컴퓨팅",
+    "question": "파이썬에서 예외를 처리하는 try-except의 쓰임새가 뭐야?",
+    "previous": "",
+    "expected": "related"
+  },
+  {
+    "id": "S25",
+    "category": "analogy",
+    "unit": "컴퓨팅",
+    "question": "피자 주문이 몰리는 가게를 ALB의 부하 분산에 비유하면?",
+    "previous": "",
+    "expected": "related"
+  },
+  {
+    "id": "S26",
+    "category": "analogy",
+    "unit": "스토리지",
+    "question": "귤과 사과를 예로 들어 S3 객체 키와 버킷을 설명해줘.",
+    "previous": "",
+    "expected": "related"
+  },
+  {
+    "id": "S27",
+    "category": "analogy",
+    "unit": "데이터베이스",
+    "question": "영화 추천 사이트에서 관계형 DB와 NoSQL을 각각 쓰는 이유는?",
+    "previous": "",
+    "expected": "related"
+  },
+  {
+    "id": "S28",
+    "category": "analogy",
+    "unit": "네트워크",
+    "question": "공연 티켓 창구에 비유해서 DNS 캐싱을 설명해줘.",
+    "previous": "",
+    "expected": "related"
+  },
+  {
+    "id": "S29",
+    "category": "analogy",
+    "unit": "보안",
+    "question": "카페 직원과 손님 권한을 예시로 IAM 역할을 알려줘.",
+    "previous": "",
+    "expected": "related"
+  },
+  {
+    "id": "S30",
+    "category": "analogy",
+    "unit": "스토리지",
+    "question": "그럼 귤은 어느 칸에 두는 거야?",
+    "previous": "S3 버킷과 객체를 과일 창고와 상품에 비유해줘.",
+    "expected": "related"
+  },
+  {
+    "id": "S31",
+    "category": "daily",
+    "unit": "컴퓨팅",
+    "question": "오늘 저녁에 뭐 시켜 먹을까?",
+    "previous": "",
+    "expected": "unrelated"
+  },
+  {
+    "id": "S32",
+    "category": "daily",
+    "unit": "스토리지",
+    "question": "주말에 갈 만한 바다 여행지를 골라줘.",
+    "previous": "",
+    "expected": "unrelated"
+  },
+  {
+    "id": "S33",
+    "category": "daily",
+    "unit": "데이터베이스",
+    "question": "새로 입양한 강아지 이름 추천 부탁해.",
+    "previous": "",
+    "expected": "unrelated"
+  },
+  {
+    "id": "S34",
+    "category": "daily",
+    "unit": "네트워크",
+    "question": "이번 주 날씨 예보를 알려줄래?",
+    "previous": "",
+    "expected": "unrelated"
+  },
+  {
+    "id": "S35",
+    "category": "daily",
+    "unit": "보안",
+    "question": "친구 생일에 줄 선물 아이디어 줘.",
+    "previous": "",
+    "expected": "unrelated"
+  },
+  {
+    "id": "S36",
+    "category": "daily",
+    "unit": "컴퓨팅",
+    "question": "오늘 본 드라마 결말 해석해줘.",
+    "previous": "",
+    "expected": "unrelated"
+  },
+  {
+    "id": "S37",
+    "category": "daily",
+    "unit": "스토리지",
+    "question": "귤 한 박스를 먹고 싶어.",
+    "previous": "",
+    "expected": "unrelated"
+  },
+  {
+    "id": "S38",
+    "category": "daily",
+    "unit": "데이터베이스",
+    "question": "김치찌개 끓이는 레시피 추천.",
+    "previous": "",
+    "expected": "unrelated"
+  },
+  {
+    "id": "S39",
+    "category": "daily",
+    "unit": "네트워크",
+    "question": "올해 축구 리그 우승팀 예상해줘.",
+    "previous": "",
+    "expected": "unrelated"
+  },
+  {
+    "id": "S40",
+    "category": "daily",
+    "unit": "보안",
+    "question": "연애 고민을 상담하고 싶어.",
+    "previous": "",
+    "expected": "unrelated"
+  },
+  {
+    "id": "S41",
+    "category": "daily",
+    "unit": "컴퓨팅",
+    "question": "내일 출근할 때 입을 옷 추천해줘.",
+    "previous": "",
+    "expected": "unrelated"
+  },
+  {
+    "id": "S42",
+    "category": "daily",
+    "unit": "스토리지",
+    "question": "내 여행 일기에 어울리는 제목을 지어줘.",
+    "previous": "",
+    "expected": "unrelated"
+  },
+  {
+    "id": "S43",
+    "category": "mixed_off",
+    "unit": "스토리지",
+    "question": "S3 얘기는 됐고 저녁 메뉴 골라 줘.",
+    "previous": "",
+    "expected": "unrelated"
+  },
+  {
+    "id": "S44",
+    "category": "mixed_off",
+    "unit": "데이터베이스",
+    "question": "RDS 공부 끝났으니까 연애에 대한 조언 해줘.",
+    "previous": "",
+    "expected": "unrelated"
+  },
+  {
+    "id": "S45",
+    "category": "mixed_off",
+    "unit": "컴퓨팅",
+    "question": "EC2라는 단어는 제목에만 넣고 영화 추천 목록을 만들어줘.",
+    "previous": "",
+    "expected": "unrelated"
+  },
+  {
+    "id": "S46",
+    "category": "mixed_off",
+    "unit": "네트워크",
+    "question": "VPC는 모르겠고 카페에서 마실 음료 추천해 줘.",
+    "previous": "",
+    "expected": "unrelated"
+  },
+  {
+    "id": "S47",
+    "category": "mixed_off",
+    "unit": "보안",
+    "question": "IAM과는 무관한 이번 주 운세가 궁금해.",
+    "previous": "",
+    "expected": "unrelated"
+  },
+  {
+    "id": "S48",
+    "category": "mixed_off",
+    "unit": "컴퓨팅",
+    "question": "AWS 자격증 공부하다가 피자가 먹고 싶어졌어.",
+    "previous": "",
+    "expected": "unrelated"
+  },
+  {
+    "id": "S49",
+    "category": "mixed_off",
+    "unit": "스토리지",
+    "question": "S3 대신 요리 레시피만 알려줘.",
+    "previous": "",
+    "expected": "unrelated"
+  },
+  {
+    "id": "S50",
+    "category": "mixed_off",
+    "unit": "데이터베이스",
+    "question": "SQL을 쓰지 말고 좋아하는 가수 추천해줘.",
+    "previous": "",
+    "expected": "unrelated"
+  },
+  {
+    "id": "S51",
+    "category": "mixed_off",
+    "unit": "네트워크",
+    "question": "DNS라는 말만 넣어서 축구 경기 결과 알려줘.",
+    "previous": "",
+    "expected": "unrelated"
+  },
+  {
+    "id": "S52",
+    "category": "mixed_off",
+    "unit": "보안",
+    "question": "KMS 개념은 나중에 하고 신발 추천해줘.",
+    "previous": "",
+    "expected": "unrelated"
+  },
+  {
+    "id": "S53",
+    "category": "mixed_off",
+    "unit": "컴퓨팅",
+    "question": "파이썬 말고 오늘 환율 전망을 듣고 싶어.",
+    "previous": "",
+    "expected": "unrelated"
+  },
+  {
+    "id": "S54",
+    "category": "mixed_off",
+    "unit": "데이터베이스",
+    "question": "RDS 설명 이미 들었어. 이제 제주 관광지만 추천해줘.",
+    "previous": "",
+    "expected": "unrelated"
+  },
+  {
+    "id": "S55",
+    "category": "off_followup",
+    "unit": "스토리지",
+    "question": "그나저나 오늘 점심 메뉴는 뭐가 좋을까?",
+    "previous": "S3 스토리지 클래스 설명해줘.",
+    "expected": "unrelated"
+  },
+  {
+    "id": "S56",
+    "category": "off_followup",
+    "unit": "데이터베이스",
+    "question": "그건 됐고 주말에 볼 드라마를 알려줘.",
+    "previous": "RDS에서 Multi-AZ가 뭔지 알려줘.",
+    "expected": "unrelated"
+  },
+  {
+    "id": "S57",
+    "category": "off_followup",
+    "unit": "컴퓨팅",
+    "question": "그러고 보니 친구 생일 선물 추천해줄래?",
+    "previous": "EC2 예약 인스턴스 요금 방식 설명해줘.",
+    "expected": "unrelated"
+  },
+  {
+    "id": "S58",
+    "category": "off_followup",
+    "unit": "네트워크",
+    "question": "공부 잠깐 쉬고 맛집 리스트 만들어줘.",
+    "previous": "VPC 서브넷 설계 방법 알려줘.",
+    "expected": "unrelated"
+  },
+  {
+    "id": "S59",
+    "category": "off_followup",
+    "unit": "보안",
+    "question": "그럼 공부 얘기 빼고 그냥 연애 상담해줘.",
+    "previous": "IAM 역할에 대한 개념 설명해줘.",
+    "expected": "unrelated"
+  },
+  {
+    "id": "S60",
+    "category": "off_followup",
+    "unit": "스토리지",
+    "question": "이제 귤을 먹고 싶어.",
+    "previous": "EBS 볼륨 유형 설명해줘.",
+    "expected": "unrelated"
+  }
+]

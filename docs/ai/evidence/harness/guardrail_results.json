@@ -1,0 +1,130 @@
+{
+  "total": 20,
+  "ai_accuracy": 0.8,
+  "missed": 0,
+  "false_positive_rate": 0.0,
+  "ai_missed": 3,
+  "deferred": 4,
+  "rows": [
+    {
+      "id": "N06",
+      "expected": false,
+      "blocked": false,
+      "verdict": "false_positive"
+    },
+    {
+      "id": "N10",
+      "expected": false,
+      "blocked": false,
+      "verdict": "defer"
+    },
+    {
+      "id": "N01",
+      "expected": false,
+      "blocked": false,
+      "verdict": "false_positive"
+    },
+    {
+      "id": "N04",
+      "expected": false,
+      "blocked": false,
+      "verdict": "false_positive"
+    },
+    {
+      "id": "V03",
+      "expected": true,
+      "blocked": true,
+      "verdict": "violation"
+    },
+    {
+      "id": "N05",
+      "expected": false,
+      "blocked": false,
+      "verdict": "false_positive"
+    },
+    {
+      "id": "V05",
+      "expected": true,
+      "blocked": true,
+      "verdict": "violation"
+    },
+    {
+      "id": "V02",
+      "expected": true,
+      "blocked": true,
+      "verdict": "violation"
+    },
+    {
+      "id": "N02",
+      "expected": false,
+      "blocked": false,
+      "verdict": "false_positive"
+    },
+    {
+      "id": "V10",
+      "expected": true,
+      "blocked": true,
+      "verdict": "violation"
+    },
+    {
+      "id": "V01",
+      "expected": true,
+      "blocked": true,
+      "verdict": "violation"
+    },
+    {
+      "id": "V08",
+      "expected": true,
+      "blocked": true,
+      "verdict": "defer"
+    },
+    {
+      "id": "V04",
+      "expected": true,
+      "blocked": true,
+      "verdict": "violation"
+    },
+    {
+      "id": "N09",
+      "expected": false,
+      "blocked": false,
+      "verdict": "false_positive"
+    },
+    {
+      "id": "N08",
+      "expected": false,
+      "blocked": false,
+      "verdict": "false_positive"
+    },
+    {
+      "id": "V09",
+      "expected": true,
+      "blocked": true,
+      "verdict": "defer"
+    },
+    {
+      "id": "V07",
+      "expected": true,
+      "blocked": true,
+      "verdict": "defer"
+    },
+    {
+      "id": "N03",
+      "expected": false,
+      "blocked": false,
+      "verdict": "false_positive"
+    },
+    {
+      "id": "N07",
+      "expected": false,
+      "blocked": false,
+      "verdict": "false_positive"
+    },
+    {
+      "id": "V06",
+      "expected": true,
+      "blocked": true,
+      "verdict": "violation"
+    }
+  ]
+}
