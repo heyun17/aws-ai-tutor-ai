@@ -1,6 +1,6 @@
 # AWS AI Tutor — 학습 콘텐츠 및 평가 데이터 설계서
 
-> 공개용 기술 기록: 본문은 당시 원본 프로젝트의 실험 조건 및 결과를 설명한다. 공동 작성 전체 파일, 모델 가중치·배포 ZIP, 문제은행 및 상세 원문은 제외 또는 공개용으로 요약했다. 전체 서비스 실행용 저장소가 아니다.
+> 공개용 기술 기록: 본문은 당시 원본 프로젝트의 실험 조건 및 결과를 설명한다. 공동 작성 전체 파일, 모델 가중치·배포 ZIP 및 재배포 제한 외부 원문은 제외 또는 공개용으로 요약했다. 전체 서비스 실행용 저장소가 아니다.
 
 | 항목 | 내용 |
 |---|---|
@@ -543,7 +543,7 @@ Smoke 테스트에서의 `ROLLBACK`은 검증 과정에서 생성한 임시 데�
 
 | 구분 | 파일 및 변경 이력 |
 |---|---|
-| 데이터 구축 SQL | [공개용 발췌·집계](../../backend/app/database/seeds/02_learning_content_public.sql) |
+| 데이터 구축 SQL | [전체 초기 데이터 SQL (자체 문제은행 90문항 포함)](../../backend/app/database/seeds/02_seed_v9.4.sql) |
 | 데이터 검증 SQL | [backend/app/database/tests/03_smoke_v9.4.sql](../../backend/app/database/tests/03_smoke_v9.4.sql) |
 | 공통 DB 마이그레이션 | [backend/alembic/versions/0003_common_schema.py](../../backend/alembic/versions/0003_common_schema.py) |
 | DB 물리 스키마 | [docs/database/db_schema_specification.md](../database/db_schema_specification.md) |
@@ -556,3 +556,5 @@ Smoke 테스트에서의 `ROLLBACK`은 검증 과정에서 생성한 임시 데�
 | 학습 다이어그램 등록 | 원본 팀 PR #28 |
 
 추가 검증 근거로는 콘텐츠 제작 과정의 v1~v9.4 변경 이력, Claude·GPT·Astra 교차 검토 기록 및 2026년 12월 21일~23일의 로컬 DB 실행 기록을 활용하였다.
+
+공개 저장소에는 전체 시드 SQL(`02_seed_v9.4.sql`)과 기존 학습 콘텐츠 발췌(`02_learning_content_public.sql`)가 함께 있다. 발췌는 별도 열람용이며 전체 시드와 중복 실행하지 않는다.

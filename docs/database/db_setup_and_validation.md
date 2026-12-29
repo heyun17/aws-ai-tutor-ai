@@ -1,6 +1,6 @@
 # AWS AI Tutor — 공통 DB 설계·구축 및 검증 보고서
 
-> 공개용 기술 기록: 본문은 당시 원본 프로젝트의 실험 조건 및 결과를 설명한다. 공동 작성 전체 파일, 모델 가중치·배포 ZIP, 문제은행 및 상세 원문은 제외 또는 공개용으로 요약했다. 전체 서비스 실행용 저장소가 아니다.
+> 공개용 기술 기록: 본문은 당시 원본 프로젝트의 실험 조건 및 결과를 설명한다. 공동 작성 전체 파일, 모델 가중치·배포 ZIP 및 재배포 제한 외부 원문은 제외 또는 공개용으로 요약했다. 전체 서비스 실행용 저장소가 아니다.
 
 | 항목 | 내용 |
 |---|---|
@@ -537,7 +537,7 @@ ERROR: column "sha" of relation "pages" does not exist
 | 공통 마이그레이션 | [backend/alembic/versions/0003_common_schema.py](../../backend/alembic/versions/0003_common_schema.py) |
 | SQLAlchemy ORM | [backend/app/database/models.py](../../backend/app/database/models.py) |
 | DB 세션 관리 | `backend/app/database/session.py` (비공개 원본) |
-| 초기 데이터 | [공개용 발췌·집계](../../backend/app/database/seeds/02_learning_content_public.sql) |
+| 초기 데이터 | [전체 초기 데이터 SQL (자체 문제은행 90문항 포함)](../../backend/app/database/seeds/02_seed_v9.4.sql) |
 | DB Smoke 테스트 | [backend/app/database/tests/03_smoke_v9.4.sql](../../backend/app/database/tests/03_smoke_v9.4.sql) |
 | 상세 물리 스키마 | [docs/database/db_schema_specification.md](db_schema_specification.md) |
 | 설계 의사결정 | [docs/decisions/db_design_decisions.md](../decisions/db_design_decisions.md) |
@@ -546,3 +546,5 @@ ERROR: column "sha" of relation "pages" does not exist
 | 인증 및 공통 DB 통합 | 원본 팀 PR #8 |
 
 검증 결과는 2026년 12월 18일~23일의 실제 PostgreSQL 실행 기록, 마이그레이션 기록 및 GitHub 소스 코드를 근거로 작성하였다.
+
+공개 저장소에는 전체 시드 SQL(`02_seed_v9.4.sql`)과 기존 학습 콘텐츠 발췌(`02_learning_content_public.sql`)가 함께 있다. 발췌는 별도 열람용이며 전체 시드와 중복 실행하지 않는다.

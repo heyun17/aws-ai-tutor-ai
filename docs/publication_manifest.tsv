@@ -53,7 +53,7 @@ backend/app/ai/mcp_server.py	1271a683f9dded35d6caf3787f6ef8e11d273ad3	original p
 backend/app/ai/router.py	1271a683f9dded35d6caf3787f6ef8e11d273ad3	included	backend/app/ai/router.py
 backend/app/ai/tutor_api.py	a26de918bfaa5fda071d5917f2abb83a752be12e	original personal version	backend/app/ai/tutor_api.py
 backend/app/database/models.py	1271a683f9dded35d6caf3787f6ef8e11d273ad3	included	backend/app/database/models.py
-backend/app/database/seeds/02_seed_v9.4.sql	36ea83962f08a19c19af8f1072177f935dd0c7d6	public derivative	backend/app/database/seeds/02_learning_content_public.sql
+backend/app/database/seeds/02_seed_v9.4.sql	36ea83962f08a19c19af8f1072177f935dd0c7d6	included	Original SQL; author-confirmed 90 self-authored questions and grading criteria.
 backend/app/database/tests/03_smoke_v9.4.sql	36ea83962f08a19c19af8f1072177f935dd0c7d6	included	backend/app/database/tests/03_smoke_v9.4.sql
 backend/app/main.py	1271a683f9dded35d6caf3787f6ef8e11d273ad3	excerpt	docs/personal_integration_changes.md
 backend/app/vision/__init__.py	adcc9b6082afb86439eaeeeda4d1fb5afd3c222a	included	backend/app/vision/__init__.py
@@ -97,13 +97,13 @@ docs/ai/evidence/llm/model_summary.json	8c0276d309a562c094746a3599ae8196d9c82c81
 docs/ai/evidence/llm/README.md	8c0276d309a562c094746a3599ae8196d9c82c81	adapted	docs/ai/evidence/llm/README.md
 docs/ai/evidence/otel/README.md	07a6782cf58e390f68606b152ff8f704e3f234a3	adapted	docs/ai/evidence/otel/README.md
 docs/ai/evidence/persona/aws_tutor_persona_tester_v2.zip	1a9b30f3e1514012a30245f47329f04f2f13560c	withheld	Original archive includes third-party dependencies, raw source texts, case data or duplicate source; approved code extracted separately where appropriate.
-docs/ai/evidence/persona/P01_result.json	1a9b30f3e1514012a30245f47329f04f2f13560c	withheld	Detailed synthetic records contain identifiers, prompts, expected answers or raw sources; aggregate retained.
-docs/ai/evidence/persona/P02_result.json	1a9b30f3e1514012a30245f47329f04f2f13560c	withheld	Detailed synthetic records contain identifiers, prompts, expected answers or raw sources; aggregate retained.
-docs/ai/evidence/persona/P03_result.json	1a9b30f3e1514012a30245f47329f04f2f13560c	withheld	Detailed synthetic records contain identifiers, prompts, expected answers or raw sources; aggregate retained.
-docs/ai/evidence/persona/P04_result.json	1a9b30f3e1514012a30245f47329f04f2f13560c	withheld	Detailed synthetic records contain identifiers, prompts, expected answers or raw sources; aggregate retained.
-docs/ai/evidence/persona/P05_result.json	1a9b30f3e1514012a30245f47329f04f2f13560c	withheld	Detailed synthetic records contain identifiers, prompts, expected answers or raw sources; aggregate retained.
+docs/ai/evidence/persona/P01_result.json	1a9b30f3e1514012a30245f47329f04f2f13560c	adapted	External citation quote fields replaced (1); all other JSON values retained.
+docs/ai/evidence/persona/P02_result.json	1a9b30f3e1514012a30245f47329f04f2f13560c	adapted	External citation quote fields replaced (2); all other JSON values retained.
+docs/ai/evidence/persona/P03_result.json	1a9b30f3e1514012a30245f47329f04f2f13560c	adapted	External citation quote fields replaced (5); all other JSON values retained.
+docs/ai/evidence/persona/P04_result.json	1a9b30f3e1514012a30245f47329f04f2f13560c	adapted	External citation quote fields replaced (1); all other JSON values retained.
+docs/ai/evidence/persona/P05_result.json	1a9b30f3e1514012a30245f47329f04f2f13560c	included	Original anonymized synthetic report retained.
 docs/ai/evidence/persona/README.md	1a9b30f3e1514012a30245f47329f04f2f13560c	adapted	docs/ai/evidence/persona/README.md
-docs/ai/evidence/persona/tutor_evidence_anonymized.json	1a9b30f3e1514012a30245f47329f04f2f13560c	public derivative	docs/ai/evidence/persona/summary.json
+docs/ai/evidence/persona/tutor_evidence_anonymized.json	1a9b30f3e1514012a30245f47329f04f2f13560c	adapted	External citation quote fields replaced (9); all other JSON values retained.
 docs/ai/evidence/rag/aws_tutor_rag_official_ablation/aws-tutor-rag-ablation-1798015541.json	05884cc7849fff53b1d342312ba498556a44584d	public derivative	docs/ai/evidence/rag/aws_tutor_rag_official_ablation/summary.json
 docs/ai/evidence/rag/aws_tutor_rag_official_ablation/cases.json	05884cc7849fff53b1d342312ba498556a44584d	included	docs/ai/evidence/rag/aws_tutor_rag_official_ablation/cases.json
 docs/ai/evidence/rag/aws_tutor_rag_official_ablation/clip.py	05884cc7849fff53b1d342312ba498556a44584d	included	docs/ai/evidence/rag/aws_tutor_rag_official_ablation/clip.py

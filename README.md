@@ -96,7 +96,8 @@ flowchart TD
 - [하네스 및 HITL 평가](docs/ai/evidence/harness/)
 - [Lambda 구현 검증](docs/ai/evidence/lambda/)
 - [OpenTelemetry 검증](docs/ai/evidence/otel/)
-- [페르소나 실행 결과](docs/ai/evidence/persona/)
+- [자체 제작 문제은행 90문항 및 학습 콘텐츠 50개 (SQL)](backend/app/database/seeds/02_seed_v9.4.sql)
+- [페르소나 실행 결과 6개 및 분석 코드](docs/ai/evidence/persona/)
 - [YOLO 모델 성능 비교](vision/results/)
 
 ## 6. Repository Structure
@@ -110,7 +111,7 @@ flowchart TD
 | [lambda/content_processor/](lambda/content_processor/) | Lambda 자동 임베딩 구현 및 테스트 |
 | [vision/](vision/) | 모델 비교 실험 코드와 측정값 (가중치 제외) |
 
-독립 실행 가능한 완성형 서비스가 아닌 개인 기여 발췌이다. 공유 설정 및 문제은행 전체, 운영 자격증명, 외부 원문, 모델 가중치와 배포 패키지는 제외했다. 로컬 테스트에 필요한 DB·모델·환경변수는 별도로 준비해야 하며 운영 환경에는 실행하지 않는다.
+독립 실행 가능한 완성형 서비스가 아닌 개인 기여 발췌이다. 공유 설정, 운영 자격증명, 재배포 제한 외부 원문, 모델 가중치와 배포 패키지는 제외했다. 자체 제작 문제은행 90문항과 가명 처리한 합성 학습자 실험 결과는 포함한다. 로컬 테스트에 필요한 DB·모델·환경변수는 별도로 준비해야 하며 운영 환경에는 실행하지 않는다.
 
 ## 7. My Contributions
 

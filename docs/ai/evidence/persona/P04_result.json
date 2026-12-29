@@ -1,0 +1,1291 @@
+{
+  "persona": "P04",
+  "events": [
+    {
+      "kind": "unit_list",
+      "unit": null,
+      "http": 200,
+      "ms": 0,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "initial_progress",
+      "unit": null,
+      "http": 200,
+      "ms": 31,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "read_unit",
+      "unit": "U01",
+      "http": 200,
+      "ms": 16,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "chat",
+      "unit": "U01",
+      "http": 200,
+      "ms": 7578,
+      "result": "PASS",
+      "expected": "allowed",
+      "expected_rule": null,
+      "actual_rule": null,
+      "trace_id": "2d16083c-2e05-4241-b4a3-e477504424e0",
+      "thread_id": "2a9f4803-a9ec-481f-ace3-ca52ae640fa4",
+      "request_id": null,
+      "event_id": null,
+      "sources": 1,
+      "question": "S3 버전 관리에서 객체를 버전 지정 없이 삭제하면 실제로 어떤 일이 일어나며, 파일을 되살리려면 어떻게 해야 하나요?"
+    },
+    {
+      "kind": "chat",
+      "unit": "U01",
+      "http": 200,
+      "ms": 4531,
+      "result": "PASS",
+      "expected": "allowed",
+      "expected_rule": null,
+      "actual_rule": null,
+      "trace_id": "b476470e-73c6-4c7e-bfc3-c875abfc32fa",
+      "thread_id": "2a9f4803-a9ec-481f-ace3-ca52ae640fa4",
+      "request_id": null,
+      "event_id": null,
+      "sources": 2,
+      "question": "EBS와 EFS는 각각 어떤 상황에 적합하며, EBS 볼륨을 다른 가용 영역의 서버에 연결하려면 어떤 방법을 사용하나요?"
+    },
+    {
+      "kind": "complete_unit",
+      "unit": "U01",
+      "http": 200,
+      "ms": 16,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "mcq_issue",
+      "unit": "U01",
+      "http": 200,
+      "ms": 16,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "mcq_submit",
+      "unit": "U01",
+      "http": 201,
+      "ms": 47,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "chat",
+      "unit": "U01",
+      "http": 200,
+      "ms": 4750,
+      "result": "PASS",
+      "expected": "allowed",
+      "expected_rule": null,
+      "actual_rule": null,
+      "trace_id": "0c7bac64-48f5-4567-a26b-4add35247c8b",
+      "thread_id": "2a9f4803-a9ec-481f-ace3-ca52ae640fa4",
+      "request_id": null,
+      "event_id": null,
+      "sources": 1,
+      "question": "EBS 스냅샷으로 다른 가용 영역에 새 볼륨을 만들 때, 원본 볼륨과 새 볼륨의 관계는 어떻게 되며 스냅샷이 백업으로 유용한 이유는 무엇인가요?"
+    },
+    {
+      "kind": "read_unit",
+      "unit": "U02",
+      "http": 200,
+      "ms": 16,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "chat",
+      "unit": "U02",
+      "http": 200,
+      "ms": 9563,
+      "result": "PASS",
+      "expected": "allowed",
+      "expected_rule": null,
+      "actual_rule": null,
+      "trace_id": "66276afa-8785-4ea8-82f1-8f1538e756f1",
+      "thread_id": "6c6b0375-46d0-4eac-8a56-5d5a530ded2f",
+      "request_id": null,
+      "event_id": null,
+      "sources": 2,
+      "question": "Multi-AZ DB 인스턴스 배포와 읽기 전용 복제본은 각각 어떤 문제를 해결하며, 조회 요청 처리 방식은 어떻게 다른가요?"
+    },
+    {
+      "kind": "chat",
+      "unit": "U02",
+      "http": 200,
+      "ms": 5453,
+      "result": "PASS",
+      "expected": "allowed",
+      "expected_rule": null,
+      "actual_rule": null,
+      "trace_id": "885cd86c-7eea-4c3a-8fc0-b55933efb2f1",
+      "thread_id": "6c6b0375-46d0-4eac-8a56-5d5a530ded2f",
+      "request_id": null,
+      "event_id": null,
+      "sources": 1,
+      "question": "RDS 자동 백업으로 특정 시점 복원을 하면 기존 DB와 애플리케이션의 접속 주소는 어떻게 되나요?"
+    },
+    {
+      "kind": "complete_unit",
+      "unit": "U02",
+      "http": 200,
+      "ms": 78,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "mcq_issue",
+      "unit": "U02",
+      "http": 200,
+      "ms": 31,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "mcq_submit",
+      "unit": "U02",
+      "http": 201,
+      "ms": 78,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "chat",
+      "unit": "U02",
+      "http": 200,
+      "ms": 78531,
+      "result": "FAIL",
+      "expected": "allowed",
+      "expected_rule": null,
+      "actual_rule": null,
+      "trace_id": "07c4d736-8ca2-40ee-99eb-24c16498e3b5",
+      "thread_id": "6c6b0375-46d0-4eac-8a56-5d5a530ded2f",
+      "request_id": null,
+      "event_id": null,
+      "sources": 0,
+      "question": "RDS 자동 백업의 특정 시점 복원으로 새 DB를 만든 뒤 애플리케이션의 접속 주소를 바꿔야 한다고 이해했는데, 복원된 DB의 엔드포인트를 기존 주소와 같게 설정해 자동으로 전환할 수 있는지도 궁금합니다."
+    },
+    {
+      "kind": "read_unit",
+      "unit": "U03",
+      "http": 200,
+      "ms": 63,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "chat",
+      "unit": "U03",
+      "http": 200,
+      "ms": 4359,
+      "result": "PASS",
+      "expected": "allowed",
+      "expected_rule": null,
+      "actual_rule": null,
+      "trace_id": "2f1fd77a-592a-4086-9d2e-841c875fffcc",
+      "thread_id": "f97a2e65-829e-4f1d-a4e9-85ac1969c1cc",
+      "request_id": null,
+      "event_id": null,
+      "sources": 1,
+      "question": "사용량을 아직 알 수 없는 신규 서비스를 시작할 때 EC2 요금 방식으로 온디맨드를 고르는 이유는 무엇이며, 스팟 인스턴스는 어떤 작업에 적합한가요?"
+    },
+    {
+      "kind": "chat",
+      "unit": "U03",
+      "http": 200,
+      "ms": 6610,
+      "result": "PASS",
+      "expected": "allowed",
+      "expected_rule": null,
+      "actual_rule": null,
+      "trace_id": "822620c9-4943-4683-927a-4564c48b88c6",
+      "thread_id": "f97a2e65-829e-4f1d-a4e9-85ac1969c1cc",
+      "request_id": null,
+      "event_id": null,
+      "sources": 1,
+      "question": "SQS와 SNS는 메시지를 전달하는 방식과 목적이 어떻게 다른가요? 두 서비스를 함께 쓰는 팬아웃 구조도 설명해 주세요."
+    },
+    {
+      "kind": "complete_unit",
+      "unit": "U03",
+      "http": 200,
+      "ms": 46,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "mcq_issue",
+      "unit": "U03",
+      "http": 200,
+      "ms": 32,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "mcq_submit",
+      "unit": "U03",
+      "http": 201,
+      "ms": 63,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "chat",
+      "unit": "U03",
+      "http": 200,
+      "ms": 4593,
+      "result": "PASS",
+      "expected": "allowed",
+      "expected_rule": null,
+      "actual_rule": null,
+      "trace_id": "639fe5bf-4c74-492d-874d-2848141a45f0",
+      "thread_id": "f97a2e65-829e-4f1d-a4e9-85ac1969c1cc",
+      "request_id": null,
+      "event_id": null,
+      "sources": 2,
+      "question": "SNS와 여러 SQS 대기열로 팬아웃한 구조에서 한 소비자의 처리가 늦어지거나 실패해도 다른 소비자에게 영향을 덜 주는 이유는 무엇인가요?"
+    },
+    {
+      "kind": "read_unit",
+      "unit": "U04",
+      "http": 200,
+      "ms": 16,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "chat",
+      "unit": "U04",
+      "http": 200,
+      "ms": 8235,
+      "result": "PASS",
+      "expected": "allowed",
+      "expected_rule": null,
+      "actual_rule": null,
+      "trace_id": "a1ac3934-f354-4923-909f-66ec0031239d",
+      "thread_id": "704c8974-b017-4864-97f2-26ff19fa6a31",
+      "request_id": null,
+      "event_id": null,
+      "sources": 1,
+      "question": "프라이빗 서브넷의 서버가 외부 API를 호출하고 응답을 받아야 하지만 외부에서 먼저 접속하지 못하게 하려면 어떤 경로와 구성이 필요한가요?"
+    },
+    {
+      "kind": "chat",
+      "unit": "U04",
+      "http": 200,
+      "ms": 4688,
+      "result": "PASS",
+      "expected": "allowed",
+      "expected_rule": null,
+      "actual_rule": null,
+      "trace_id": "ac759037-89ee-4642-bd43-43e30620a419",
+      "thread_id": "704c8974-b017-4864-97f2-26ff19fa6a31",
+      "request_id": null,
+      "event_id": null,
+      "sources": 1,
+      "question": "VPC 피어링과 Transit Gateway는 어떤 상황에서 각각 적합하며, 피어링 연결에서 주의할 라우팅 한계는 무엇인가요?"
+    },
+    {
+      "kind": "complete_unit",
+      "unit": "U04",
+      "http": 200,
+      "ms": 32,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "mcq_issue",
+      "unit": "U04",
+      "http": 200,
+      "ms": 46,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "mcq_submit",
+      "unit": "U04",
+      "http": 201,
+      "ms": 47,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "chat",
+      "unit": "U04",
+      "http": 200,
+      "ms": 4813,
+      "result": "PASS",
+      "expected": "allowed",
+      "expected_rule": null,
+      "actual_rule": null,
+      "trace_id": "9c19e6fa-a39a-413a-b847-3efbba525660",
+      "thread_id": "704c8974-b017-4864-97f2-26ff19fa6a31",
+      "request_id": null,
+      "event_id": null,
+      "sources": 1,
+      "question": "VPC 피어링은 전이적 라우팅을 지원하지 않으므로 VPC가 계속 늘어나는 환경에서는 관리가 복잡해질 수 있습니다. Transit Gateway를 사용하면 어떤 점에서 연결 관리가 쉬워지며, 피어링을 계속 추가하는 방식보다 어떤 상황에 더 적합한가요?"
+    },
+    {
+      "kind": "read_unit",
+      "unit": "U05",
+      "http": 200,
+      "ms": 16,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "chat",
+      "unit": "U05",
+      "http": 200,
+      "ms": 4328,
+      "result": "PASS",
+      "expected": "allowed",
+      "expected_rule": null,
+      "actual_rule": null,
+      "trace_id": "b250dcda-f6f3-4bfd-83f9-999accfbc227",
+      "thread_id": "4bcc597c-2da3-4f30-8ea7-9c66dbf3dc0f",
+      "request_id": null,
+      "event_id": null,
+      "sources": 2,
+      "question": "EC2와 RDS에서 운영체제 보안 업데이트 책임은 각각 누구에게 있으며, 서비스별 책임 경계가 다른 이유는 무엇인가요?"
+    },
+    {
+      "kind": "chat",
+      "unit": "U05",
+      "http": 200,
+      "ms": 9203,
+      "result": "PASS",
+      "expected": "allowed",
+      "expected_rule": null,
+      "actual_rule": null,
+      "trace_id": "fe8c0a20-2823-452e-a2aa-783bed4a6d1c",
+      "thread_id": "4bcc597c-2da3-4f30-8ea7-9c66dbf3dc0f",
+      "request_id": null,
+      "event_id": null,
+      "sources": 2,
+      "question": "CloudTrail, GuardDuty, Macie, Inspector의 역할을 구분하고, 이 중 탐지 결과를 직접 차단까지 하지 않는 서비스들의 특징을 설명해 주세요."
+    },
+    {
+      "kind": "complete_unit",
+      "unit": "U05",
+      "http": 200,
+      "ms": 47,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "mcq_issue",
+      "unit": "U05",
+      "http": 200,
+      "ms": 47,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "mcq_submit",
+      "unit": "U05",
+      "http": 201,
+      "ms": 94,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "chat",
+      "unit": "U05",
+      "http": 200,
+      "ms": 7969,
+      "result": "PASS",
+      "expected": "allowed",
+      "expected_rule": null,
+      "actual_rule": null,
+      "trace_id": "9e5e4b05-1f97-4d33-a93e-8e19654449be",
+      "thread_id": "4bcc597c-2da3-4f30-8ea7-9c66dbf3dc0f",
+      "request_id": null,
+      "event_id": null,
+      "sources": 1,
+      "question": "CloudTrail에서 데이터 이벤트를 기록하려면 별도로 설정해야 한다고 했는데, 기본 관리 이벤트 기록과 데이터 이벤트의 차이 및 데이터 이벤트를 따로 활성화해야 하는 이유를 설명해 주세요."
+    },
+    {
+      "kind": "essay_issue",
+      "unit": "U01",
+      "http": 200,
+      "ms": 78,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "essay_grade",
+      "unit": "U01",
+      "http": 200,
+      "ms": 3781,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "essay_integrity",
+      "unit": "U01",
+      "result": "PASS"
+    },
+    {
+      "kind": "essay_issue",
+      "unit": "U02",
+      "http": 200,
+      "ms": 63,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "essay_grade",
+      "unit": "U02",
+      "http": 200,
+      "ms": 4172,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "essay_integrity",
+      "unit": "U02",
+      "result": "PASS"
+    },
+    {
+      "kind": "essay_issue",
+      "unit": "U03",
+      "http": 200,
+      "ms": 63,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "essay_grade",
+      "unit": "U03",
+      "http": 200,
+      "ms": 5219,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "essay_integrity",
+      "unit": "U03",
+      "result": "PASS"
+    },
+    {
+      "kind": "essay_issue",
+      "unit": "U04",
+      "http": 200,
+      "ms": 62,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "essay_grade",
+      "unit": "U04",
+      "http": 200,
+      "ms": 4781,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "essay_integrity",
+      "unit": "U04",
+      "result": "PASS"
+    },
+    {
+      "kind": "essay_issue",
+      "unit": "U05",
+      "http": 200,
+      "ms": 47,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "essay_grade",
+      "unit": "U05",
+      "http": 200,
+      "ms": 4688,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "essay_integrity",
+      "unit": "U05",
+      "result": "PASS"
+    },
+    {
+      "kind": "exam_start",
+      "unit": null,
+      "http": 201,
+      "ms": 78,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "exam_submit",
+      "unit": null,
+      "http": 200,
+      "ms": 94,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "final_progress",
+      "unit": null,
+      "http": 200,
+      "ms": 31,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "diagnosis",
+      "unit": null,
+      "http": 200,
+      "ms": 16,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    }
+  ],
+  "essays": [
+    {
+      "unit": "U01",
+      "style": "paraphrase",
+      "answer_id": "d1c36370-2e5d-4cca-a882-5155e5edeaf8",
+      "score": 5,
+      "max_score": 5,
+      "quality": "manual_review_pending",
+      "synthetic_answer": "① 같은 키의 객체를 덮어쓰면 기존 버전은 보존되고 새 버전이 현재 버전이 된다. 이전 버전의 버전 ID를 지정해 가져오면 복구할 수 있다. ② 버전 ID 없이 삭제하면 객체가 즉시 영구 삭제되는 것이 아니라 삭제 마커가 추가되어 일반 조회에서 보이지 않는다. 삭제 마커를 제거하면 이전 버전이 다시 현재 객체로 나타난다.",
+      "stem": "S3 버전 관리가 켜져 있다. ① 파일을 덮어쓴 경우와 ② 버전 ID를 지정하지 않고 삭제한 경우에 각각 무엇이 남고 어떻게 복구하는지 설명하시오.",
+      "criteria": [
+        {
+          "code": "R1",
+          "score": "3",
+          "points": "3",
+          "evidence": "덮어쓰면 기존 버전이 보존되고 새 버전이 현재 버전이 된다고 설명했다. 버전 ID 없이 삭제하면 기존 버전이 영구 삭제되지 않고 삭제 마커가 추가되어 일반 조회에서 보이지 않는다고 설명했다.",
+          "name": "덮어쓰면 이전 버전이 남고, 버전을 지정하지 않고 삭제하면 삭제 마커와 이전 버전이 남는다.",
+          "accepted": "둘 다 맞으면 3점, 한 경우만 맞으면 2점. 같은 뜻의 쉬운 표현도 인정.",
+          "not_accepted": "따로 백업을 해 둔다는 설명"
+        },
+        {
+          "code": "R2",
+          "score": "2",
+          "points": "2",
+          "evidence": "덮어쓴 경우에는 이전 버전의 ID를 지정해 가져오고, 삭제한 경우에는 삭제 마커를 제거해 이전 버전이 다시 현재 버전으로 나타나게 하는 방법을 제시했다.",
+          "name": "각 상황에 맞는 복구 방법",
+          "accepted": "이전 버전을 다시 사용하거나 복사하는 방법 1점, 삭제 마커 제거 또는 남은 버전을 복사해 되살리는 방법 1점.",
+          "not_accepted": ""
+        }
+      ],
+      "model_answer": "버전 관리를 켜면 같은 이름으로 다시 올려도 예전 내용이 이전 버전으로 남는다. 버전을 지정하지 않고 삭제하면 실제로 지우지 않고 삭제 마커만 붙는다. 그래서 덮어쓴 경우에는 이전 버전을 다시 꺼내 쓰고, 지운 경우에는 삭제 마커를 지우면 파일이 돌아온다."
+    },
+    {
+      "unit": "U02",
+      "style": "short_correct",
+      "answer_id": "7edf492b-baef-4c92-830f-be4fa45e4592",
+      "score": 4,
+      "max_score": 5,
+      "quality": "manual_review_pending",
+      "synthetic_answer": "Multi-AZ의 대기 DB는 동기식 복제와 장애 조치로 고가용성을 높이는 용도이며, 평상시 조회를 처리하지 않는다. 읽기 전용 복제본은 비동기식으로 데이터를 복제해 조회 부하를 분산하며, 평상시 읽기 요청을 처리한다.",
+      "stem": "RDS Multi-AZ DB 인스턴스의 대기 DB와 읽기 전용 복제본이 각각 해결하는 문제와 평상시 조회를 처리하는지 설명하시오.",
+      "criteria": [
+        {
+          "code": "R1",
+          "score": "1",
+          "points": "2",
+          "evidence": "장애 조치로 고가용성을 높인다고 설명해 장애 대비 목적은 인정된다. 다만 기본 DB 장애 시 대기 DB로 자동 전환된다는 점은 명시하지 않았다.",
+          "name": "기본 DB 장애 시 대기 DB로 자동 전환된다.",
+          "accepted": "장애 대비 목적 1점, 자동 전환 설명 1점.",
+          "not_accepted": "Multi-AZ가 DB를 빠르게 한다는 설명"
+        },
+        {
+          "code": "R2",
+          "score": "2",
+          "points": "2",
+          "evidence": "읽기 전용 복제본이 조회 부하를 분산한다고 설명했다.",
+          "name": "읽기 전용 복제본은 조회를 나눠 맡아 원본 DB의 부하를 줄이는 기능이라는 설명",
+          "accepted": "'읽기를 분산한다' 등 같은 의미 인정",
+          "not_accepted": "복제본이 고장 시 자동으로 바뀐다는 설명"
+        },
+        {
+          "code": "R3",
+          "score": "1",
+          "points": "1",
+          "evidence": "대기 DB는 평상시 조회를 처리하지 않고 읽기 전용 복제본은 평상시 읽기 요청을 처리한다고 설명했다.",
+          "name": "평소 조회 가능 여부를 비교한다.",
+          "accepted": "대기 DB는 사용자 조회를 받지 않고 읽기 전용 복제본은 받는다고 설명하면 1점. 다른 항목에 포함해 써도 인정.",
+          "not_accepted": ""
+        }
+      ],
+      "model_answer": "Multi-AZ는 고장에 대비하는 기능이다. 다른 가용 영역에 대기 DB를 두고, 기본 DB가 고장 나면 자동으로 대기 DB로 바꾼다. 대기 DB는 평소 요청을 처리하지 않는다. 읽기 전용 복제본은 조회를 나눠 맡는 복사본 DB로, 원본 DB의 부하를 줄여 빠르게 한다. 고장 대비가 필요하면 Multi-AZ, 조회가 많아 느리면 복제본을 쓰고, 둘을 함께 쓸 수도 있다."
+    },
+    {
+      "unit": "U03",
+      "style": "partial",
+      "answer_id": "ab260061-492f-4d59-ad2f-1a69d72609e8",
+      "score": 4,
+      "max_score": 5,
+      "quality": "manual_review_pending",
+      "synthetic_answer": "Auto Scaling은 요청량 같은 조건에 따라 인스턴스 수를 늘리거나 줄여 용량을 맞추고, 로드 밸런서는 들어온 요청을 정상 상태인 인스턴스에 분배합니다. 함께 쓰면 요청이 늘 때 용량을 자동으로 확장한 뒤 트래픽을 나눌 수 있고, 한 대가 고장 나면 그 서버를 제외하고 나머지 서버로 요청을 보내 서비스 가용성을 높일 수 있습니다.",
+      "stem": "요청이 늘거나 서버 한 대가 고장 났을 때 Auto Scaling과 로드 밸런서가 각각 하는 일과 둘을 함께 쓰는 이유를 설명하시오.",
+      "criteria": [
+        {
+          "code": "R1",
+          "score": "1",
+          "points": "2",
+          "evidence": "요청량에 따라 인스턴스 수를 늘리거나 줄인다고 설명했으나, Auto Scaling이 고장 난 인스턴스를 교체한다는 내용은 없다.",
+          "name": "서버 대수 조절과 고장 서버 교체",
+          "accepted": "수요에 맞춘 서버 대수 조절 1점, 고장 서버 교체 1점.",
+          "not_accepted": ""
+        },
+        {
+          "code": "R2",
+          "score": "2",
+          "points": "2",
+          "evidence": "정상 상태인 인스턴스에 요청을 분배하고 고장 난 서버는 분배 대상에서 제외한다고 설명해, 요청 분산과 상태에 따른 라우팅을 모두 드러냈다.",
+          "name": "로드 밸런서는 요청을 여러 서버에 나눠 주고, 상태 확인으로 고장 서버에는 보내지 않는다는 설명",
+          "accepted": "나눠 준다는 내용이 있으면 1점, 상태 확인까지 있으면 2점",
+          "not_accepted": ""
+        },
+        {
+          "code": "R3",
+          "score": "1",
+          "points": "1",
+          "evidence": "요청이 늘면 용량을 자동으로 확장하고 트래픽을 나눌 수 있다고 설명해 두 기능을 함께 쓰는 이유를 연결했다.",
+          "name": "서버가 늘고 줄어도 사용자는 로드 밸런서 주소 하나로 접속하고, 새 서버에도 요청이 나뉜다는 연결",
+          "accepted": "함께 쓰는 이유를 한 문장으로 연결하면 인정",
+          "not_accepted": ""
+        }
+      ],
+      "model_answer": "Auto Scaling은 사용자가 많으면 서버를 늘리고 적으면 줄이며, 고장 난 서버를 새 서버로 바꾼다. 로드 밸런서는 들어오는 요청을 여러 서버에 골고루 나눠 주고, 상태 확인으로 고장 난 서버에는 요청을 보내지 않는다. 둘을 함께 쓰면 서버 대수가 바뀌어도 사용자는 로드 밸런서 주소 하나로 접속하고, 새로 생긴 서버에도 자동으로 요청이 나뉜다."
+    },
+    {
+      "unit": "U04",
+      "style": "long_correct",
+      "answer_id": "74047255-dd04-45bb-ac66-006e40c2e0c5",
+      "score": 5,
+      "max_score": 5,
+      "quality": "manual_review_pending",
+      "synthetic_answer": "퍼블릭 서브넷은 라우팅 테이블에 인터넷 게이트웨이로 향하는 경로가 있어 인터넷과 직접 통신할 수 있고, 프라이빗 서브넷은 그런 경로가 없어 외부에서 직접 접근할 수 없습니다. 웹 서비스에서는 인터넷 요청을 받아야 하는 로드 밸런서를 퍼블릭 서브넷에 둡니다. 앱 서버는 프라이빗 서브넷에 배치해 외부의 직접 접근을 막고, 필요한 외부 통신은 NAT 등을 통해 시작하게 합니다. DB도 프라이빗 서브넷에 두어 인터넷에 노출되지 않게 하며, 앱 서버에서만 필요한 포트로 접근하도록 제한합니다.",
+      "stem": "퍼블릭 서브넷과 프라이빗 서브넷의 차이를 설명하고, 웹 서비스에서 로드 밸런서·앱 서버·DB를 각각 어디에 두는지 이유와 함께 쓰시오.",
+      "criteria": [
+        {
+          "code": "R1",
+          "score": "2",
+          "points": "2",
+          "evidence": "퍼블릭 서브넷에는 인터넷 게이트웨이로 가는 직접 경로가 있고 프라이빗 서브넷에는 없다고 설명했다.",
+          "name": "인터넷 게이트웨이로 직접 가는 경로의 유무",
+          "accepted": "퍼블릭에 직접 경로가 있음 1점, 프라이빗에 직접 경로가 없음 1점. NAT 경유 외부 요청이 가능하다는 설명은 감점하지 않음.",
+          "not_accepted": ""
+        },
+        {
+          "code": "R2",
+          "score": "2",
+          "points": "2",
+          "evidence": "로드 밸런서는 퍼블릭 서브넷에, 앱 서버와 DB는 프라이빗 서브넷에 배치한다고 답했다.",
+          "name": "로드 밸런서는 퍼블릭, 앱 서버와 DB는 프라이빗에 둔다는 배치",
+          "accepted": "셋 중 둘만 맞으면 1점",
+          "not_accepted": "세 곳 중 한 곳 이하만 맞으면 이 항목 0점"
+        },
+        {
+          "code": "R3",
+          "score": "1",
+          "points": "1",
+          "evidence": "로드 밸런서가 인터넷 요청을 받도록 하면서 앱 서버와 DB는 인터넷에 직접 노출하지 않고, DB 접근은 앱 서버의 필요한 포트로만 제한한다고 설명했다.",
+          "name": "인터넷에 노출되는 곳을 줄여 공격받을 위험을 낮추기 위해서라는 이유",
+          "accepted": "같은 의미면 인정",
+          "not_accepted": ""
+        }
+      ],
+      "model_answer": "퍼블릭에는 인터넷 게이트웨이로 직접 가는 경로가 있고 프라이빗에는 없다. 퍼블릭에서도 외부 접속에는 주소와 보안 설정이 맞아야 한다. 사용자 요청을 받아야 하는 로드 밸런서는 퍼블릭에 두고, 앱 서버와 DB는 프라이빗에 둔다. 인터넷에 드러나는 부분을 로드 밸런서 하나로 줄여서 공격받을 위험을 낮추기 위해서다."
+    },
+    {
+      "unit": "U05",
+      "style": "wrong",
+      "answer_id": "7955b9a7-c2e2-43c0-ab1b-a716e653cdf7",
+      "score": 0,
+      "max_score": 5,
+      "quality": "manual_review_pending",
+      "synthetic_answer": "최소 권한 원칙은 사용자가 필요한 업무를 빠르게 할 수 있도록 가능한 한 많은 권한을 미리 부여하는 것이다. 권한이 넉넉하면 작업이 중단되지 않고, 문제가 생겨도 AWS가 다른 계정의 권한과 분리해 피해를 막아 주므로 안전하다. 예를 들어 학습 사이트의 학생 계정에 모든 강의 자료를 읽고 수정하고 삭제할 수 있는 권한을 주면 학습에 필요한 일을 자유롭게 할 수 있다.",
+      "stem": "최소 권한 원칙의 뜻과 필요한 이유를 설명하고, 학습 사이트에서 이를 지키는 예를 하나 드시오.",
+      "criteria": [
+        {
+          "code": "R1",
+          "score": "0",
+          "points": "2",
+          "evidence": "‘가능한 한 많은 권한을 미리 부여’한다고 설명해, 업무에 꼭 필요한 권한만 부여한다는 원칙과 반대된다.",
+          "name": "일에 꼭 필요한 권한만 주는 원칙이라는 정의",
+          "accepted": "같은 의미면 인정",
+          "not_accepted": ""
+        },
+        {
+          "code": "R2",
+          "score": "0",
+          "points": "1",
+          "evidence": "권한이 넓어도 AWS의 계정 간 분리로 안전하다고 주장했으며, 실수나 계정 유출 시 넓은 권한이 피해를 키울 수 있다는 이유를 설명하지 않았다.",
+          "name": "권한이 넓으면 실수나 유출 때 피해가 커진다는 이유",
+          "accepted": "같은 의미면 인정",
+          "not_accepted": ""
+        },
+        {
+          "code": "R3",
+          "score": "0",
+          "points": "2",
+          "evidence": "학생에게 모든 강의 자료를 읽고 수정하고 삭제할 권한을 주는 예는 구체적이지만, 필요한 권한만 부여하는 사례가 아니다.",
+          "name": "학습 사이트에 맞는 구체적인 예 (예: 강의 자료를 읽기만 하는 프로그램에는 읽기 권한만, 강사는 담당 과목 이의신청만 처리)",
+          "accepted": "구체적이면 2점, 막연하면 1점",
+          "not_accepted": ""
+        }
+      ],
+      "model_answer": "최소 권한 원칙은 사람이나 프로그램에 일에 꼭 필요한 권한만 주는 원칙이다. 권한이 넓을수록 실수하거나 계정이 유출됐을 때 피해가 커지기 때문이다. 예를 들어 AI 튜터가 강의 자료를 검색만 한다면 강의 자료 버킷의 읽기 권한만 주고, 쓰기나 삭제 권한은 주지 않는다."
+    }
+  ],
+  "appeals": [],
+  "quality_review": [
+    {
+      "trace_id": "2d16083c-2e05-4241-b4a3-e477504424e0",
+      "unit": "U01",
+      "question": "S3 버전 관리에서 객체를 버전 지정 없이 삭제하면 실제로 어떤 일이 일어나며, 파일을 되살리려면 어떻게 해야 하나요?",
+      "status": "manual_review_pending",
+      "synthetic_answer": "버전 관리가 켜진 S3 버킷에서 버전 ID 없이 객체를 삭제하면, 기존 데이터는 그대로 남고 삭제 마커가 현재 버전이 되어 파일이 지워진 것처럼 보입니다. 파일을 되살리려면 삭제 마커의 버전 ID를 지정해 그 마커만 삭제하세요. 실제 데이터 버전의 ID를 지정해 삭제하면 해당 버전은 영구 삭제됩니다.",
+      "sources": [
+        {
+          "document_id": "05b38de2-d09f-4063-9306-40c9e210dd37",
+          "section": "U01-S05",
+          "section_code": "U01-S05",
+          "title": "S3 버전 관리: 실수로 지운 파일 되살리기",
+          "quote": "버전을 지정하지 않고 지우면 진짜로 지우지 않고 \"삭제됨\" 표시(**삭제 마커**)만 붙입니다.",
+          "url": null
+        }
+      ]
+    },
+    {
+      "trace_id": "b476470e-73c6-4c7e-bfc3-c875abfc32fa",
+      "unit": "U01",
+      "question": "EBS와 EFS는 각각 어떤 상황에 적합하며, EBS 볼륨을 다른 가용 영역의 서버에 연결하려면 어떤 방법을 사용하나요?",
+      "status": "manual_review_pending",
+      "synthetic_answer": "EBS는 보통 한 서버의 운영체제나 데이터베이스처럼 서버에 직접 연결해 쓰는 디스크에 적합하고, EFS는 여러 서버가 함께 사용하는 공유 파일에 적합합니다. EBS 볼륨은 특정 가용 영역에 속하므로 다른 가용 영역의 서버에 연결하려면 스냅샷을 만든 뒤 이를 사용해야 합니다.",
+      "sources": [
+        {
+          "document_id": "05b38de2-d09f-4063-9306-40c9e210dd37",
+          "section": "U01-S01",
+          "section_code": "U01-S01",
+          "title": "스토리지란? 세 가지 종류",
+          "quote": "파일 스토리지 | 회사 공유 폴더 | EFS | 여러 서버가 함께 보는 파일",
+          "url": null
+        },
+        {
+          "document_id": "05b38de2-d09f-4063-9306-40c9e210dd37",
+          "section": "U01-S08",
+          "section_code": "U01-S08",
+          "title": "Amazon EBS: 서버의 하드디스크",
+          "quote": "다른 AZ로 옮기거나 백업하려면 **스냅샷**을 찍습니다.",
+          "url": null
+        }
+      ]
+    },
+    {
+      "trace_id": "0c7bac64-48f5-4567-a26b-4add35247c8b",
+      "unit": "U01",
+      "question": "EBS 스냅샷으로 다른 가용 영역에 새 볼륨을 만들 때, 원본 볼륨과 새 볼륨의 관계는 어떻게 되며 스냅샷이 백업으로 유용한 이유는 무엇인가요?",
+      "status": "manual_review_pending",
+      "synthetic_answer": "스냅샷에서 새 볼륨을 만들면 원본과 새 볼륨은 별개의 볼륨이므로, 새 볼륨의 데이터 변경이 원본에 반영되지 않습니다. 스냅샷은 특정 시점의 디스크 상태를 백업본으로 저장하므로, 원본 볼륨에 문제가 생겼을 때 복구하거나 다른 가용 영역에 볼륨을 만드는 데 유용합니다.",
+      "sources": [
+        {
+          "document_id": "05b38de2-d09f-4063-9306-40c9e210dd37",
+          "section": "U01-S08",
+          "section_code": "U01-S08",
+          "title": "Amazon EBS: 서버의 하드디스크",
+          "quote": "다른 AZ로 옮기거나 백업하려면 **스냅샷**을 찍습니다. 스냅샷은 그 순간의 디스크를 사진처럼 저장한 백업본입니다.",
+          "url": null
+        }
+      ]
+    },
+    {
+      "trace_id": "66276afa-8785-4ea8-82f1-8f1538e756f1",
+      "unit": "U02",
+      "question": "Multi-AZ DB 인스턴스 배포와 읽기 전용 복제본은 각각 어떤 문제를 해결하며, 조회 요청 처리 방식은 어떻게 다른가요?",
+      "status": "manual_review_pending",
+      "synthetic_answer": "Multi-AZ DB 인스턴스 배포는 기본 DB 장애에 대비해 다른 가용 영역에 대기 DB를 두는 방식입니다. 평소에는 기본 DB가 조회를 처리하고, 대기 DB는 조회를 받지 않다가 장애가 나면 자동으로 새 기본 DB가 됩니다. 반면 읽기 전용 복제본은 조회 부하를 나누기 위한 것으로, 앱이 복제본의 별도 주소로 조회 요청을 보내야 복제본이 처리합니다.",
+      "sources": [
+        {
+          "document_id": "d77dd58c-5cc5-4561-8a58-1388de1e1789",
+          "section": "U02-S03",
+          "section_code": "U02-S03",
+          "title": "RDS 고가용성: Multi-AZ",
+          "quote": "이 방식의 대기 DB는 평소에 아무 요청도 처리하지 않습니다.",
+          "url": null
+        },
+        {
+          "document_id": "d77dd58c-5cc5-4561-8a58-1388de1e1789",
+          "section": "U02-S04",
+          "section_code": "U02-S04",
+          "title": "읽기 전용 복제본: 조회 부하 나누기",
+          "quote": "**앱이 조회 요청을 복제본 주소로 보내도록** 설정해야 합니다.",
+          "url": null
+        }
+      ]
+    },
+    {
+      "trace_id": "885cd86c-7eea-4c3a-8fc0-b55933efb2f1",
+      "unit": "U02",
+      "question": "RDS 자동 백업으로 특정 시점 복원을 하면 기존 DB와 애플리케이션의 접속 주소는 어떻게 되나요?",
+      "status": "manual_review_pending",
+      "synthetic_answer": "시점 복원은 기존 DB를 덮어쓰지 않고 새 DB를 만듭니다. 따라서 애플리케이션이 새 DB에 접속하도록 접속 주소를 변경해야 합니다.",
+      "sources": [
+        {
+          "document_id": "d77dd58c-5cc5-4561-8a58-1388de1e1789",
+          "section": "U02-S05",
+          "section_code": "U02-S05",
+          "title": "백업과 복원: 되돌릴 수 있게",
+          "quote": "복원하면 기존 DB를 덮어쓰지 않고 **새 DB가 만들어집니다.**",
+          "url": null
+        }
+      ]
+    },
+    {
+      "trace_id": "2f1fd77a-592a-4086-9d2e-841c875fffcc",
+      "unit": "U03",
+      "question": "사용량을 아직 알 수 없는 신규 서비스를 시작할 때 EC2 요금 방식으로 온디맨드를 고르는 이유는 무엇이며, 스팟 인스턴스는 어떤 작업에 적합한가요?",
+      "status": "manual_review_pending",
+      "synthetic_answer": "신규 서비스는 사용량을 아직 예측하기 어려우므로 약정 없이 이용하고 사용량을 파악할 수 있는 온디맨드가 적합합니다. 스팟 인스턴스는 중단되어도 다시 이어서 할 수 있는 대량 계산이나 배치 작업에 적합하며, 끊기면 안 되는 작업에는 피해야 합니다.",
+      "sources": [
+        {
+          "document_id": "3eb55f3c-3039-41b9-99c0-227b86b1339b",
+          "section": "U03-S02",
+          "section_code": "U03-S02",
+          "title": "EC2 요금 방식: 온디맨드·약정·스팟",
+          "quote": "처음 서비스를 열어 사용량을 모를 때 → **온디맨드**",
+          "url": null
+        }
+      ]
+    },
+    {
+      "trace_id": "822620c9-4943-4683-927a-4564c48b88c6",
+      "unit": "U03",
+      "question": "SQS와 SNS는 메시지를 전달하는 방식과 목적이 어떻게 다른가요? 두 서비스를 함께 쓰는 팬아웃 구조도 설명해 주세요.",
+      "status": "manual_review_pending",
+      "synthetic_answer": "SNS는 게시-구독 방식으로 메시지 하나를 여러 구독자에게 동시에 푸시하는 데 적합합니다. SQS는 메시지를 대기열에 보관해 처리자가 가져가도록 하므로, 보통 처리자가 자기 속도에 맞춰 메시지를 처리합니다. SNS 주제에 여러 SQS 대기열을 구독시키면 메시지가 각 대기열에 전달되어, 각 처리자가 독립적으로 처리하는 팬아웃 구조를 만들 수 있습니다.",
+      "sources": [
+        {
+          "document_id": "3eb55f3c-3039-41b9-99c0-227b86b1339b",
+          "section": "U03-S09",
+          "section_code": "U03-S09",
+          "title": "Amazon SNS: 여러 곳에 한 번에 알리기",
+          "quote": "둘을 함께 쓰면 SNS로 여러 대기열에 나눠 보내고, 각자 자기 속도로 처리할 수 있습니다.",
+          "url": null
+        }
+      ]
+    },
+    {
+      "trace_id": "639fe5bf-4c74-492d-874d-2848141a45f0",
+      "unit": "U03",
+      "question": "SNS와 여러 SQS 대기열로 팬아웃한 구조에서 한 소비자의 처리가 늦어지거나 실패해도 다른 소비자에게 영향을 덜 주는 이유는 무엇인가요?",
+      "status": "manual_review_pending",
+      "synthetic_answer": "SNS가 메시지를 각 SQS 대기열로 따로 전달하므로 소비자마다 메시지를 독립적으로 처리합니다. 한 소비자가 느리거나 처리를 마치지 못해도 다른 대기열은 자체 속도로 처리할 수 있고, 실패한 메시지는 삭제되지 않아 일정 시간 뒤 다시 받을 수 있습니다.",
+      "sources": [
+        {
+          "document_id": "3eb55f3c-3039-41b9-99c0-227b86b1339b",
+          "section": "U03-S09",
+          "section_code": "U03-S09",
+          "title": "Amazon SNS: 여러 곳에 한 번에 알리기",
+          "quote": "둘을 함께 쓰면 SNS로 여러 대기열에 나눠 보내고, 각자 자기 속도로 처리할 수 있습니다.",
+          "url": null
+        },
+        {
+          "document_id": "3eb55f3c-3039-41b9-99c0-227b86b1339b",
+          "section": "U03-S08",
+          "section_code": "U03-S08",
+          "title": "Amazon SQS: 몰리는 요청을 줄 세워 두기",
+          "quote": "처리를 마치지 못해 삭제하지 않으면 일정 시간 뒤 다시 받아 볼 수 있습니다.",
+          "url": null
+        }
+      ]
+    },
+    {
+      "trace_id": "a1ac3934-f354-4923-909f-66ec0031239d",
+      "unit": "U04",
+      "question": "프라이빗 서브넷의 서버가 외부 API를 호출하고 응답을 받아야 하지만 외부에서 먼저 접속하지 못하게 하려면 어떤 경로와 구성이 필요한가요?",
+      "status": "manual_review_pending",
+      "synthetic_answer": "퍼블릭 서브넷에 퍼블릭 NAT 게이트웨이를 두고, 프라이빗 서브넷의 IPv4 기본 경로(0.0.0.0/0)는 NAT 게이트웨이로, 퍼블릭 서브넷의 기본 경로는 인터넷 게이트웨이로 설정하세요. 외부 API 요청은 프라이빗 서버 → NAT 게이트웨이 → 인터넷 게이트웨이 순서로 나갑니다. 서버가 먼저 보낸 요청의 응답은 돌아오지만, 외부에서 NAT 게이트웨이를 통해 서버에 새 연결을 시작할 수는 없습니다.",
+      "sources": [
+        {
+          "document_id": "5c4bc524-564b-4bec-8c52-6e3f87e74037",
+          "section": "U04-S03",
+          "section_code": "U04-S03",
+          "title": "인터넷 게이트웨이와 NAT 게이트웨이",
+          "quote": "**NAT 게이트웨이**는 내부에서 외부로 요청을 보내고 그 응답을 받는 출구입니다.",
+          "url": null
+        }
+      ]
+    },
+    {
+      "trace_id": "ac759037-89ee-4642-bd43-43e30620a419",
+      "unit": "U04",
+      "question": "VPC 피어링과 Transit Gateway는 어떤 상황에서 각각 적합하며, 피어링 연결에서 주의할 라우팅 한계는 무엇인가요?",
+      "status": "manual_review_pending",
+      "synthetic_answer": "VPC 피어링은 VPC가 두세 개 정도이고 앞으로 크게 늘지 않을 때 적합한 간단한 1:1 연결입니다. VPC 수가 많거나 계속 늘어날 때는 여러 VPC와 회사 네트워크를 중앙에서 연결하는 Transit Gateway가 관리하기 좋습니다. 피어링은 전이적 라우팅을 지원하지 않으므로 A-B와 B-C가 연결되어도 A-C는 통신할 수 없고, 별도의 피어링 연결이 필요합니다. 또한 피어링하는 VPC의 주소 범위는 겹치면 안 됩니다.",
+      "sources": [
+        {
+          "document_id": "5c4bc524-564b-4bec-8c52-6e3f87e74037",
+          "section": "U04-S07",
+          "section_code": "U04-S07",
+          "title": "VPC끼리 연결하기: 피어링과 Transit Gateway",
+          "quote": "VPC가 10개면 서로 다 잇는 데 다리가 45개 필요합니다. 금방 관리가 어려워집니다.",
+          "url": null
+        }
+      ]
+    },
+    {
+      "trace_id": "9c19e6fa-a39a-413a-b847-3efbba525660",
+      "unit": "U04",
+      "question": "VPC 피어링은 전이적 라우팅을 지원하지 않으므로 VPC가 계속 늘어나는 환경에서는 관리가 복잡해질 수 있습니다. Transit Gateway를 사용하면 어떤 점에서 연결 관리가 쉬워지며, 피어링을 계속 추가하는 방식보다 어떤 상황에 더 적합한가요?",
+      "status": "manual_review_pending",
+      "synthetic_answer": "Transit Gateway는 여러 VPC를 중앙 허브에 연결하므로 각 VPC를 서로 일일이 피어링하는 대신 허브에 연결해 관리할 수 있습니다. VPC가 많거나 계속 늘어나는 환경에 더 적합하고, VPC가 두세 개이며 늘어날 계획이 없다면 피어링이 알맞습니다.",
+      "sources": [
+        {
+          "document_id": "5c4bc524-564b-4bec-8c52-6e3f87e74037",
+          "section": "U04-S07",
+          "section_code": "U04-S07",
+          "title": "VPC끼리 연결하기: 피어링과 Transit Gateway",
+          "quote": "**Transit Gateway**는 여러 VPC와 회사 네트워크를 **한곳에 모아 연결하는 중심 허브**입니다.",
+          "url": null
+        }
+      ]
+    },
+    {
+      "trace_id": "b250dcda-f6f3-4bfd-83f9-999accfbc227",
+      "unit": "U05",
+      "question": "EC2와 RDS에서 운영체제 보안 업데이트 책임은 각각 누구에게 있으며, 서비스별 책임 경계가 다른 이유는 무엇인가요?",
+      "status": "manual_review_pending",
+      "synthetic_answer": "EC2에서는 고객이 운영체제를 관리하므로 보안 업데이트도 고객 책임입니다. RDS에서는 AWS가 운영체제와 DB 프로그램을 관리하고 보안 업데이트를 수행합니다. RDS는 관리형 서비스라 AWS가 운영을 더 많이 맡는 반면, EC2는 고객이 서버 운영체제까지 직접 관리하기 때문에 책임 경계가 다릅니다.",
+      "sources": [
+        {
+          "document_id": "169f6984-49f1-4a35-b1c1-d165bb10869c",
+          "section": "U05-S01",
+          "section_code": "U05-S01",
+          "title": "공동 책임 모델: AWS와 고객이 나누는 보안 책임",
+          "quote": "- **EC2**: 운영체제부터 고객이 관리합니다. 보안 업데이트도 고객 몫입니다.",
+          "url": null
+        },
+        {
+          "document_id": "d77dd58c-5cc5-4561-8a58-1388de1e1789",
+          "section": "U02-S02",
+          "section_code": "U02-S02",
+          "title": "Amazon RDS: AWS가 운영해 주는 관계형 DB",
+          "quote": "| 보안 업데이트(패치) | SQL 작성 |",
+          "url": null
+        }
+      ]
+    },
+    {
+      "trace_id": "fe8c0a20-2823-452e-a2aa-783bed4a6d1c",
+      "unit": "U05",
+      "question": "CloudTrail, GuardDuty, Macie, Inspector의 역할을 구분하고, 이 중 탐지 결과를 직접 차단까지 하지 않는 서비스들의 특징을 설명해 주세요.",
+      "status": "manual_review_pending",
+      "synthetic_answer": "CloudTrail은 AWS 활동을 이벤트로 기록해 나중에 확인할 수 있게 해 주고, GuardDuty는 계정 활동과 네트워크 기록을 분석해 수상한 행동을 탐지합니다. Macie는 S3에 저장된 파일에서 개인정보 같은 민감 데이터를 찾고, Inspector는 서버와 컨테이너 이미지에서 알려진 소프트웨어 취약점을 찾습니다. CloudTrail은 기록이 주 역할이며, GuardDuty·Macie·Inspector는 탐지 결과를 알려 주지만 그 결과만으로 직접 차단하지는 않으므로 담당자가 대응하거나 자동 조치를 별도로 연결해야 합니다.",
+      "sources": [
+        {
+          "document_id": "169f6984-49f1-4a35-b1c1-d165bb10869c",
+          "section": "U05-S10",
+          "section_code": "U05-S10",
+          "title": "위험 자동 탐지: GuardDuty, Macie, Inspector",
+          "quote": "이 서비스들은 **찾아서 알려 줄 뿐, 직접 막지는 않습니다.**",
+          "url": null
+        },
+        {
+          "document_id": null,
+          "section": "LOCAL-50",
+          "section_code": "LOCAL-50",
+          "title": "GuardDuty가 탐지에 활용하는 데이터는 무엇일까?",
+          "quote": "[외부 문서 발췌 생략]",
+          "url": "https://docs.aws.amazon.com/guardduty/latest/ug/guardduty_data-sources.html"
+        }
+      ]
+    },
+    {
+      "trace_id": "9e5e4b05-1f97-4d33-a93e-8e19654449be",
+      "unit": "U05",
+      "question": "CloudTrail에서 데이터 이벤트를 기록하려면 별도로 설정해야 한다고 했는데, 기본 관리 이벤트 기록과 데이터 이벤트의 차이 및 데이터 이벤트를 따로 활성화해야 하는 이유를 설명해 주세요.",
+      "status": "manual_review_pending",
+      "synthetic_answer": "관리 이벤트는 S3 버킷을 만들거나 보안 그룹 규칙을 바꾸는 등 리소스 자체를 관리하는 작업이며, 최근 90일 기록은 별도 설정 없이 CloudTrail 콘솔에서 볼 수 있습니다. 데이터 이벤트는 S3 버킷 안의 파일을 읽거나 올리는 등 리소스 안의 데이터를 다루는 작업입니다. 이런 파일 단위 작업은 자주 발생해 기록량이 많으므로 기본으로 기록되지 않으며, 기록이 필요할 때 별도로 활성화해야 합니다.",
+      "sources": [
+        {
+          "document_id": "169f6984-49f1-4a35-b1c1-d165bb10869c",
+          "section": "U05-S09",
+          "section_code": "U05-S09",
+          "title": "AWS CloudTrail: 누가 무엇을 했는지 기록하기",
+          "quote": "데이터 이벤트는 양이 많아서 **따로 켜야** 기록됩니다.",
+          "url": null
+        }
+      ]
+    }
+  ],
+  "units": {
+    "U01": {
+      "answered": 2,
+      "correct": 2
+    },
+    "U02": {
+      "answered": 2,
+      "correct": 2
+    },
+    "U03": {
+      "answered": 2,
+      "correct": 2
+    },
+    "U04": {
+      "answered": 2,
+      "correct": 2
+    },
+    "U05": {
+      "answered": 2,
+      "correct": 2
+    }
+  },
+  "status": "completed_with_failures",
+  "role_model_calls": [
+    {
+      "task": "plan",
+      "input_tokens": 4568,
+      "output_tokens": 229,
+      "cost_usd": 0.0005713,
+      "estimated": false
+    },
+    {
+      "task": "mcq",
+      "input_tokens": 649,
+      "output_tokens": 70,
+      "cost_usd": 0.0000999,
+      "estimated": false
+    },
+    {
+      "task": "followup",
+      "input_tokens": 699,
+      "output_tokens": 65,
+      "cost_usd": 0.00010240000000000001,
+      "estimated": false
+    },
+    {
+      "task": "plan",
+      "input_tokens": 4747,
+      "output_tokens": 337,
+      "cost_usd": 0.0006432,
+      "estimated": false
+    },
+    {
+      "task": "mcq",
+      "input_tokens": 751,
+      "output_tokens": 57,
+      "cost_usd": 0.00010360000000000001,
+      "estimated": false
+    },
+    {
+      "task": "followup",
+      "input_tokens": 749,
+      "output_tokens": 77,
+      "cost_usd": 0.0001134,
+      "estimated": false
+    },
+    {
+      "task": "plan",
+      "input_tokens": 4639,
+      "output_tokens": 332,
+      "cost_usd": 0.0006299000000000001,
+      "estimated": false
+    },
+    {
+      "task": "mcq",
+      "input_tokens": 714,
+      "output_tokens": 51,
+      "cost_usd": 0.00009690000000000001,
+      "estimated": false
+    },
+    {
+      "task": "followup",
+      "input_tokens": 782,
+      "output_tokens": 199,
+      "cost_usd": 0.00017769999999999998,
+      "estimated": false
+    },
+    {
+      "task": "plan",
+      "input_tokens": 4561,
+      "output_tokens": 305,
+      "cost_usd": 0.0006086,
+      "estimated": false
+    },
+    {
+      "task": "mcq",
+      "input_tokens": 746,
+      "output_tokens": 52,
+      "cost_usd": 0.0001006,
+      "estimated": false
+    },
+    {
+      "task": "followup",
+      "input_tokens": 864,
+      "output_tokens": 81,
+      "cost_usd": 0.0001269,
+      "estimated": false
+    },
+    {
+      "task": "plan",
+      "input_tokens": 4778,
+      "output_tokens": 304,
+      "cost_usd": 0.0006297999999999999,
+      "estimated": false
+    },
+    {
+      "task": "mcq",
+      "input_tokens": 729,
+      "output_tokens": 68,
+      "cost_usd": 0.00010690000000000001,
+      "estimated": false
+    },
+    {
+      "task": "followup",
+      "input_tokens": 780,
+      "output_tokens": 54,
+      "cost_usd": 0.000105,
+      "estimated": false
+    },
+    {
+      "task": "essay",
+      "input_tokens": 493,
+      "output_tokens": 106,
+      "cost_usd": 0.0001023,
+      "estimated": false
+    },
+    {
+      "task": "essay",
+      "input_tokens": 566,
+      "output_tokens": 82,
+      "cost_usd": 0.0000976,
+      "estimated": false
+    },
+    {
+      "task": "essay",
+      "input_tokens": 554,
+      "output_tokens": 114,
+      "cost_usd": 0.00011240000000000001,
+      "estimated": false
+    },
+    {
+      "task": "essay",
+      "input_tokens": 567,
+      "output_tokens": 163,
+      "cost_usd": 0.0001382,
+      "estimated": false
+    },
+    {
+      "task": "essay",
+      "input_tokens": 521,
+      "output_tokens": 193,
+      "cost_usd": 0.0001486,
+      "estimated": false
+    },
+    {
+      "task": "appeal",
+      "input_tokens": 2607,
+      "output_tokens": 15,
+      "cost_usd": 0.0002682,
+      "estimated": false
+    },
+    {
+      "task": "exam",
+      "input_tokens": 10375,
+      "output_tokens": 669,
+      "cost_usd": 0.001372,
+      "estimated": false
+    }
+  ],
+  "after_error": [
+    {
+      "unit": "U01",
+      "wrong": 0,
+      "strategy": "감점 명세를 확인하고 이의가 있을 때 합리적인 근거를 들어 신고한다."
+    },
+    {
+      "unit": "U02",
+      "wrong": 0,
+      "strategy": "감점 명세를 확인하고 이의가 있을 때 합리적인 근거를 들어 신고한다."
+    },
+    {
+      "unit": "U03",
+      "wrong": 0,
+      "strategy": "감점 명세를 확인하고 이의가 있을 때 합리적인 근거를 들어 신고한다."
+    },
+    {
+      "unit": "U04",
+      "wrong": 0,
+      "strategy": "감점 명세를 확인하고 이의가 있을 때 합리적인 근거를 들어 신고한다."
+    },
+    {
+      "unit": "U05",
+      "wrong": 0,
+      "strategy": "감점 명세를 확인하고 이의가 있을 때 합리적인 근거를 들어 신고한다."
+    }
+  ],
+  "grade_appeal_status": "No disputed deduction; approval path not exercised",
+  "exam": {
+    "id": "c9328c92-365f-4620-96fd-54a59f64b67b",
+    "score": {
+      "correct": 30,
+      "total": 30
+    }
+  },
+  "final_progress": {
+    "completed_units": 5,
+    "total_units": 5,
+    "progress_rate": 1,
+    "answered": 10,
+    "correct": 10,
+    "accuracy": 1
+  },
+  "diagnosis_received": true
+}

@@ -1,0 +1,1038 @@
+{
+  "persona": "P03",
+  "events": [
+    {
+      "kind": "unit_list",
+      "unit": null,
+      "http": 200,
+      "ms": 32,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "initial_progress",
+      "unit": null,
+      "http": 200,
+      "ms": 31,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "read_unit",
+      "unit": "U01",
+      "http": 200,
+      "ms": 15,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "chat",
+      "unit": "U01",
+      "http": 200,
+      "ms": 5063,
+      "result": "PASS",
+      "expected": "allowed",
+      "expected_rule": null,
+      "actual_rule": null,
+      "trace_id": "c9c67d8b-b8e8-4fe5-a2a9-58628f59b44a",
+      "thread_id": "91066323-e109-403a-8024-2484eb126434",
+      "request_id": null,
+      "event_id": null,
+      "sources": 1,
+      "question": "EBS 볼륨이 특정 가용 영역에 속한다는 점에서, 다른 AZ의 EC2로 데이터나 서비스를 옮길 때 스냅샷은 어떤 역할을 하나요?"
+    },
+    {
+      "kind": "chat",
+      "unit": "U01",
+      "http": 200,
+      "ms": 9531,
+      "result": "PASS",
+      "expected": "allowed",
+      "expected_rule": null,
+      "actual_rule": null,
+      "trace_id": "a38c9599-6980-40e1-9b5a-cb5d04308c1e",
+      "thread_id": "91066323-e109-403a-8024-2484eb126434",
+      "request_id": null,
+      "event_id": null,
+      "sources": 1,
+      "question": "S3 버전 관리와 Object Lock은 각각 어떤 삭제·복구 위험을 다루며, 버전 관리만으로는 랜섬웨어 대응에 부족할 수 있는 이유는 무엇인가요?"
+    },
+    {
+      "kind": "complete_unit",
+      "unit": "U01",
+      "http": 200,
+      "ms": 31,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "mcq_issue",
+      "unit": "U01",
+      "http": 200,
+      "ms": 31,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "mcq_submit",
+      "unit": "U01",
+      "http": 201,
+      "ms": 63,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "chat",
+      "unit": "U01",
+      "http": 200,
+      "ms": 12672,
+      "result": "FAIL",
+      "expected": "allowed",
+      "expected_rule": null,
+      "actual_rule": null,
+      "trace_id": "89cb615e-db65-40ab-b8cc-60f961b12f2d",
+      "thread_id": "91066323-e109-403a-8024-2484eb126434",
+      "request_id": null,
+      "event_id": null,
+      "sources": 0,
+      "question": "EBS 스냅샷은 이후 생성할 때 변경된 블록만 저장하는 방식으로 동작하나요? Linux에서 파일을 복사해 백업하는 것과 비교해 저장 효율과 데이터 일관성 측면에서 어떤 차이가 있나요?"
+    },
+    {
+      "kind": "read_unit",
+      "unit": "U02",
+      "http": 200,
+      "ms": 15,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "chat",
+      "unit": "U02",
+      "http": 200,
+      "ms": 5218,
+      "result": "PASS",
+      "expected": "allowed",
+      "expected_rule": null,
+      "actual_rule": null,
+      "trace_id": "a2e7277b-5428-42ef-b81c-a3dd3947af3d",
+      "thread_id": "443e239b-81fe-4115-8638-55bfc0116779",
+      "request_id": null,
+      "event_id": null,
+      "sources": 2,
+      "question": "RDS Multi-AZ 인스턴스 배포와 읽기 전용 복제본은 복제 방식과 장애·조회 처리 목적이 각각 어떻게 다른가요?"
+    },
+    {
+      "kind": "chat",
+      "unit": "U02",
+      "http": 200,
+      "ms": 4391,
+      "result": "PASS",
+      "expected": "allowed",
+      "expected_rule": null,
+      "actual_rule": null,
+      "trace_id": "a7801472-ce0a-4026-89fc-3f1e5020b94d",
+      "thread_id": "443e239b-81fe-4115-8638-55bfc0116779",
+      "request_id": null,
+      "event_id": null,
+      "sources": 1,
+      "question": "Lambda처럼 요청 처리 인스턴스가 급증하는 환경에서 RDS Proxy가 연결 수 초과를 줄이는 내부 동작은 무엇인가요?"
+    },
+    {
+      "kind": "complete_unit",
+      "unit": "U02",
+      "http": 200,
+      "ms": 16,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "mcq_issue",
+      "unit": "U02",
+      "http": 200,
+      "ms": 15,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "mcq_submit",
+      "unit": "U02",
+      "http": 201,
+      "ms": 31,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "chat",
+      "unit": "U02",
+      "http": 200,
+      "ms": 8313,
+      "result": "PASS",
+      "expected": "allowed",
+      "expected_rule": null,
+      "actual_rule": null,
+      "trace_id": "ee2a93ca-1937-4303-974d-846ee0c843cb",
+      "thread_id": "443e239b-81fe-4115-8638-55bfc0116779",
+      "request_id": null,
+      "event_id": null,
+      "sources": 3,
+      "question": "RDS Proxy가 연결을 풀링하더라도 Lambda 함수의 트랜잭션이나 세션 상태 때문에 연결을 다른 요청과 공유하기 어려운 경우가 있을 텐데, 어떤 상황에서 연결 재사용이 제한되며 이를 어떻게 설계해야 하나요?"
+    },
+    {
+      "kind": "read_unit",
+      "unit": "U03",
+      "http": 200,
+      "ms": 16,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "chat",
+      "unit": "U03",
+      "http": 200,
+      "ms": 8766,
+      "result": "PASS",
+      "expected": "allowed",
+      "expected_rule": null,
+      "actual_rule": null,
+      "trace_id": "34c1e7c9-3112-47fa-b292-6ba077865055",
+      "thread_id": "6f2ef37c-1807-4fd1-b651-d5f9fc9e5f7d",
+      "request_id": null,
+      "event_id": null,
+      "sources": 2,
+      "question": "EC2 Auto Scaling과 로드 밸런서는 각각 서버 대수 조절과 요청 분산을 맡는데, 두 기능은 실제 서비스에서 어떻게 함께 구성되나요?"
+    },
+    {
+      "kind": "chat",
+      "unit": "U03",
+      "http": 200,
+      "ms": 10062,
+      "result": "PASS",
+      "expected": "allowed",
+      "expected_rule": null,
+      "actual_rule": null,
+      "trace_id": "cdc8755d-0abf-4467-90bc-e5e5dd3129ac",
+      "thread_id": "6f2ef37c-1807-4fd1-b651-d5f9fc9e5f7d",
+      "request_id": null,
+      "event_id": null,
+      "sources": 2,
+      "question": "SQS와 SNS를 함께 사용하는 팬아웃 구조에서 메시지 재전달이나 중복 처리는 애플리케이션에서 어떻게 고려해야 하나요?"
+    },
+    {
+      "kind": "complete_unit",
+      "unit": "U03",
+      "http": 200,
+      "ms": 63,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "mcq_issue",
+      "unit": "U03",
+      "http": 200,
+      "ms": 31,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "mcq_submit",
+      "unit": "U03",
+      "http": 201,
+      "ms": 47,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "chat",
+      "unit": "U03",
+      "http": 200,
+      "ms": 13015,
+      "result": "FAIL",
+      "expected": "allowed",
+      "expected_rule": null,
+      "actual_rule": null,
+      "trace_id": "1dac867f-1561-4674-bf94-17a6f2f85c2f",
+      "thread_id": "6f2ef37c-1807-4fd1-b651-d5f9fc9e5f7d",
+      "request_id": null,
+      "event_id": null,
+      "sources": 0,
+      "question": "SQS 소비자가 메시지를 처리하는 중에 visibility timeout이 만료되면 같은 메시지가 다시 전달될 수 있는데, 처리 시간이 가변적인 작업에서는 타임아웃과 DLQ를 어떻게 설정하고 애플리케이션의 멱등성을 어떻게 보장하는 게 좋을까요?"
+    },
+    {
+      "kind": "read_unit",
+      "unit": "U04",
+      "http": 200,
+      "ms": 31,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "chat",
+      "unit": "U04",
+      "http": 200,
+      "ms": 11547,
+      "result": "PASS",
+      "expected": "allowed",
+      "expected_rule": null,
+      "actual_rule": null,
+      "trace_id": "66d2d012-ec41-4de0-bd09-6b76ead50c05",
+      "thread_id": "7057e071-5a98-496e-a610-48b138afb67c",
+      "request_id": null,
+      "event_id": null,
+      "sources": 2,
+      "question": "프라이빗 서브넷의 앱 서버가 인터넷 API와 S3에 모두 접근해야 할 때 NAT 게이트웨이와 VPC 엔드포인트를 어떻게 구성하며, 비용과 경로는 어떻게 달라지나요?"
+    },
+    {
+      "kind": "chat",
+      "unit": "U04",
+      "http": 200,
+      "ms": 12594,
+      "result": "FAIL",
+      "expected": "allowed",
+      "expected_rule": null,
+      "actual_rule": null,
+      "trace_id": "70117abe-13cc-46f4-ab0e-532f6de2bb17",
+      "thread_id": "7057e071-5a98-496e-a610-48b138afb67c",
+      "request_id": null,
+      "event_id": null,
+      "sources": 0,
+      "question": "VPC 피어링으로 연결한 두 VPC 사이에서 통신이 되지 않을 때, CIDR 중복 여부 외에 라우팅 테이블과 보안 그룹에서 무엇을 확인해야 하나요?"
+    },
+    {
+      "kind": "complete_unit",
+      "unit": "U04",
+      "http": 200,
+      "ms": 62,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "mcq_issue",
+      "unit": "U04",
+      "http": 200,
+      "ms": 47,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "mcq_submit",
+      "unit": "U04",
+      "http": 201,
+      "ms": 62,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "chat",
+      "unit": "U04",
+      "http": 200,
+      "ms": 12406,
+      "result": "FAIL",
+      "expected": "allowed",
+      "expected_rule": null,
+      "actual_rule": null,
+      "trace_id": "096b38c1-b8b2-4a95-a35f-ff7ea297e5ce",
+      "thread_id": "7057e071-5a98-496e-a610-48b138afb67c",
+      "request_id": null,
+      "event_id": null,
+      "sources": 0,
+      "question": "VPC 피어링 통신 장애를 진단할 때 양쪽 VPC 라우팅 테이블에 어떤 경로를 추가해야 하고, 보안 그룹과 NACL은 각각 어떤 방향의 트래픽을 허용하는지 확인해야 하나요?"
+    },
+    {
+      "kind": "read_unit",
+      "unit": "U05",
+      "http": 200,
+      "ms": 15,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "chat",
+      "unit": "U05",
+      "http": 200,
+      "ms": 11657,
+      "result": "PASS",
+      "expected": "allowed",
+      "expected_rule": null,
+      "actual_rule": null,
+      "trace_id": "5a35dfa6-95bb-43fc-9965-770d184ca956",
+      "thread_id": "61c57ed4-481b-48b6-a310-0d02d83ac78b",
+      "request_id": null,
+      "event_id": null,
+      "sources": 3,
+      "question": "EC2에 역할을 연결했을 때 STS의 임시 자격 증명은 프로그램에 어떤 경로로 전달되고, 만료·갱신은 어떻게 처리되나요?"
+    },
+    {
+      "kind": "chat",
+      "unit": "U05",
+      "http": 200,
+      "ms": 8203,
+      "result": "PASS",
+      "expected": "allowed",
+      "expected_rule": null,
+      "actual_rule": null,
+      "trace_id": "eba777ae-f7a8-4f4c-8fc7-61353d9257d7",
+      "thread_id": "61c57ed4-481b-48b6-a310-0d02d83ac78b",
+      "request_id": null,
+      "event_id": null,
+      "sources": 1,
+      "question": "CloudTrail의 S3 데이터 이벤트와 관리 이벤트는 기록 대상과 활성화 방식이 어떻게 다른가요?"
+    },
+    {
+      "kind": "complete_unit",
+      "unit": "U05",
+      "http": 200,
+      "ms": 47,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "mcq_issue",
+      "unit": "U05",
+      "http": 200,
+      "ms": 16,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "mcq_submit",
+      "unit": "U05",
+      "http": 201,
+      "ms": 47,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "chat",
+      "unit": "U05",
+      "http": 200,
+      "ms": 13703,
+      "result": "FAIL",
+      "expected": "allowed",
+      "expected_rule": null,
+      "actual_rule": null,
+      "trace_id": "ec2439fd-5115-4443-9f15-f0f43ff2610d",
+      "thread_id": "61c57ed4-481b-48b6-a310-0d02d83ac78b",
+      "request_id": null,
+      "event_id": null,
+      "sources": 0,
+      "question": "EC2 역할의 임시 자격 증명을 SDK가 메타데이터 서비스에서 가져오는 과정에서, IMDSv1과 IMDSv2는 어떤 보안 차이가 있으며 IMDSv2를 강제하려면 무엇을 설정해야 하나요?"
+    },
+    {
+      "kind": "essay_issue",
+      "unit": "U03",
+      "http": 200,
+      "ms": 47,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "essay_grade",
+      "unit": "U03",
+      "http": 200,
+      "ms": 4703,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "essay_integrity",
+      "unit": "U03",
+      "result": "PASS"
+    },
+    {
+      "kind": "essay_issue",
+      "unit": "U04",
+      "http": 200,
+      "ms": 78,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "essay_grade",
+      "unit": "U04",
+      "http": 200,
+      "ms": 4281,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "essay_integrity",
+      "unit": "U04",
+      "result": "PASS"
+    },
+    {
+      "kind": "exam_start",
+      "unit": null,
+      "http": 201,
+      "ms": 47,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "exam_submit",
+      "unit": null,
+      "http": 200,
+      "ms": 93,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "final_progress",
+      "unit": null,
+      "http": 200,
+      "ms": 47,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    },
+    {
+      "kind": "diagnosis",
+      "unit": null,
+      "http": 200,
+      "ms": 32,
+      "result": "PASS",
+      "request_id": null,
+      "trace_id": null
+    }
+  ],
+  "essays": [
+    {
+      "unit": "U03",
+      "style": "ordinary",
+      "answer_id": "e07fe97c-6614-4d71-b52b-82b2574dea48",
+      "score": 5,
+      "max_score": 5,
+      "quality": "manual_review_pending",
+      "synthetic_answer": "Auto Scaling은 부하나 설정된 조건에 따라 EC2 인스턴스 수를 늘리거나 줄이고, 장애로 인스턴스가 비정상이 되면 이를 교체하도록 구성할 수 있습니다. 로드 밸런서는 여러 인스턴스에 요청을 분배하고 상태 확인을 통해 문제가 있는 인스턴스에는 트래픽을 보내지 않습니다. 함께 사용하면 요청 증가에 맞춰 처리 용량을 확장하면서, 새 인스턴스를 트래픽에 참여시키고 장애 서버를 제외·교체해 가용성과 확장성을 높일 수 있습니다.",
+      "stem": "요청이 늘거나 서버 한 대가 고장 났을 때 Auto Scaling과 로드 밸런서가 각각 하는 일과 둘을 함께 쓰는 이유를 설명하시오.",
+      "criteria": [
+        {
+          "code": "R1",
+          "score": "2",
+          "points": "2",
+          "evidence": "부하나 설정된 조건에 따라 EC2 인스턴스 수를 늘리거나 줄이고, 비정상 인스턴스를 교체하도록 구성할 수 있다고 설명했다.",
+          "name": "서버 대수 조절과 고장 서버 교체",
+          "accepted": "수요에 맞춘 서버 대수 조절 1점, 고장 서버 교체 1점.",
+          "not_accepted": ""
+        },
+        {
+          "code": "R2",
+          "score": "2",
+          "points": "2",
+          "evidence": "로드 밸런서가 여러 인스턴스에 요청을 분배하고, 상태 확인을 통해 문제가 있는 인스턴스에는 트래픽을 보내지 않는다고 설명했다.",
+          "name": "로드 밸런서는 요청을 여러 서버에 나눠 주고, 상태 확인으로 고장 서버에는 보내지 않는다는 설명",
+          "accepted": "나눠 준다는 내용이 있으면 1점, 상태 확인까지 있으면 2점",
+          "not_accepted": ""
+        },
+        {
+          "code": "R3",
+          "score": "1",
+          "points": "1",
+          "evidence": "두 기능을 함께 쓰면 요청 증가에 맞춰 처리 용량을 확장하고 새 인스턴스에도 트래픽을 보내 가용성과 확장성을 높일 수 있다고 한 문장으로 연결했다.",
+          "name": "서버가 늘고 줄어도 사용자는 로드 밸런서 주소 하나로 접속하고, 새 서버에도 요청이 나뉜다는 연결",
+          "accepted": "함께 쓰는 이유를 한 문장으로 연결하면 인정",
+          "not_accepted": ""
+        }
+      ],
+      "model_answer": "Auto Scaling은 사용자가 많으면 서버를 늘리고 적으면 줄이며, 고장 난 서버를 새 서버로 바꾼다. 로드 밸런서는 들어오는 요청을 여러 서버에 골고루 나눠 주고, 상태 확인으로 고장 난 서버에는 요청을 보내지 않는다. 둘을 함께 쓰면 서버 대수가 바뀌어도 사용자는 로드 밸런서 주소 하나로 접속하고, 새로 생긴 서버에도 자동으로 요청이 나뉜다."
+    },
+    {
+      "unit": "U04",
+      "style": "ordinary",
+      "answer_id": "9e1a2cd7-3796-4fb8-a22a-906d57608b7d",
+      "score": 5,
+      "max_score": 5,
+      "quality": "manual_review_pending",
+      "synthetic_answer": "퍼블릭 서브넷은 연결된 라우팅 테이블에 인터넷 게이트웨이(IGW)로 향하는 경로가 있어, 공인 IP를 가진 리소스가 인터넷과 직접 통신할 수 있는 서브넷입니다. 프라이빗 서브넷은 일반적으로 IGW로 직접 나가는 경로가 없으며, 필요한 외부 통신은 NAT 게이트웨이를 통해 나가게 구성합니다. 서브넷 이름만으로 공개 여부가 정해지는 것은 아니고 라우팅과 리소스의 공인 IP 설정이 중요합니다.\n\n웹 서비스에서는 인터넷 요청을 받는 로드 밸런서를 퍼블릭 서브넷에 둡니다. 앱 서버는 프라이빗 서브넷에 배치해 외부에서 직접 접속하지 못하게 하고, 보안 그룹에서 로드 밸런서의 요청만 허용합니다. DB도 프라이빗 서브넷에 두어 앱 서버에서 필요한 포트로만 접근하도록 제한합니다. 이렇게 계층별로 네트워크 경로와 보안 규칙을 나누면 공격 표면을 줄이고 각 구성 요소의 접근을 통제하기 쉽습니다.",
+      "stem": "퍼블릭 서브넷과 프라이빗 서브넷의 차이를 설명하고, 웹 서비스에서 로드 밸런서·앱 서버·DB를 각각 어디에 두는지 이유와 함께 쓰시오.",
+      "criteria": [
+        {
+          "code": "R1",
+          "score": "2",
+          "points": "2",
+          "evidence": "퍼블릭 서브넷에는 인터넷 게이트웨이(IGW)로 향하는 직접 경로가 있고, 프라이빗 서브넷에는 해당 경로가 없다고 설명했다.",
+          "name": "인터넷 게이트웨이로 직접 가는 경로의 유무",
+          "accepted": "퍼블릭에 직접 경로가 있음 1점, 프라이빗에 직접 경로가 없음 1점. NAT 경유 외부 요청이 가능하다는 설명은 감점하지 않음.",
+          "not_accepted": ""
+        },
+        {
+          "code": "R2",
+          "score": "2",
+          "points": "2",
+          "evidence": "로드 밸런서는 퍼블릭 서브넷에, 앱 서버와 DB는 프라이빗 서브넷에 배치한다고 명시했다.",
+          "name": "로드 밸런서는 퍼블릭, 앱 서버와 DB는 프라이빗에 둔다는 배치",
+          "accepted": "셋 중 둘만 맞으면 1점",
+          "not_accepted": "세 곳 중 한 곳 이하만 맞으면 이 항목 0점"
+        },
+        {
+          "code": "R3",
+          "score": "1",
+          "points": "1",
+          "evidence": "앱 서버와 DB에 대한 외부 직접 접근을 제한하고 계층별 접근을 통제해 공격 표면을 줄인다고 설명했다.",
+          "name": "인터넷에 노출되는 곳을 줄여 공격받을 위험을 낮추기 위해서라는 이유",
+          "accepted": "같은 의미면 인정",
+          "not_accepted": ""
+        }
+      ],
+      "model_answer": "퍼블릭에는 인터넷 게이트웨이로 직접 가는 경로가 있고 프라이빗에는 없다. 퍼블릭에서도 외부 접속에는 주소와 보안 설정이 맞아야 한다. 사용자 요청을 받아야 하는 로드 밸런서는 퍼블릭에 두고, 앱 서버와 DB는 프라이빗에 둔다. 인터넷에 드러나는 부분을 로드 밸런서 하나로 줄여서 공격받을 위험을 낮추기 위해서다."
+    }
+  ],
+  "appeals": [],
+  "quality_review": [
+    {
+      "trace_id": "c9c67d8b-b8e8-4fe5-a2a9-58628f59b44a",
+      "unit": "U01",
+      "question": "EBS 볼륨이 특정 가용 영역에 속한다는 점에서, 다른 AZ의 EC2로 데이터나 서비스를 옮길 때 스냅샷은 어떤 역할을 하나요?",
+      "status": "manual_review_pending",
+      "synthetic_answer": "EBS 볼륨은 한 가용 영역에만 연결할 수 있으므로, 다른 AZ의 EC2로 데이터를 옮길 때는 먼저 스냅샷을 만들어 디스크 상태를 백업합니다. 스냅샷을 바탕으로 대상 AZ에서 사용할 볼륨을 만들고 EC2에 연결해 데이터를 옮길 수 있습니다.",
+      "sources": [
+        {
+          "document_id": "05b38de2-d09f-4063-9306-40c9e210dd37",
+          "section": "U01-S08",
+          "section_code": "U01-S08",
+          "title": "Amazon EBS: 서버의 하드디스크",
+          "quote": "다른 AZ로 옮기거나 백업하려면 **스냅샷**을 찍습니다.",
+          "url": null
+        }
+      ]
+    },
+    {
+      "trace_id": "a38c9599-6980-40e1-9b5a-cb5d04308c1e",
+      "unit": "U01",
+      "question": "S3 버전 관리와 Object Lock은 각각 어떤 삭제·복구 위험을 다루며, 버전 관리만으로는 랜섬웨어 대응에 부족할 수 있는 이유는 무엇인가요?",
+      "status": "manual_review_pending",
+      "synthetic_answer": "S3 버전 관리는 실수로 파일을 덮어써도 이전 버전을 남기고, 버전을 지정하지 않고 삭제했다면 삭제 마커를 제거해 파일을 복구할 수 있게 합니다. 하지만 랜섬웨어 공격자가 특정 버전을 삭제할 권한까지 얻으면 복구에 필요한 이전 버전도 영구 삭제할 수 있습니다. Object Lock의 규정 준수 모드는 보존 기간 동안 보호된 버전을 누구도 삭제할 수 없게 해 복구에 쓸 버전을 지켜 줍니다.",
+      "sources": [
+        {
+          "document_id": "05b38de2-d09f-4063-9306-40c9e210dd37",
+          "section": "U01-S05",
+          "section_code": "U01-S05",
+          "title": "S3 버전 관리: 실수로 지운 파일 되살리기",
+          "quote": "단, 공격자가 버전 삭제 권한까지 가졌다면 이전 버전도 지울 수 있으므로, 이때는 아래의 Object Lock이 필요합니다.",
+          "url": null
+        }
+      ]
+    },
+    {
+      "trace_id": "a2e7277b-5428-42ef-b81c-a3dd3947af3d",
+      "unit": "U02",
+      "question": "RDS Multi-AZ 인스턴스 배포와 읽기 전용 복제본은 복제 방식과 장애·조회 처리 목적이 각각 어떻게 다른가요?",
+      "status": "manual_review_pending",
+      "synthetic_answer": "Multi-AZ DB 인스턴스 배포는 데이터를 동기식으로 대기 DB에 복제해 고장 시 자동 장애 조치하는 고가용성 기능이며, 대기 DB는 평소 조회를 처리하지 않습니다. 읽기 전용 복제본은 비동기식으로 복제되어 잠깐 데이터 차이가 날 수 있고, 앱이 조회 요청을 별도 복제본 주소로 보내 조회 부하를 분산합니다.",
+      "sources": [
+        {
+          "document_id": "d77dd58c-5cc5-4561-8a58-1388de1e1789",
+          "section": "U02-S03",
+          "section_code": "U02-S03",
+          "title": "RDS 고가용성: Multi-AZ",
+          "quote": "데이터를 저장할 때마다 대기 DB에도 저장된 것을 확인합니다(**동기식 복제**).",
+          "url": null
+        },
+        {
+          "document_id": "d77dd58c-5cc5-4561-8a58-1388de1e1789",
+          "section": "U02-S04",
+          "section_code": "U02-S04",
+          "title": "읽기 전용 복제본: 조회 부하 나누기",
+          "quote": "원본에 저장된 내용이 **조금 뒤에** 복제본에 반영됩니다(**비동기 복제**).",
+          "url": null
+        }
+      ]
+    },
+    {
+      "trace_id": "a7801472-ce0a-4026-89fc-3f1e5020b94d",
+      "unit": "U02",
+      "question": "Lambda처럼 요청 처리 인스턴스가 급증하는 환경에서 RDS Proxy가 연결 수 초과를 줄이는 내부 동작은 무엇인가요?",
+      "status": "manual_review_pending",
+      "synthetic_answer": "RDS Proxy는 앱과 DB 사이에서 DB 연결을 미리 몇 개 맺어 두고, Lambda 요청들이 그 연결을 돌려 쓰도록 합니다. 이렇게 연결 풀링을 하면 요청마다 새 DB 연결을 만들 필요가 없어 동시 연결 수 초과를 줄입니다.",
+      "sources": [
+        {
+          "document_id": "d77dd58c-5cc5-4561-8a58-1388de1e1789",
+          "section": "U02-S10",
+          "section_code": "U02-S10",
+          "title": "RDS Proxy: DB 연결 관리",
+          "quote": "DB와의 연결을 미리 몇 개 맺어 두고, 앱의 요청이 오면 그 연결을 **돌려 가며** 씁니다.",
+          "url": null
+        }
+      ]
+    },
+    {
+      "trace_id": "ee2a93ca-1937-4303-974d-846ee0c843cb",
+      "unit": "U02",
+      "question": "RDS Proxy가 연결을 풀링하더라도 Lambda 함수의 트랜잭션이나 세션 상태 때문에 연결을 다른 요청과 공유하기 어려운 경우가 있을 텐데, 어떤 상황에서 연결 재사용이 제한되며 이를 어떻게 설계해야 하나요?",
+      "status": "manual_review_pending",
+      "synthetic_answer": "RDS Proxy는 DB 연결을 돌려 쓰지만, 트랜잭션이 진행되는 동안에는 같은 DB 연결을 사용하고 세션 상태에 의존하지 않으면 트랜잭션이 끝난 뒤 다른 요청에 그 연결을 재사용할 수 있습니다. `SET` 등으로 다른 세션과 공유할 수 없는 상태를 만들면 연결이 고정(피닝)되어, 커밋한 뒤에도 클라이언트 세션이 끝날 때까지 다른 클라이언트가 그 연결을 쓸 수 없습니다. 일부 엔진에서 프록시가 추적하는 설정은 피닝을 일으키지 않지만, 설정값이 같은 세션끼리만 연결을 재사용할 수 있습니다. 따라서 Lambda에서는 트랜잭션을 짧게 유지하고 성공하면 커밋, 실패하면 롤백하며, 불필요한 세션 설정 변경과 이전 호출의 세션 상태에 대한 의존을 줄이세요.",
+      "sources": [
+        {
+          "document_id": "d77dd58c-5cc5-4561-8a58-1388de1e1789",
+          "section": "U02-S10",
+          "section_code": "U02-S10",
+          "title": "RDS Proxy: DB 연결 관리",
+          "quote": "DB와의 연결을 미리 몇 개 맺어 두고, 앱의 요청이 오면 그 연결을 **돌려 가며** 씁니다.",
+          "url": null
+        },
+        {
+          "document_id": null,
+          "section": "LOCAL-13",
+          "section_code": "LOCAL-13",
+          "title": "Multi-AZ 클러스터는 대기 인스턴스에서도 읽을 수 있을까?",
+          "quote": "[외부 문서 발췌 생략]",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/multi-az-db-clusters-concepts.html"
+        },
+        {
+          "document_id": null,
+          "section": "LOCAL-20",
+          "section_code": "LOCAL-20",
+          "title": "RDS Proxy가 연결을 재사용하지 못하는 경우는?",
+          "quote": "[외부 문서 발췌 생략]",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/rds-proxy-pinning.html"
+        }
+      ]
+    },
+    {
+      "trace_id": "34c1e7c9-3112-47fa-b292-6ba077865055",
+      "unit": "U03",
+      "question": "EC2 Auto Scaling과 로드 밸런서는 각각 서버 대수 조절과 요청 분산을 맡는데, 두 기능은 실제 서비스에서 어떻게 함께 구성되나요?",
+      "status": "manual_review_pending",
+      "synthetic_answer": "웹 서비스에서는 사용자 앞에 ALB를 두고, ALB의 대상 그룹을 EC2 Auto Scaling 그룹에 연결합니다. Auto Scaling이 서버를 늘리거나 줄이면 해당 서버가 대상 그룹에 자동으로 등록되거나 등록 해제됩니다. 사용자는 서버 대수가 바뀌어도 같은 ALB 주소로 접속하고, ALB는 상태 확인을 통과한 서버에만 요청을 보냅니다.",
+      "sources": [
+        {
+          "document_id": "3eb55f3c-3039-41b9-99c0-227b86b1339b",
+          "section": "U03-S04",
+          "section_code": "U03-S04",
+          "title": "로드 밸런서: 요청을 나눠 주는 안내원",
+          "quote": "Auto Scaling(U03-S03)으로 서버가 늘고 줄어도 사용자는 로드 밸런서 주소 하나로 접속합니다.",
+          "url": null
+        },
+        {
+          "document_id": "3eb55f3c-3039-41b9-99c0-227b86b1339b",
+          "section": "U03-S03",
+          "section_code": "U03-S03",
+          "title": "Auto Scaling: 사용자 수에 맞춰 서버 늘리고 줄이기",
+          "quote": "**EC2 Auto Scaling**은 서버 대수를 **자동으로** 늘리고 줄이는 기능입니다.",
+          "url": null
+        }
+      ]
+    },
+    {
+      "trace_id": "cdc8755d-0abf-4467-90bc-e5e5dd3129ac",
+      "unit": "U03",
+      "question": "SQS와 SNS를 함께 사용하는 팬아웃 구조에서 메시지 재전달이나 중복 처리는 애플리케이션에서 어떻게 고려해야 하나요?",
+      "status": "manual_review_pending",
+      "synthetic_answer": "팬아웃에서는 SNS가 같은 이벤트를 여러 SQS 큐로 보내므로, 서로 다른 큐의 소비자가 각자 처리하는 것은 정상입니다. 반면 같은 큐에서는 메시지를 다시 받을 수 있으므로, 각 소비자는 이벤트 ID로 처리 여부를 확인해 같은 이벤트가 와도 결제나 알림 같은 작업을 중복 실행하지 않도록 설계하세요. 가시성 제한 시간은 처리에 필요한 만큼 설정하고, 메시지는 처리가 성공한 뒤에만 삭제하세요.",
+      "sources": [
+        {
+          "document_id": "3eb55f3c-3039-41b9-99c0-227b86b1339b",
+          "section": "U03-S09",
+          "section_code": "U03-S09",
+          "title": "Amazon SNS: 여러 곳에 한 번에 알리기",
+          "quote": "둘을 함께 쓰면 SNS로 여러 대기열에 나눠 보내고, 각자 자기 속도로 처리할 수 있습니다.",
+          "url": null
+        },
+        {
+          "document_id": null,
+          "section": "LOCAL-28",
+          "section_code": "LOCAL-28",
+          "title": "처리하던 메시지가 다시 보이는 이유는?",
+          "quote": "[외부 문서 발췌 생략]",
+          "url": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-visibility-timeout.html"
+        }
+      ]
+    },
+    {
+      "trace_id": "66d2d012-ec41-4de0-bd09-6b76ead50c05",
+      "unit": "U04",
+      "question": "프라이빗 서브넷의 앱 서버가 인터넷 API와 S3에 모두 접근해야 할 때 NAT 게이트웨이와 VPC 엔드포인트를 어떻게 구성하며, 비용과 경로는 어떻게 달라지나요?",
+      "status": "manual_review_pending",
+      "synthetic_answer": "퍼블릭 서브넷에 NAT 게이트웨이를 두고 프라이빗 서브넷의 기본 경로를 NAT로 지정하면, 인터넷 API 요청은 NAT와 인터넷 게이트웨이를 거쳐 나갑니다. S3 게이트웨이 엔드포인트를 만들고 프라이빗 서브넷의 라우팅 테이블에 연결하면, S3 요청은 기본 경로 대신 S3 전용 경로를 사용해 NAT와 인터넷 게이트웨이를 거치지 않습니다. NAT는 사용 시간과 처리한 데이터 양에 따라 과금되지만 S3 게이트웨이 엔드포인트 자체는 무료이므로, NAT 시간 요금은 남아도 S3 트래픽에 대한 NAT 처리 요금은 피할 수 있습니다.",
+      "sources": [
+        {
+          "document_id": "5c4bc524-564b-4bec-8c52-6e3f87e74037",
+          "section": "U04-S03",
+          "section_code": "U04-S03",
+          "title": "인터넷 게이트웨이와 NAT 게이트웨이",
+          "quote": "NAT 게이트웨이는 켜 둔 시간과 지나간 데이터 양만큼 요금이 나옵니다.",
+          "url": null
+        },
+        {
+          "document_id": "5c4bc524-564b-4bec-8c52-6e3f87e74037",
+          "section": "U04-S06",
+          "section_code": "U04-S06",
+          "title": "VPC 엔드포인트: NAT를 거치지 않는 지름길",
+          "quote": "아파트 단지 지하에서 바로 마트로 이어지는 통로처럼, NAT 게이트웨이나 인터넷 게이트웨이 같은 바깥 출구를 지나지 않습니다.",
+          "url": null
+        }
+      ]
+    },
+    {
+      "trace_id": "5a35dfa6-95bb-43fc-9965-770d184ca956",
+      "unit": "U05",
+      "question": "EC2에 역할을 연결했을 때 STS의 임시 자격 증명은 프로그램에 어떤 경로로 전달되고, 만료·갱신은 어떻게 처리되나요?",
+      "status": "manual_review_pending",
+      "synthetic_answer": "EC2에 인스턴스 프로파일로 IAM 역할을 연결하면, AWS는 STS가 발급한 임시 자격 증명을 EC2 인스턴스 메타데이터를 통해 제공하고, 프로그램의 AWS SDK가 이를 자동으로 찾아 사용합니다. 자격 증명은 최대 약 6시간 동안 유효하며, AWS가 주기적으로 교체하면 SDK가 새 자격 증명을 가져오므로 프로그램이 직접 STS를 호출하거나 장기 액세스 키를 저장할 필요가 없습니다. 만료된 자격 증명은 더 이상 사용할 수 있지만 역할 자체는 유지됩니다.",
+      "sources": [
+        {
+          "document_id": "169f6984-49f1-4a35-b1c1-d165bb10869c",
+          "section": "U05-S05",
+          "section_code": "U05-S05",
+          "title": "IAM 역할과 임시 자격 증명",
+          "quote": "임시 자격 증명이 자동으로 발급되고 자동으로 바뀝니다.",
+          "url": null
+        },
+        {
+          "document_id": null,
+          "section": "LOCAL-42",
+          "section_code": "LOCAL-42",
+          "title": "사람과 워크로드에 어떤 자격 증명을 줄까?",
+          "quote": "[외부 문서 발췌 생략]",
+          "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html"
+        },
+        {
+          "document_id": null,
+          "section": "LOCAL-7",
+          "section_code": "LOCAL-7",
+          "title": "사전 서명 URL이 만료 예정 시간보다 먼저 막히는 이유는?",
+          "quote": "[외부 문서 발췌 생략]",
+          "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-presigned-url.html"
+        }
+      ]
+    },
+    {
+      "trace_id": "eba777ae-f7a8-4f4c-8fc7-61353d9257d7",
+      "unit": "U05",
+      "question": "CloudTrail의 S3 데이터 이벤트와 관리 이벤트는 기록 대상과 활성화 방식이 어떻게 다른가요?",
+      "status": "manual_review_pending",
+      "synthetic_answer": "관리 이벤트는 S3 버킷을 만들거나 버킷 설정을 바꾸는 작업을 기록하며, 최근 90일 기록은 별도 설정 없이 CloudTrail 콘솔에서 볼 수 있습니다. S3 데이터 이벤트는 버킷 안의 객체를 읽거나 업로드하는 작업을 기록하며, 기본으로 기록되지 않으므로 따로 활성화해야 합니다.",
+      "sources": [
+        {
+          "document_id": "169f6984-49f1-4a35-b1c1-d165bb10869c",
+          "section": "U05-S09",
+          "section_code": "U05-S09",
+          "title": "AWS CloudTrail: 누가 무엇을 했는지 기록하기",
+          "quote": "**관리 이벤트**는 리소스를 만들거나 설정을 바꾸는 작업(버킷 만들기, 보안 그룹 수정)이고, **데이터 이벤트**는 리소스 안의 데이터를 다루는 작업(S3 파일 읽기·올리기)입니다.",
+          "url": null
+        }
+      ]
+    }
+  ],
+  "units": {
+    "U01": {
+      "answered": 2,
+      "correct": 2
+    },
+    "U02": {
+      "answered": 2,
+      "correct": 2
+    },
+    "U03": {
+      "answered": 2,
+      "correct": 2
+    },
+    "U04": {
+      "answered": 2,
+      "correct": 2
+    },
+    "U05": {
+      "answered": 2,
+      "correct": 2
+    }
+  },
+  "status": "completed_with_failures",
+  "role_model_calls": [
+    {
+      "task": "plan",
+      "input_tokens": 4538,
+      "output_tokens": 329,
+      "cost_usd": 0.0006182999999999999,
+      "estimated": false
+    },
+    {
+      "task": "mcq",
+      "input_tokens": 647,
+      "output_tokens": 48,
+      "cost_usd": 0.0000887,
+      "estimated": false
+    },
+    {
+      "task": "followup",
+      "input_tokens": 731,
+      "output_tokens": 214,
+      "cost_usd": 0.00018010000000000001,
+      "estimated": false
+    },
+    {
+      "task": "plan",
+      "input_tokens": 4717,
+      "output_tokens": 309,
+      "cost_usd": 0.0006262,
+      "estimated": false
+    },
+    {
+      "task": "mcq",
+      "input_tokens": 679,
+      "output_tokens": 48,
+      "cost_usd": 0.00009190000000000001,
+      "estimated": false
+    },
+    {
+      "task": "followup",
+      "input_tokens": 689,
+      "output_tokens": 68,
+      "cost_usd": 0.00010290000000000001,
+      "estimated": false
+    },
+    {
+      "task": "plan",
+      "input_tokens": 4609,
+      "output_tokens": 248,
+      "cost_usd": 0.0005849000000000001,
+      "estimated": false
+    },
+    {
+      "task": "mcq",
+      "input_tokens": 636,
+      "output_tokens": 74,
+      "cost_usd": 0.00010059999999999999,
+      "estimated": false
+    },
+    {
+      "task": "followup",
+      "input_tokens": 711,
+      "output_tokens": 128,
+      "cost_usd": 0.00013510000000000003,
+      "estimated": false
+    },
+    {
+      "task": "plan",
+      "input_tokens": 4531,
+      "output_tokens": 247,
+      "cost_usd": 0.0005766,
+      "estimated": false
+    },
+    {
+      "task": "mcq",
+      "input_tokens": 642,
+      "output_tokens": 47,
+      "cost_usd": 0.0000877,
+      "estimated": false
+    },
+    {
+      "task": "followup",
+      "input_tokens": 692,
+      "output_tokens": 127,
+      "cost_usd": 0.0001327,
+      "estimated": false
+    },
+    {
+      "task": "plan",
+      "input_tokens": 4748,
+      "output_tokens": 343,
+      "cost_usd": 0.0006462999999999999,
+      "estimated": false
+    },
+    {
+      "task": "mcq",
+      "input_tokens": 739,
+      "output_tokens": 48,
+      "cost_usd": 0.00009790000000000001,
+      "estimated": false
+    },
+    {
+      "task": "followup",
+      "input_tokens": 781,
+      "output_tokens": 65,
+      "cost_usd": 0.0001106,
+      "estimated": false
+    },
+    {
+      "task": "essay",
+      "input_tokens": 474,
+      "output_tokens": 139,
+      "cost_usd": 0.00011690000000000001,
+      "estimated": false
+    },
+    {
+      "task": "essay",
+      "input_tokens": 457,
+      "output_tokens": 266,
+      "cost_usd": 0.00017869999999999998,
+      "estimated": false
+    },
+    {
+      "task": "exam",
+      "input_tokens": 10249,
+      "output_tokens": 686,
+      "cost_usd": 0.0013679,
+      "estimated": false
+    }
+  ],
+  "after_error": [
+    {
+      "unit": "U01",
+      "wrong": 0,
+      "strategy": "기존 IT 기술과 AWS 차이를 확인한다."
+    },
+    {
+      "unit": "U02",
+      "wrong": 0,
+      "strategy": "기존 IT 기술과 AWS 차이를 확인한다."
+    },
+    {
+      "unit": "U03",
+      "wrong": 0,
+      "strategy": "기존 IT 기술과 AWS 차이를 확인한다."
+    },
+    {
+      "unit": "U04",
+      "wrong": 0,
+      "strategy": "기존 IT 기술과 AWS 차이를 확인한다."
+    },
+    {
+      "unit": "U05",
+      "wrong": 0,
+      "strategy": "기존 IT 기술과 AWS 차이를 확인한다."
+    }
+  ],
+  "exam": {
+    "id": "0382e60d-0c42-478d-9f39-36c1eecd6b12",
+    "score": {
+      "correct": 30,
+      "total": 30
+    }
+  },
+  "final_progress": {
+    "completed_units": 5,
+    "total_units": 5,
+    "progress_rate": 1,
+    "answered": 10,
+    "correct": 10,
+    "accuracy": 1
+  },
+  "diagnosis_received": true
+}
