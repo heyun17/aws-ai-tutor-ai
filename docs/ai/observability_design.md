@@ -1,6 +1,6 @@
 # OpenTelemetry 기반 AI 실행 추적 및 관측성 설계
 
-> 공개용 발췌본: 본문에는 당시 원본 자료와 실행 환경을 설명한 부분이 포함되어 있다. 공동 변경 코드, 원본 ZIP/모델, 문제은행 및 상세 실험 원문은 이 저장소에 포함하지 않는다. 수치와 검증 범위는 원본 기록을 유지했다.
+> 공개용 기술 기록: 본문은 당시 원본 프로젝트의 실험 조건 및 결과를 설명한다. 공동 작성 전체 파일, 모델 가중치·배포 ZIP, 문제은행 및 상세 원문은 제외 또는 공개용으로 요약했다. 전체 서비스 실행용 저장소가 아니다.
 
 - 프로젝트: AWS AI Tutor
 - 담당: 박혜윤
@@ -195,17 +195,17 @@ Sol 3회 합계 7,442ms(70.4%), Luna 1회 3,130ms(29.6%). 하네스 이벤트 8�
 
 | 파일 | 역할 |
 |---|---|
-| `trace_hooks.py` (비공개 원본) | 컨텍스트·SDK·Exporter·Span |
-| `workflow.py` (비공개 원본) | LangGraph 노드 |
-| `retrieval.py` (비공개 원본) | 임베딩·검색 |
-| `integrate.py` (비공개 원본) | 공식 문서 검색 |
-| `metered_gateway.py` (비공개 원본) | 모델 호출 |
-| `runtime_harness.py` (비공개 원본) | 하네스 판정 |
-| `learning.py` (비공개 원본) | MCP |
-| `grade_review_rag.py` (비공개 원본) | 재평가 검색 |
-| `essay_api.py` (비공개 원본) | 서술형 평가 |
-| `appeal_api.py` (비공개 원본) | 성적 이의 |
-| `guardrail_appeal_api.py` (비공개 원본) | 오탐 신고 |
-| `verify_otel.py` (비공개 원본) | SDK 검증 |
+| [trace_hooks.py](../../backend/app/ai/engine/trace_hooks.py) | 컨텍스트·SDK·Exporter·Span |
+| [workflow.py](../../backend/app/ai/engine/workflow.py) | LangGraph 노드 |
+| [retrieval.py](../../backend/app/ai/engine/retrieval.py) | 임베딩·검색 |
+| [integrate.py](../../backend/app/ai/engine/integrate.py) | 공식 문서 검색 |
+| [metered_gateway.py](../../backend/app/ai/engine/metered_gateway.py) | 모델 호출 |
+| [runtime_harness.py](../../backend/app/ai/engine/runtime_harness.py) | 하네스 판정 |
+| [learning.py](../../backend/app/ai/engine/learning.py) | MCP |
+| [grade_review_rag.py](../../backend/app/ai/engine/grade_review_rag.py) | 재평가 검색 |
+| [essay_api.py](../../backend/app/ai/essay_api.py) | 서술형 평가 |
+| [appeal_api.py](../../backend/app/ai/appeal_api.py) | 성적 이의 |
+| [guardrail_appeal_api.py](../../backend/app/ai/guardrail_appeal_api.py) | 오탐 신고 |
+| [verify_otel.py](../../backend/tests/ai/verify_otel.py) | SDK 검증 |
 
-`기존 OpenTelemetry 기술 문서` (비공개 원본) · [실행 근거 발췌](evidence/otel/README.md). 소스 및 테스트가 저장소에 포함되어 있으므로 중복 ZIP은 보관하지 않는다.
+[기존 OpenTelemetry 기술 문서](opentelemetry.md) · [실행 근거 발췌](evidence/otel/README.md). 소스 및 테스트가 저장소에 포함되어 있으므로 중복 ZIP은 보관하지 않는다.
