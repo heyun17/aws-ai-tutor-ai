@@ -1,0 +1,7 @@
+{
+  "model": "cohere.embed-multilingual-v3",
+  "region": "ap-northeast-1",
+  "status": "incomplete",
+  "error": "An error occurred (AccessDeniedException) when calling the InvokeModel operation: Your account is currently being verified. Verification normally takes less than 2 hours. Until your account is verified, you may not have access to this operation. If you are still receiving this message after more than 2 hours, please let us know by writing to aws-verification@amazon.com. We appreciate your patience.",
+  "completed": 0
+}

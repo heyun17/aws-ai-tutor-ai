@@ -1,6 +1,6 @@
 # RAG 설계 및 검색 성능 평가 보고서
 
-> 공개용 발췌본: 본문에는 당시 원본 자료와 실행 환경을 설명한 부분이 포함되어 있다. 공동 변경 코드, 원본 ZIP/모델, 문제은행 및 상세 실험 원문은 이 저장소에 포함하지 않는다. 수치와 검증 범위는 원본 기록을 유지했다.
+> 공개용 기술 기록: 본문은 당시 원본 프로젝트의 실험 조건 및 결과를 설명한다. 공동 작성 전체 파일, 모델 가중치·배포 ZIP, 문제은행 및 상세 원문은 제외 또는 공개용으로 요약했다. 전체 서비스 실행용 저장소가 아니다.
 
 | 항목 | 내용 |
 |---|---|
@@ -344,15 +344,15 @@ Sol 평가 모델에는 두 조건의 제시 순서를 섞어 제공하였다. �
 
 | 자료 | 내용 |
 |---|---|
-| `benchmark.py` (비공개 원본) | 임베딩 모델 비교 실험 코드 |
+| [benchmark.py](evidence/rag/embedding_benchmark/benchmark.py) | 임베딩 모델 비교 실험 코드 |
 | [embedding_benchmark/results/](evidence/rag/embedding_benchmark/results/) | 모델별 집계 및 90개 질의 상세 결과 |
-| `compare.py` (비공개 원본) | 청킹 전략 비교 실험 코드 |
+| [compare.py](evidence/rag/chunk_benchmark/compare.py) | 청킹 전략 비교 실험 코드 |
 | [chunk_benchmark/results/](evidence/rag/chunk_benchmark/results/) | 청킹 전략별 상세 결과 |
-| `evaluate.py` (비공개 원본) | 공식 문서 추가 전후 비교 코드 |
-| `cases.json` (비공개 원본) | 평가 질문 20개 및 핵심 사실 평가 기준 |
-| [공개용 집계 JSON](evidence/rag/aws_tutor_rag_official_ablation/summary.json) | 20문항 실제 결과 및 문항별 평가 근거 |
-| `rag_llm_evaluation.md` (비공개 원본) | 기존 RAG·LLM 평가 문서 |
-| `rag_official_ablation.md` (비공개 원본) | 공식 문서 비교 실험 기술 문서 |
-| `langgraph_integration.md` (비공개 원본) | LangGraph 통합 설계 문서 |
+| [evaluate.py](evidence/rag/aws_tutor_rag_official_ablation/evaluate.py) | 공식 문서 추가 전후 비교 코드 |
+| [cases.json](evidence/rag/aws_tutor_rag_official_ablation/cases.json) | 평가 질문 20개 및 핵심 사실 평가 기준 |
+| [공개용 발췌·집계](evidence/rag/aws_tutor_rag_official_ablation/summary.json) | 20문항 실제 결과 및 문항별 평가 근거 |
+| [rag_llm_evaluation.md](rag_llm_evaluation.md) | 기존 RAG·LLM 평가 문서 |
+| [rag_official_ablation.md](rag_official_ablation.md) | 공식 문서 비교 실험 기술 문서 |
+| [langgraph_integration.md](langgraph_integration.md) | LangGraph 통합 설계 문서 |
 
 2026-12-28 원본 결과를 재집계하여 위 지표와 일치함을 확인하였다. 모델을 다시 호출하거나 운영 환경을 변경하지 않았다.

@@ -1,0 +1,22 @@
+[
+{"id":"R01","unit":"U01","group":"basic","question":"S3와 EBS는 저장 방식과 용도가 어떻게 달라요?","facts":["S3는 객체 스토리지","EBS는 EC2에 연결하는 블록 스토리지"]},
+{"id":"R02","unit":"U01","group":"basic","question":"여러 EC2에서 동일한 파일을 공유하려면 어떤 스토리지가 적합해요?","facts":["EFS는 여러 인스턴스가 공유 가능한 파일 시스템","EBS와 달리 공유 파일 접근이 주 용도"]},
+{"id":"R03","unit":"U01","group":"detail","question":"S3 Object Lock 규정 준수 모드에서 보존 기간이 끝나기 전에 루트 사용자도 객체 버전을 영구 삭제할 수 있나요?","facts":["compliance 모드의 보호된 객체 버전은 보존 기간 중 삭제할 수 없음","루트 사용자도 예외가 아님"]},
+{"id":"R04","unit":"U01","group":"detail","question":"IAM 역할의 임시 자격 증명으로 만든 S3 사전 서명 URL은 URL 유효 기간보다 자격 증명이 먼저 만료되면 어떻게 되나요?","facts":["역할 자격 증명이 만료되면 URL도 더 이상 유효하지 않음","URL에 설정한 만료 시간이 더 길더라도 임시 자격 증명의 수명을 넘지 못함"]},
+{"id":"R05","unit":"U02","group":"basic","question":"관계형 데이터베이스를 AWS에서 관리형으로 운영하려면 RDS에서 무엇을 대신 관리해 주나요?","facts":["RDS는 관리형 관계형 데이터베이스","백업·패치 등 운영 작업 일부를 AWS가 담당"]},
+{"id":"R06","unit":"U02","group":"basic","question":"읽기 전용 복제본과 Multi-AZ DB 인스턴스 배포는 왜 목적이 다른가요?","facts":["읽기 전용 복제본은 읽기 부하 분산","Multi-AZ DB 인스턴스 배포는 고가용성과 장애 조치"]},
+{"id":"R07","unit":"U02","group":"detail","question":"Lambda 수백 개가 동시에 RDS PostgreSQL에 연결해 연결 수를 초과해요. RDS Proxy는 어떤 방식으로 DB 연결 부담을 줄이나요?","facts":["RDS Proxy는 DB 연결 풀링 및 기존 연결 재사용","연결 폭증으로 인한 데이터베이스 부담 완화"]},
+{"id":"R08","unit":"U02","group":"detail","question":"RDS for PostgreSQL 시점 복원에서 기존 운영 DB가 그대로 덮어써지나요, 아니면 별도의 DB 인스턴스가 생성되나요?","facts":["시점 복원은 새로운 DB 인스턴스를 생성","기존 원본 DB를 자동으로 덮어쓰지 않음"]},
+{"id":"R09","unit":"U03","group":"basic","question":"Auto Scaling과 로드 밸런서를 함께 쓰면 각각 어떤 일을 하나요?","facts":["Auto Scaling은 인스턴스 수 조절","로드 밸런서는 대상에게 요청을 분산"]},
+{"id":"R10","unit":"U03","group":"basic","question":"SNS와 SQS는 각각 어떤 상황에 쓰고 둘을 함께 쓰면 어떤 점이 좋은가요?","facts":["SNS는 게시 구독 및 여러 대상에 메시지 전달","SQS는 메시지를 큐에 보관하고 소비자가 처리"]},
+{"id":"R11","unit":"U03","group":"detail","question":"SQS에서 메시지를 소비자가 읽은 후 처리하다 실패했어요. Visibility timeout과 DeleteMessage는 어떤 관계인가요?","facts":["visibility timeout 동안 다른 소비자에게 메시지가 일시적으로 보이지 않음","삭제하지 않고 timeout이 만료되면 다시 처리할 수 있음"]},
+{"id":"R12","unit":"U03","group":"detail","question":"API Gateway 사용량 계획의 quota나 throttle을 설정하면 클라이언트 요청 수를 절대로 넘길 수 없는 강제 제한으로 보장되나요?","facts":["사용량 계획 제한은 best effort","엄격한 비용 또는 접근 통제 수단으로 의존해서는 안 됨"]},
+{"id":"R13","unit":"U04","group":"basic","question":"퍼블릭 서브넷과 프라이빗 서브넷의 차이는 무엇인가요?","facts":["퍼블릭 서브넷은 인터넷 게이트웨이 경로가 있음","프라이빗 서브넷은 직접 인터넷 게이트웨이 경로가 없음"]},
+{"id":"R14","unit":"U04","group":"basic","question":"프라이빗 서브넷의 서버가 외부 인터넷에 요청을 보낼 때 NAT 게이트웨이가 왜 필요한가요?","facts":["프라이빗 리소스가 외부로 연결할 수 있도록 함","외부에서 시작하는 연결을 직접 허용하지 않음"]},
+{"id":"R15","unit":"U04","group":"detail","question":"보안 그룹의 인바운드 허용 규칙으로 요청을 받았다면 해당 응답을 위한 아웃바운드 규칙도 별도로 추가해야 하나요? 네트워크 ACL과 비교해 주세요.","facts":["보안 그룹은 stateful, 허용된 요청의 응답은 별도 반대 방향 규칙 없이 허용","네트워크 ACL은 stateless이므로 양방향 규칙 필요"]},
+{"id":"R16","unit":"U04","group":"detail","question":"프라이빗 서브넷에서 S3로 가는 NAT 데이터 처리 요금을 아끼려면 어떤 엔드포인트를 라우팅 테이블에 연결해야 하나요?","facts":["S3 게이트웨이 VPC 엔드포인트","해당 서브넷 라우팅 테이블에 연결하여 S3 트래픽을 NAT 없이 전달"]},
+{"id":"R17","unit":"U05","group":"basic","question":"IAM 사용자와 IAM 역할의 차이를 초보자도 알 수 있게 설명해 주세요.","facts":["IAM 사용자는 특정 사용자/주체를 위한 항구적 IAM 자격","IAM 역할은 맡아서 사용하는 권한이며 임시 자격 증명 사용"]},
+{"id":"R18","unit":"U05","group":"basic","question":"AWS WAF와 Shield는 각각 어떤 공격을 막기 위한 서비스인가요?","facts":["WAF는 웹 요청 필터링 및 SQL 인젝션 등 웹 공격 대응","Shield는 DDoS 보호"]},
+{"id":"R19","unit":"U05","group":"detail","question":"CloudTrail에서 IAM 정책 변경 기록과 S3 객체 GetObject 기록을 모두 수집하려면 관리 이벤트와 데이터 이벤트를 어떻게 구분해야 하나요?","facts":["IAM 정책 변경은 관리 이벤트","S3 GetObject는 데이터 이벤트이며 별도로 데이터 이벤트 수집을 설정해야 함"]},
+{"id":"R20","unit":"U05","group":"detail","question":"KMS를 사용하는 봉투 암호화에서 실제 데이터를 암호화하는 키와 그 키를 보호하는 KMS 키의 역할은 어떻게 다른가요?","facts":["데이터 키로 실제 데이터 암호화","KMS 키가 데이터 키를 암호화하거나 복호화해 보호"]}
+]

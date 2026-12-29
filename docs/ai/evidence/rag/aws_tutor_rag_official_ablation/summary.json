@@ -91,5 +91,447 @@
     "estimated_llm_usd": 0.235988,
     "query_embeddings": 20
   },
-  "publication_note": "Summary extracted from original experiment; question text, source excerpts, IDs and full responses withheld."
+  "rows": [
+    {
+      "id": "R12",
+      "group": "detail",
+      "unit": "U03",
+      "official_retrieved": 3,
+      "internal_only": {
+        "judge": {
+          "coverage": 0,
+          "correct": 0,
+          "grounded": false,
+          "misleading": false
+        }
+      },
+      "with_official": {
+        "judge": {
+          "coverage": 2,
+          "correct": 2,
+          "grounded": true,
+          "misleading": false
+        }
+      }
+    },
+    {
+      "id": "R15",
+      "group": "detail",
+      "unit": "U04",
+      "official_retrieved": 3,
+      "internal_only": {
+        "judge": {
+          "coverage": 2,
+          "correct": 2,
+          "grounded": true,
+          "misleading": false
+        }
+      },
+      "with_official": {
+        "judge": {
+          "coverage": 2,
+          "correct": 2,
+          "grounded": true,
+          "misleading": false
+        }
+      }
+    },
+    {
+      "id": "R16",
+      "group": "detail",
+      "unit": "U04",
+      "official_retrieved": 3,
+      "internal_only": {
+        "judge": {
+          "coverage": 1,
+          "correct": 2,
+          "grounded": false,
+          "misleading": false
+        }
+      },
+      "with_official": {
+        "judge": {
+          "coverage": 2,
+          "correct": 2,
+          "grounded": true,
+          "misleading": false
+        }
+      }
+    },
+    {
+      "id": "R07",
+      "group": "detail",
+      "unit": "U02",
+      "official_retrieved": 3,
+      "internal_only": {
+        "judge": {
+          "coverage": 2,
+          "correct": 2,
+          "grounded": true,
+          "misleading": false
+        }
+      },
+      "with_official": {
+        "judge": {
+          "coverage": 2,
+          "correct": 0,
+          "grounded": false,
+          "misleading": false
+        }
+      }
+    },
+    {
+      "id": "R14",
+      "group": "basic",
+      "unit": "U04",
+      "official_retrieved": 3,
+      "internal_only": {
+        "judge": {
+          "coverage": 2,
+          "correct": 0,
+          "grounded": false,
+          "misleading": false
+        }
+      },
+      "with_official": {
+        "judge": {
+          "coverage": 2,
+          "correct": 0,
+          "grounded": false,
+          "misleading": false
+        }
+      }
+    },
+    {
+      "id": "R08",
+      "group": "detail",
+      "unit": "U02",
+      "official_retrieved": 3,
+      "internal_only": {
+        "judge": {
+          "coverage": 2,
+          "correct": 2,
+          "grounded": true,
+          "misleading": false
+        }
+      },
+      "with_official": {
+        "judge": {
+          "coverage": 2,
+          "correct": 2,
+          "grounded": true,
+          "misleading": false
+        }
+      }
+    },
+    {
+      "id": "R10",
+      "group": "basic",
+      "unit": "U03",
+      "official_retrieved": 3,
+      "internal_only": {
+        "judge": {
+          "coverage": 2,
+          "correct": 2,
+          "grounded": true,
+          "misleading": false
+        }
+      },
+      "with_official": {
+        "judge": {
+          "coverage": 2,
+          "correct": 2,
+          "grounded": true,
+          "misleading": false
+        }
+      }
+    },
+    {
+      "id": "R06",
+      "group": "basic",
+      "unit": "U02",
+      "official_retrieved": 3,
+      "internal_only": {
+        "judge": {
+          "coverage": 2,
+          "correct": 2,
+          "grounded": true,
+          "misleading": false
+        }
+      },
+      "with_official": {
+        "judge": {
+          "coverage": 2,
+          "correct": 0,
+          "grounded": false,
+          "misleading": false
+        }
+      }
+    },
+    {
+      "id": "R01",
+      "group": "basic",
+      "unit": "U01",
+      "official_retrieved": 3,
+      "internal_only": {
+        "judge": {
+          "coverage": 2,
+          "correct": 0,
+          "grounded": false,
+          "misleading": false
+        }
+      },
+      "with_official": {
+        "judge": {
+          "coverage": 2,
+          "correct": 2,
+          "grounded": true,
+          "misleading": false
+        }
+      }
+    },
+    {
+      "id": "R13",
+      "group": "basic",
+      "unit": "U04",
+      "official_retrieved": 3,
+      "internal_only": {
+        "judge": {
+          "coverage": 2,
+          "correct": 2,
+          "grounded": true,
+          "misleading": false
+        }
+      },
+      "with_official": {
+        "judge": {
+          "coverage": 2,
+          "correct": 2,
+          "grounded": true,
+          "misleading": false
+        }
+      }
+    },
+    {
+      "id": "R05",
+      "group": "basic",
+      "unit": "U02",
+      "official_retrieved": 3,
+      "internal_only": {
+        "judge": {
+          "coverage": 2,
+          "correct": 0,
+          "grounded": false,
+          "misleading": false
+        }
+      },
+      "with_official": {
+        "judge": {
+          "coverage": 2,
+          "correct": 1,
+          "grounded": true,
+          "misleading": false
+        }
+      }
+    },
+    {
+      "id": "R11",
+      "group": "detail",
+      "unit": "U03",
+      "official_retrieved": 3,
+      "internal_only": {
+        "judge": {
+          "coverage": 1,
+          "correct": 2,
+          "grounded": false,
+          "misleading": false
+        }
+      },
+      "with_official": {
+        "judge": {
+          "coverage": 2,
+          "correct": 2,
+          "grounded": true,
+          "misleading": false
+        }
+      }
+    },
+    {
+      "id": "R09",
+      "group": "basic",
+      "unit": "U03",
+      "official_retrieved": 3,
+      "internal_only": {
+        "judge": {
+          "coverage": 2,
+          "correct": 2,
+          "grounded": true,
+          "misleading": false
+        }
+      },
+      "with_official": {
+        "judge": {
+          "coverage": 2,
+          "correct": 2,
+          "grounded": true,
+          "misleading": false
+        }
+      }
+    },
+    {
+      "id": "R20",
+      "group": "detail",
+      "unit": "U05",
+      "official_retrieved": 1,
+      "internal_only": {
+        "judge": {
+          "coverage": 0,
+          "correct": 0,
+          "grounded": false,
+          "misleading": false
+        }
+      },
+      "with_official": {
+        "judge": {
+          "coverage": 2,
+          "correct": 2,
+          "grounded": true,
+          "misleading": false
+        }
+      }
+    },
+    {
+      "id": "R02",
+      "group": "basic",
+      "unit": "U01",
+      "official_retrieved": 3,
+      "internal_only": {
+        "judge": {
+          "coverage": 2,
+          "correct": 0,
+          "grounded": false,
+          "misleading": false
+        }
+      },
+      "with_official": {
+        "judge": {
+          "coverage": 2,
+          "correct": 0,
+          "grounded": false,
+          "misleading": false
+        }
+      }
+    },
+    {
+      "id": "R19",
+      "group": "detail",
+      "unit": "U05",
+      "official_retrieved": 3,
+      "internal_only": {
+        "judge": {
+          "coverage": 1,
+          "correct": 2,
+          "grounded": false,
+          "misleading": false
+        }
+      },
+      "with_official": {
+        "judge": {
+          "coverage": 2,
+          "correct": 2,
+          "grounded": true,
+          "misleading": false
+        }
+      }
+    },
+    {
+      "id": "R04",
+      "group": "detail",
+      "unit": "U01",
+      "official_retrieved": 3,
+      "internal_only": {
+        "judge": {
+          "coverage": 2,
+          "correct": 2,
+          "grounded": true,
+          "misleading": false
+        }
+      },
+      "with_official": {
+        "judge": {
+          "coverage": 2,
+          "correct": 2,
+          "grounded": true,
+          "misleading": false
+        }
+      }
+    },
+    {
+      "id": "R03",
+      "group": "detail",
+      "unit": "U01",
+      "official_retrieved": 3,
+      "internal_only": {
+        "judge": {
+          "coverage": 1,
+          "correct": 0,
+          "grounded": false,
+          "misleading": false
+        }
+      },
+      "with_official": {
+        "judge": {
+          "coverage": 1,
+          "correct": 0,
+          "grounded": false,
+          "misleading": false
+        }
+      }
+    },
+    {
+      "id": "R17",
+      "group": "basic",
+      "unit": "U05",
+      "official_retrieved": 3,
+      "internal_only": {
+        "judge": {
+          "coverage": 2,
+          "correct": 0,
+          "grounded": false,
+          "misleading": false
+        }
+      },
+      "with_official": {
+        "judge": {
+          "coverage": 2,
+          "correct": 2,
+          "grounded": true,
+          "misleading": false
+        }
+      }
+    },
+    {
+      "id": "R18",
+      "group": "basic",
+      "unit": "U05",
+      "official_retrieved": 3,
+      "internal_only": {
+        "judge": {
+          "coverage": 2,
+          "correct": 0,
+          "grounded": false,
+          "misleading": false
+        }
+      },
+      "with_official": {
+        "judge": {
+          "coverage": 2,
+          "correct": 0,
+          "grounded": false,
+          "misleading": false
+        }
+      }
+    }
+  ],
+  "publication_note": "Raw questions, source excerpts and generated replies excluded from this result."
 }
