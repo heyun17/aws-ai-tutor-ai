@@ -44,5 +44,5 @@
       "event_count": 57
     }
   ],
-  "publication_note": "Aggregate from synthetic persona reports and anonymized local database evidence; no per-user identifiers or message text."
+  "publication_note": "Aggregate from local synthetic persona tests; no per-user identifiers or message text."
 }
