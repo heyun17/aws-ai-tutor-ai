@@ -1,6 +1,6 @@
 # AWS Lambda 기반 RAG 콘텐츠 자동 임베딩 파이프라인
 
-> 공개용 발췌본: 본문에는 당시 원본 자료와 실행 환경을 설명한 부분이 포함되어 있다. 공동 변경 코드, 원본 ZIP/모델, 문제은행 및 상세 실험 원문은 이 저장소에 포함하지 않는다. 수치와 검증 범위는 원본 기록을 유지했다.
+> 공개용 기술 기록: 본문은 당시 원본 프로젝트의 실험 조건 및 결과를 설명한다. 공동 작성 전체 파일, 모델 가중치·배포 ZIP, 문제은행 및 상세 원문은 제외 또는 공개용으로 요약했다. 전체 서비스 실행용 저장소가 아니다.
 
 - 프로젝트: AWS AI Tutor
 - 담당: 박혜윤
@@ -239,12 +239,12 @@ build.py로 Linux x86_64 Python 3.12용 ZIP을 생성하였다. Windows 개발 �
 
 | 파일 | 역할 |
 |---|---|
-| `handler.py` (비공개 원본) | S3 이벤트 및 AWS 서비스 연결 |
-| `processor.py` (비공개 원본) | 원본 검증·청킹·벡터 검증 |
-| `repository.py` (비공개 원본) | DB 잠금·벡터·트랜잭션 |
-| `export_manifest.py` (비공개 원본) | 등록 콘텐츠 스냅샷 |
-| `build.py` (비공개 원본) | 배포 ZIP 생성 |
-| `test_processor.py` (비공개 원본) | 오프라인 테스트 23건 |
-| `verify_db.py` (비공개 원본) | 실제 DB 테스트 8건 |
+| [handler.py](../../lambda/content_processor/handler.py) | S3 이벤트 및 AWS 서비스 연결 |
+| [processor.py](../../lambda/content_processor/processor.py) | 원본 검증·청킹·벡터 검증 |
+| [repository.py](../../lambda/content_processor/repository.py) | DB 잠금·벡터·트랜잭션 |
+| [export_manifest.py](../../lambda/content_processor/export_manifest.py) | 등록 콘텐츠 스냅샷 |
+| [build.py](../../lambda/content_processor/build.py) | 배포 ZIP 생성 |
+| [test_processor.py](../../lambda/content_processor/test_processor.py) | 오프라인 테스트 23건 |
+| [verify_db.py](../../lambda/content_processor/verify_db.py) | 실제 DB 테스트 8건 |
 
-`기존 기술 문서` (비공개 원본) · [배포 산출물 및 검증 기록](evidence/lambda/README.md)
+[기존 기술 문서](content_ingestion_lambda.md) · [배포 산출물 및 검증 기록](evidence/lambda/README.md)
