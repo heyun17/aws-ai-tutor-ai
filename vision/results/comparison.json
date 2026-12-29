@@ -1,0 +1,35 @@
+[
+  {
+    "model": "yolov8n",
+    "onnx_mb": 12.85,
+    "mean_ms": 42.18,
+    "p95_ms": 48.9,
+    "inference_fps": 23.71,
+    "process_rss_mb": 341.22,
+    "present_count": 1,
+    "absent_count": 0,
+    "scene_checks_pass": true
+  },
+  {
+    "model": "yolo11n",
+    "onnx_mb": 10.74,
+    "mean_ms": 40.45,
+    "p95_ms": 46.68,
+    "inference_fps": 24.72,
+    "process_rss_mb": 368.51,
+    "present_count": 1,
+    "absent_count": 0,
+    "scene_checks_pass": true
+  },
+  {
+    "model": "yolo26n",
+    "onnx_mb": 9.93,
+    "mean_ms": 30.81,
+    "p95_ms": 36.37,
+    "inference_fps": 32.45,
+    "process_rss_mb": 368.45,
+    "present_count": 1,
+    "absent_count": 0,
+    "scene_checks_pass": true
+  }
+]

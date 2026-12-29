@@ -1,0 +1,1259 @@
+{
+  "cpu": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+  "ort": "1.32.0",
+  "threads": 4,
+  "confidence": 0.25,
+  "roi": [
+    9,
+    8,
+    620,
+    472
+  ],
+  "calibration_frames": 100,
+  "evaluation_frames": 200,
+  "scene_note": "Separate capture sessions; lighting variation operator-dependent; correlated video frames",
+  "quantization": "Conv QDQ QInt8/QInt8 per-channel MinMax",
+  "qdq_nodes": [
+    194,
+    398
+  ],
+  "models": [
+    {
+      "model": "yolo26n.onnx",
+      "onnx_mb": 9.930164,
+      "mean_ms": 27.058846502332017,
+      "p95_ms": 33.7445949902758,
+      "inference_fps": 36.956490363098695,
+      "pipeline_fps": 31.383276931042662,
+      "process_rss_peak_mb": 593.46944,
+      "rss_baseline_mb": 507.764736,
+      "tp": 100,
+      "fp": 12,
+      "fn": 0,
+      "tn": 88,
+      "precision": 0.8928571428571429,
+      "recall": 1.0,
+      "accuracy": 0.94
+    },
+    {
+      "model": "yolo26n_int8.onnx",
+      "onnx_mb": 3.032468,
+      "mean_ms": 57.6604034967022,
+      "p95_ms": 68.95666489726862,
+      "inference_fps": 17.342924075395924,
+      "pipeline_fps": 15.997521920363633,
+      "process_rss_peak_mb": 615.784448,
+      "rss_baseline_mb": 524.259328,
+      "tp": 100,
+      "fp": 11,
+      "fn": 0,
+      "tn": 89,
+      "precision": 0.9009009009009009,
+      "recall": 1.0,
+      "accuracy": 0.945
+    }
+  ],
+  "agreement": 0.995,
+  "frames": [
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": true,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 1,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": true,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": true,
+      "int8": true
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    },
+    {
+      "label": false,
+      "scene": 2,
+      "fp32": false,
+      "int8": false
+    }
+  ]
+}
