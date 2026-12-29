@@ -1,6 +1,6 @@
 # LangGraph 기반 AI 튜터 워크플로우 및 MCP 통합 설계
 
-> 공개용 발췌본: 본문에는 당시 원본 자료와 실행 환경을 설명한 부분이 포함되어 있다. 공동 변경 코드, 원본 ZIP/모델, 문제은행 및 상세 실험 원문은 이 저장소에 포함하지 않는다. 수치와 검증 범위는 원본 기록을 유지했다.
+> 공개용 기술 기록: 본문은 당시 원본 프로젝트의 실험 조건 및 결과를 설명한다. 공동 작성 전체 파일, 모델 가중치·배포 ZIP, 문제은행 및 상세 원문은 제외 또는 공개용으로 요약했다. 전체 서비스 실행용 저장소가 아니다.
 
 - 프로젝트: AWS AI Tutor
 - 담당: 박혜윤
@@ -276,16 +276,16 @@ MCP 운영 배포 및 통신·인증 확인은 인프라 담당자가 수행하�
 
 | 파일 | 내용 |
 |---|---|
-| `engine/workflow.py` (비공개 원본) | LangGraph 상위 실행 그래프 |
-| `engine/service.py` (비공개 원본) | FastAPI와 그래프 통합 |
-| `engine/learning.py` (비공개 원본) | 학습 도구 실행 분기 |
-| `engine/quiz.py` (비공개 원본) | 생성 문제 및 답안 처리 |
-| `engine/quiz_intent.py` (비공개 원본) | 문제 생성 의도 분류 |
-| `mcp_server.py` (비공개 원본) | 자체 MCP 서버 |
-| `engine/grade_review_mcp.py` (비공개 원본) | 재평가 데이터 읽기 |
-| `engine/grade_correction_mcp.py` (비공개 원본) | 승인 기반 성적 정정 |
-| `verify_tutor_integration.py` (비공개 원본) | 튜터 통합 테스트 |
-| `verify_topic_quiz_intent.py` (비공개 원본) | 문제 생성 의도 테스트 |
-| `verify_topic_quiz_graph.py` (비공개 원본) | 문제 생성 그래프 테스트 |
+| [engine/workflow.py](../../backend/app/ai/engine/workflow.py) | LangGraph 상위 실행 그래프 |
+| [engine/service.py](../../backend/app/ai/engine/service.py) | FastAPI와 그래프 통합 |
+| [engine/learning.py](../../backend/app/ai/engine/learning.py) | 학습 도구 실행 분기 |
+| [engine/quiz.py](../../backend/app/ai/engine/quiz.py) | 생성 문제 및 답안 처리 |
+| [engine/quiz_intent.py](../../backend/app/ai/engine/quiz_intent.py) | 문제 생성 의도 분류 |
+| [mcp_server.py](../../backend/app/ai/mcp_server.py) | 자체 MCP 서버 |
+| [engine/grade_review_mcp.py](../../backend/app/ai/engine/grade_review_mcp.py) | 재평가 데이터 읽기 |
+| [engine/grade_correction_mcp.py](../../backend/app/ai/engine/grade_correction_mcp.py) | 승인 기반 성적 정정 |
+| [verify_tutor_integration.py](../../backend/tests/ai/verify_tutor_integration.py) | 튜터 통합 테스트 |
+| [verify_topic_quiz_intent.py](../../backend/tests/ai/verify_topic_quiz_intent.py) | 문제 생성 의도 테스트 |
+| [verify_topic_quiz_graph.py](../../backend/tests/ai/verify_topic_quiz_graph.py) | 문제 생성 그래프 테스트 |
 
-근거: `기존 LangGraph 통합 문서` (비공개 원본), [주제 지정 문제 생성 및 운영 관측](topic_quiz_routing.md), 팀 PR #78·#84·#87, 2026-12-22~23 로컬 통합 테스트 및 운영 확인 기록. 팀원이 별도 구현한 review_guide 복습 안내 기능은 본 문서의 개인 기여 범위에서 제외하였다.
+근거: [기존 LangGraph 통합 문서](langgraph_integration.md), [주제 지정 문제 생성 및 운영 관측](topic_quiz_routing.md), 팀 PR #78·#84·#87, 2026-12-22~23 로컬 통합 테스트 및 운영 확인 기록. 팀원이 별도 구현한 review_guide 복습 안내 기능은 본 문서의 개인 기여 범위에서 제외하였다.
