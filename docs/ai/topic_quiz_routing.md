@@ -1,6 +1,6 @@
 # 주제 지정 AI 연습문제 생성 및 의도 기반 라우팅
 
-> 공개용 발췌본: 본문에는 당시 원본 자료와 실행 환경을 설명한 부분이 포함되어 있다. 공동 변경 코드, 원본 ZIP/모델, 문제은행 및 상세 실험 원문은 이 저장소에 포함하지 않는다. 수치와 검증 범위는 원본 기록을 유지했다.
+> 공개용 기술 기록: 본문은 당시 원본 프로젝트의 실험 조건 및 결과를 설명한다. 공동 작성 전체 파일, 모델 가중치·배포 ZIP, 문제은행 및 상세 원문은 제외 또는 공개용으로 요약했다. 전체 서비스 실행용 저장소가 아니다.
 
 - 담당: 박혜윤
 - 구현 및 검증일: 2026-12-23
@@ -171,13 +171,13 @@ MCP URL은 MCP_SERVICE_URL 우선, MCP_URL 호환으로 처리한다. 조회 예
 
 | 항목 | 파일 |
 |---|---|
-| 요청 의도 및 난이도 | `quiz_intent.py` (비공개 원본) |
-| 생성 및 정답 처리 | `quiz.py` (비공개 원본) |
-| LangGraph 노드 | `workflow.py` (비공개 원본) |
-| 실행 경로 선택 | `service.py` (비공개 원본) |
-| MCP 라우팅 | `learning.py` (비공개 원본) |
-| 입력·출력 안전성 | `runtime_harness.py` (비공개 원본) |
-| 단위 테스트 | `verify_topic_quiz_intent.py` (비공개 원본) |
-| Graph 통합 테스트 | `verify_topic_quiz_graph.py` (비공개 원본) |
+| 요청 의도 및 난이도 | [quiz_intent.py](../../backend/app/ai/engine/quiz_intent.py) |
+| 생성 및 정답 처리 | [quiz.py](../../backend/app/ai/engine/quiz.py) |
+| LangGraph 노드 | [workflow.py](../../backend/app/ai/engine/workflow.py) |
+| 실행 경로 선택 | [service.py](../../backend/app/ai/engine/service.py) |
+| MCP 라우팅 | [learning.py](../../backend/app/ai/engine/learning.py) |
+| 입력·출력 안전성 | [runtime_harness.py](../../backend/app/ai/engine/runtime_harness.py) |
+| 단위 테스트 | [verify_topic_quiz_intent.py](../../backend/tests/ai/verify_topic_quiz_intent.py) |
+| Graph 통합 테스트 | [verify_topic_quiz_graph.py](../../backend/tests/ai/verify_topic_quiz_graph.py) |
 
 관련 PR #78, #84, #87. [튜터 워크플로우](tutor_workflow_design.md), [관측성 설계](observability_design.md) 참고. 운영 관측은 당시 관리자 기록을 근거로 하며 원본 요청 식별자는 본 문서에서 생략한다.
