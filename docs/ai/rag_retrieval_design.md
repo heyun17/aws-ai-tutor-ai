@@ -350,7 +350,7 @@ Sol 평가 모델에는 두 조건의 제시 순서를 섞어 제공하였다. �
 | [chunk_benchmark/results/](evidence/rag/chunk_benchmark/results/) | 청킹 전략별 상세 결과 |
 | [evaluate.py](evidence/rag/aws_tutor_rag_official_ablation/evaluate.py) | 공식 문서 추가 전후 비교 코드 |
 | [cases.json](evidence/rag/aws_tutor_rag_official_ablation/cases.json) | 평가 질문 20개 및 핵심 사실 평가 기준 |
-| [공개용 발췌·집계](evidence/rag/aws_tutor_rag_official_ablation/summary.json) | 20문항 실제 결과 및 문항별 평가 근거 |
+| [20문항 상세 검증본](evidence/rag/aws_tutor_rag_official_ablation/aws-tutor-rag-ablation-1798015541_public.json) · [요약 집계](evidence/rag/aws_tutor_rag_official_ablation/summary.json) | 실제 결과 및 평가 근거 (외부 문서 원문만 생략) |
 | [rag_llm_evaluation.md](rag_llm_evaluation.md) | 기존 RAG·LLM 평가 문서 |
 | [rag_official_ablation.md](rag_official_ablation.md) | 공식 문서 비교 실험 기술 문서 |
 | [langgraph_integration.md](langgraph_integration.md) | LangGraph 통합 설계 문서 |

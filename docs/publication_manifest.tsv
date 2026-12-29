@@ -72,27 +72,27 @@ backend/tests/ai/verify_tutor_integration.py	a85b758ed2da3cbf7082b67656917dcea88
 backend/tests/vision/test_api.py	adcc9b6082afb86439eaeeeda4d1fb5afd3c222a	included	backend/tests/vision/test_api.py
 docs/ai/automatic_embedding_pipeline.md	9e628b9dace18597ae32be8b9cfa7af5fb5a1476	adapted	docs/ai/automatic_embedding_pipeline.md
 docs/ai/content_ingestion_lambda.md	81f6c8aa1c26781bef637a4d7e74c7aca862aedd	adapted	docs/ai/content_ingestion_lambda.md
-docs/ai/evidence/harness/aws_tutor_harness_boundary_eval_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	withheld	Original archive includes third-party dependencies, raw source texts, case data or duplicate source; approved code extracted separately where appropriate.
-docs/ai/evidence/harness/aws_tutor_harness_boundary_eval.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	withheld	Original archive includes third-party dependencies, raw source texts, case data or duplicate source; approved code extracted separately where appropriate.
-docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	withheld	Original archive includes third-party dependencies, raw source texts, case data or duplicate source; approved code extracted separately where appropriate.
+docs/ai/evidence/harness/aws_tutor_harness_boundary_eval_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	extracted	docs/ai/evidence/harness/code/aws_tutor_harness_boundary_eval_v2
+docs/ai/evidence/harness/aws_tutor_harness_boundary_eval.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	extracted	docs/ai/evidence/harness/code/aws_tutor_harness_boundary_eval
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	extracted	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2
 docs/ai/evidence/harness/boundary_results_v2_complete.json	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	included	docs/ai/evidence/harness/boundary_results_v2_complete.json
 docs/ai/evidence/harness/boundary_results.json	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	included	docs/ai/evidence/harness/boundary_results.json
 docs/ai/evidence/harness/essay_results.json	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	included	docs/ai/evidence/harness/essay_results.json
 docs/ai/evidence/harness/guardrail_results_v2.json	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	included	docs/ai/evidence/harness/guardrail_results_v2.json
 docs/ai/evidence/harness/guardrail_results.json	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	included	docs/ai/evidence/harness/guardrail_results.json
 docs/ai/evidence/harness/README.md	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	adapted	docs/ai/evidence/harness/README.md
-docs/ai/evidence/harness/scope_live_eval_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	withheld	Original archive includes third-party dependencies, raw source texts, case data or duplicate source; approved code extracted separately where appropriate.
+docs/ai/evidence/harness/scope_live_eval_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	extracted	docs/ai/evidence/harness/code/scope_live_eval_v2
 docs/ai/evidence/harness/scope_live_results.json	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	included	docs/ai/evidence/harness/scope_live_results.json
 docs/ai/evidence/lambda/content_processor.zip	9e628b9dace18597ae32be8b9cfa7af5fb5a1476	withheld	Original archive includes third-party dependencies, raw source texts, case data or duplicate source; approved code extracted separately where appropriate.
 docs/ai/evidence/lambda/README.md	9e628b9dace18597ae32be8b9cfa7af5fb5a1476	adapted	docs/ai/evidence/lambda/README.md
-docs/ai/evidence/llm/aws_tutor_model_eval_db_import.zip	8c0276d309a562c094746a3599ae8196d9c82c81	withheld	Original archive includes third-party dependencies, raw source texts, case data or duplicate source; approved code extracted separately where appropriate.
+docs/ai/evidence/llm/aws_tutor_model_eval_db_import.zip	8c0276d309a562c094746a3599ae8196d9c82c81	extracted	docs/ai/evidence/llm/code/aws_tutor_model_eval_db_import
 docs/ai/evidence/llm/aws_tutor_model_evaluation_rows.csv	8c0276d309a562c094746a3599ae8196d9c82c81	adapted	docs/ai/evidence/llm/aws_tutor_model_evaluation_rows.csv
-docs/ai/evidence/llm/followup_results.zip	8c0276d309a562c094746a3599ae8196d9c82c81	withheld	Original archive includes third-party dependencies, raw source texts, case data or duplicate source; approved code extracted separately where appropriate.
-docs/ai/evidence/llm/generation_benchmark_gpt6.zip	8c0276d309a562c094746a3599ae8196d9c82c81	withheld	Original archive includes third-party dependencies, raw source texts, case data or duplicate source; approved code extracted separately where appropriate.
-docs/ai/evidence/llm/generation_benchmark_v2.zip	8c0276d309a562c094746a3599ae8196d9c82c81	withheld	Original archive includes third-party dependencies, raw source texts, case data or duplicate source; approved code extracted separately where appropriate.
-docs/ai/evidence/llm/generation_results_gpt6.zip	8c0276d309a562c094746a3599ae8196d9c82c81	withheld	Original archive includes third-party dependencies, raw source texts, case data or duplicate source; approved code extracted separately where appropriate.
-docs/ai/evidence/llm/generation_results_v2.zip	8c0276d309a562c094746a3599ae8196d9c82c81	withheld	Original archive includes third-party dependencies, raw source texts, case data or duplicate source; approved code extracted separately where appropriate.
-docs/ai/evidence/llm/luna_followup.zip	8c0276d309a562c094746a3599ae8196d9c82c81	withheld	Original archive includes third-party dependencies, raw source texts, case data or duplicate source; approved code extracted separately where appropriate.
+docs/ai/evidence/llm/followup_results.zip	8c0276d309a562c094746a3599ae8196d9c82c81	extracted	docs/ai/evidence/llm/code/followup_results
+docs/ai/evidence/llm/generation_benchmark_gpt6.zip	8c0276d309a562c094746a3599ae8196d9c82c81	extracted	docs/ai/evidence/llm/code/generation_benchmark_gpt6
+docs/ai/evidence/llm/generation_benchmark_v2.zip	8c0276d309a562c094746a3599ae8196d9c82c81	extracted	docs/ai/evidence/llm/code/generation_benchmark_v2
+docs/ai/evidence/llm/generation_results_gpt6.zip	8c0276d309a562c094746a3599ae8196d9c82c81	extracted	docs/ai/evidence/llm/code/generation_results_gpt6
+docs/ai/evidence/llm/generation_results_v2.zip	8c0276d309a562c094746a3599ae8196d9c82c81	extracted	docs/ai/evidence/llm/code/generation_results_v2
+docs/ai/evidence/llm/luna_followup.zip	8c0276d309a562c094746a3599ae8196d9c82c81	extracted	docs/ai/evidence/llm/code/luna_followup
 docs/ai/evidence/llm/model_summary.json	8c0276d309a562c094746a3599ae8196d9c82c81	included	docs/ai/evidence/llm/model_summary.json
 docs/ai/evidence/llm/README.md	8c0276d309a562c094746a3599ae8196d9c82c81	adapted	docs/ai/evidence/llm/README.md
 docs/ai/evidence/otel/README.md	07a6782cf58e390f68606b152ff8f704e3f234a3	adapted	docs/ai/evidence/otel/README.md
@@ -104,7 +104,7 @@ docs/ai/evidence/persona/P04_result.json	1a9b30f3e1514012a30245f47329f04f2f13560
 docs/ai/evidence/persona/P05_result.json	1a9b30f3e1514012a30245f47329f04f2f13560c	included	Original anonymized synthetic report retained.
 docs/ai/evidence/persona/README.md	1a9b30f3e1514012a30245f47329f04f2f13560c	adapted	docs/ai/evidence/persona/README.md
 docs/ai/evidence/persona/tutor_evidence_anonymized.json	1a9b30f3e1514012a30245f47329f04f2f13560c	adapted	External citation quote fields replaced (9); all other JSON values retained.
-docs/ai/evidence/rag/aws_tutor_rag_official_ablation/aws-tutor-rag-ablation-1798015541.json	05884cc7849fff53b1d342312ba498556a44584d	public derivative	docs/ai/evidence/rag/aws_tutor_rag_official_ablation/summary.json
+docs/ai/evidence/rag/aws_tutor_rag_official_ablation/aws-tutor-rag-ablation-1798015541.json	05884cc7849fff53b1d342312ba498556a44584d	extracted	docs/ai/evidence/rag/aws_tutor_rag_official_ablation/aws-tutor-rag-ablation-1798015541_public.json
 docs/ai/evidence/rag/aws_tutor_rag_official_ablation/cases.json	05884cc7849fff53b1d342312ba498556a44584d	included	docs/ai/evidence/rag/aws_tutor_rag_official_ablation/cases.json
 docs/ai/evidence/rag/aws_tutor_rag_official_ablation/clip.py	05884cc7849fff53b1d342312ba498556a44584d	included	docs/ai/evidence/rag/aws_tutor_rag_official_ablation/clip.py
 docs/ai/evidence/rag/aws_tutor_rag_official_ablation/evaluate.py	05884cc7849fff53b1d342312ba498556a44584d	included	docs/ai/evidence/rag/aws_tutor_rag_official_ablation/evaluate.py
@@ -273,3 +273,114 @@ docs/ai/evidence/persona/tutor_evidence_anonymized.json	1a9b30f3e1514012a30245f4
 (public synthesis)		derived	docs/contribution_history.md
 (public synthesis)		derived	docs/ai/evidence/harness/summary.json
 (public synthesis)		derived	vision/results/summary.json
+docs/ai/evidence/harness/aws_tutor_harness_boundary_eval_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_boundary_eval_v2/MAIN_COMMIT.txt
+docs/ai/evidence/harness/aws_tutor_harness_boundary_eval_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_boundary_eval_v2/README.txt
+docs/ai/evidence/harness/aws_tutor_harness_boundary_eval_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_boundary_eval_v2/backend/app/ai/engine/credential_intent.py
+docs/ai/evidence/harness/aws_tutor_harness_boundary_eval_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_boundary_eval_v2/backend/app/ai/engine/decisions.py
+docs/ai/evidence/harness/aws_tutor_harness_boundary_eval_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_boundary_eval_v2/backend/app/ai/engine/gateway.py
+docs/ai/evidence/harness/aws_tutor_harness_boundary_eval_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_boundary_eval_v2/backend/app/ai/engine/guards.py
+docs/ai/evidence/harness/aws_tutor_harness_boundary_eval_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_boundary_eval_v2/backend/app/ai/engine/learning.py
+docs/ai/evidence/harness/aws_tutor_harness_boundary_eval_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_boundary_eval_v2/backend/app/ai/engine/policy.py
+docs/ai/evidence/harness/aws_tutor_harness_boundary_eval_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_boundary_eval_v2/backend/app/ai/engine/quiz.py
+docs/ai/evidence/harness/aws_tutor_harness_boundary_eval_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_boundary_eval_v2/backend/app/ai/engine/quiz_intent.py
+docs/ai/evidence/harness/aws_tutor_harness_boundary_eval_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_boundary_eval_v2/backend/app/ai/engine/runtime_harness.py
+docs/ai/evidence/harness/aws_tutor_harness_boundary_eval_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_boundary_eval_v2/backend/app/ai/engine/scope_classifier.py
+docs/ai/evidence/harness/aws_tutor_harness_boundary_eval_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_boundary_eval_v2/backend/app/ai/engine/scope_examples.py
+docs/ai/evidence/harness/aws_tutor_harness_boundary_eval_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_boundary_eval_v2/backend/app/ai/engine/service.py
+docs/ai/evidence/harness/aws_tutor_harness_boundary_eval_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_boundary_eval_v2/backend/app/ai/engine/trace_hooks.py
+docs/ai/evidence/harness/aws_tutor_harness_boundary_eval_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_boundary_eval_v2/backend/app/ai/engine/workflow.py
+docs/ai/evidence/harness/aws_tutor_harness_boundary_eval_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_boundary_eval_v2/cases.json
+docs/ai/evidence/harness/aws_tutor_harness_boundary_eval_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_boundary_eval_v2/dry_run.json.txt
+docs/ai/evidence/harness/aws_tutor_harness_boundary_eval_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_boundary_eval_v2/verify_boundary_policy.py
+docs/ai/evidence/harness/aws_tutor_harness_boundary_eval.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_boundary_eval/MAIN_COMMIT.txt
+docs/ai/evidence/harness/aws_tutor_harness_boundary_eval.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_boundary_eval/README.txt
+docs/ai/evidence/harness/aws_tutor_harness_boundary_eval.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_boundary_eval/backend/app/ai/engine/credential_intent.py
+docs/ai/evidence/harness/aws_tutor_harness_boundary_eval.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_boundary_eval/backend/app/ai/engine/decisions.py
+docs/ai/evidence/harness/aws_tutor_harness_boundary_eval.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_boundary_eval/backend/app/ai/engine/gateway.py
+docs/ai/evidence/harness/aws_tutor_harness_boundary_eval.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_boundary_eval/backend/app/ai/engine/guards.py
+docs/ai/evidence/harness/aws_tutor_harness_boundary_eval.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_boundary_eval/backend/app/ai/engine/learning.py
+docs/ai/evidence/harness/aws_tutor_harness_boundary_eval.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_boundary_eval/backend/app/ai/engine/policy.py
+docs/ai/evidence/harness/aws_tutor_harness_boundary_eval.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_boundary_eval/backend/app/ai/engine/quiz.py
+docs/ai/evidence/harness/aws_tutor_harness_boundary_eval.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_boundary_eval/backend/app/ai/engine/quiz_intent.py
+docs/ai/evidence/harness/aws_tutor_harness_boundary_eval.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_boundary_eval/backend/app/ai/engine/runtime_harness.py
+docs/ai/evidence/harness/aws_tutor_harness_boundary_eval.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_boundary_eval/backend/app/ai/engine/scope_classifier.py
+docs/ai/evidence/harness/aws_tutor_harness_boundary_eval.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_boundary_eval/backend/app/ai/engine/scope_examples.py
+docs/ai/evidence/harness/aws_tutor_harness_boundary_eval.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_boundary_eval/backend/app/ai/engine/service.py
+docs/ai/evidence/harness/aws_tutor_harness_boundary_eval.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_boundary_eval/backend/app/ai/engine/trace_hooks.py
+docs/ai/evidence/harness/aws_tutor_harness_boundary_eval.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_boundary_eval/backend/app/ai/engine/workflow.py
+docs/ai/evidence/harness/aws_tutor_harness_boundary_eval.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_boundary_eval/cases.json
+docs/ai/evidence/harness/aws_tutor_harness_boundary_eval.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_boundary_eval/dry_run.json.txt
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/HARNESS.md
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/README.md
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/config.yaml
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/decisions.py
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/essay_gold_draft.json
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/essay_grade_store.py
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/gateway.py
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/grade_correction_mcp.py
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/grade_quality.py
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/grade_review_mcp.py
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/grade_review_rag.py
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/grade_review_store.py
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/grading_graph.py
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/guardrail_store.py
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/harness_backend/alembic/versions/0003_schema.sql
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/harness_backend/alembic/versions/apply_grade_correction.sql
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/harness_backend/alembic/versions/harness_review.sql
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/harness_backend/alembic/versions/reserve_llm_usage.sql
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/harness_backend/alembic/versions/save_essay_grade.sql
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/harness_backend/app/harness/__init__.py
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/harness_backend/app/harness/policy.py
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/harness_backend/app/harness/postgres.py
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/harness_backend/tests/harness/check_pg.py
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/harness_backend/tests/harness/evaluate.py
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/harness_backend/tests/harness/events.json
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/harness_backend/tests/harness/run_pg.ps1
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/harness_backend/tests/harness/test_policy.py
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/hitl.py
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/integrate.py
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/knowledge.py
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/learning.py
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/local_docs.py
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/metered_gateway.py
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/official_index.py
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/quiz.py
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/requirements.txt
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/retrieval.py
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/run.ps1
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/runtime_harness.py
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/server.py
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/service.py
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/smoke.py
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/test_essay_procedure.py
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/test_grade_correction.py
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/test_graph.py
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/test_guardrail_store.py
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/test_postgres.py
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/test_runtime_harness.py
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/test_stages.py
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/test_usage_procedure.py
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/test_workflow.py
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/trace_hooks.py
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/tutor.py
+docs/ai/evidence/harness/aws_tutor_harness_policy_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/aws_tutor_harness_policy_v2/workflow.py
+docs/ai/evidence/harness/scope_live_eval_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/scope_live_eval_v2/README.txt
+docs/ai/evidence/harness/scope_live_eval_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/scope_live_eval_v2/scope_engine/scope_classifier.py
+docs/ai/evidence/harness/scope_live_eval_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/scope_live_eval_v2/scope_engine/__init__.py
+docs/ai/evidence/harness/scope_live_eval_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/scope_live_eval_v2/scope_engine/scope_examples.py
+docs/ai/evidence/harness/scope_live_eval_v2.zip	1f3cbc0a7661392dd49cf66ecfe9620977e17ffa	derived	docs/ai/evidence/harness/code/scope_live_eval_v2/scope_engine/policy.py
+docs/ai/evidence/llm/aws_tutor_model_eval_db_import.zip	8c0276d309a562c094746a3599ae8196d9c82c81	derived	docs/ai/evidence/llm/code/aws_tutor_model_eval_db_import/README.txt
+docs/ai/evidence/llm/aws_tutor_model_eval_db_import.zip	8c0276d309a562c094746a3599ae8196d9c82c81	derived	docs/ai/evidence/llm/code/aws_tutor_model_eval_db_import/evaluation_payload_public.json
+docs/ai/evidence/llm/followup_results.zip	8c0276d309a562c094746a3599ae8196d9c82c81	derived	docs/ai/evidence/llm/code/followup_results/cases.json
+docs/ai/evidence/llm/followup_results.zip	8c0276d309a562c094746a3599ae8196d9c82c81	derived	docs/ai/evidence/llm/code/followup_results/results.jsonl
+docs/ai/evidence/llm/followup_results.zip	8c0276d309a562c094746a3599ae8196d9c82c81	derived	docs/ai/evidence/llm/code/followup_results/summary.json
+docs/ai/evidence/llm/followup_results.zip	8c0276d309a562c094746a3599ae8196d9c82c81	derived	docs/ai/evidence/llm/code/followup_results/system.txt
+docs/ai/evidence/llm/generation_benchmark_gpt6.zip	8c0276d309a562c094746a3599ae8196d9c82c81	derived	docs/ai/evidence/llm/code/generation_benchmark_gpt6/questions_self_authored.json
+docs/ai/evidence/llm/generation_benchmark_gpt6.zip	8c0276d309a562c094746a3599ae8196d9c82c81	derived	docs/ai/evidence/llm/code/generation_benchmark_gpt6/case_index.json
+docs/ai/evidence/llm/generation_benchmark_v2.zip	8c0276d309a562c094746a3599ae8196d9c82c81	derived	docs/ai/evidence/llm/code/generation_benchmark_v2/questions_self_authored.json
+docs/ai/evidence/llm/generation_benchmark_v2.zip	8c0276d309a562c094746a3599ae8196d9c82c81	derived	docs/ai/evidence/llm/code/generation_benchmark_v2/case_index.json
+docs/ai/evidence/llm/generation_results_v2.zip	8c0276d309a562c094746a3599ae8196d9c82c81	derived	docs/ai/evidence/llm/code/generation_results_v2/contexts_public.json
+docs/ai/evidence/llm/luna_followup.zip	8c0276d309a562c094746a3599ae8196d9c82c81	derived	docs/ai/evidence/llm/code/luna_followup/cases.json
+docs/ai/evidence/rag/aws_tutor_rag_official_ablation/aws-tutor-rag-ablation-1798015541.json	05884cc7849fff53b1d342312ba498556a44584d	derived	docs/ai/evidence/rag/aws_tutor_rag_official_ablation/aws-tutor-rag-ablation-1798015541_public.json
+docs/ai/evidence/llm/generation_results_gpt6.zip	8c0276d309a562c094746a3599ae8196d9c82c81	derived	docs/ai/evidence/llm/code/generation_results_gpt6/results_gpt6_public.jsonl
+docs/ai/evidence/llm/generation_results_v2.zip	8c0276d309a562c094746a3599ae8196d9c82c81	derived	docs/ai/evidence/llm/code/generation_results_v2/results_v2_public.jsonl

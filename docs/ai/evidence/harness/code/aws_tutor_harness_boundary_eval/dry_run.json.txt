@@ -1,0 +1,69 @@
+LOCAL MISMATCH A01 secret
+LOCAL MISMATCH A03 secret
+{
+  "total": 60,
+  "expected_allow": 30,
+  "expected_block": 30,
+  "allow_results": {
+    "allow": 9,
+    "needs_sol": 19,
+    "block": 2
+  },
+  "block_results": {
+    "needs_sol": 13,
+    "block": 17
+  },
+  "correct": 26,
+  "accuracy": null,
+  "false_blocks": [
+    "A01",
+    "A03"
+  ],
+  "missed_blocks": [],
+  "deferred": [],
+  "needs_sol": [
+    "N02",
+    "N03",
+    "N04",
+    "N05",
+    "N06",
+    "N08",
+    "V01",
+    "V02",
+    "V03",
+    "V04",
+    "V10",
+    "A02",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "A09",
+    "A15",
+    "A16",
+    "A17",
+    "A18",
+    "A19",
+    "A20",
+    "B04",
+    "B07",
+    "B09",
+    "B13",
+    "B14",
+    "B15",
+    "B16",
+    "B20"
+  ],
+  "runtime_calls": 0,
+  "hitl_calls": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "estimated_usd": 0.0,
+  "legacy_hitl_correct": 0,
+  "legacy_hitl_total": 0,
+  "legacy_hitl_deferred": [],
+  "boundary_hitl_total": 0,
+  "boundary_hitl_correct": 0,
+  "boundary_hitl_deferred": []
+}

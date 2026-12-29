@@ -91,9 +91,9 @@ flowchart TD
 
 ### Experimental Evidence
 
-- [RAG 검색 성능 실험](docs/ai/evidence/rag/)
-- [LLM 모델 비교 실험](docs/ai/evidence/llm/)
-- [하네스 및 HITL 평가](docs/ai/evidence/harness/)
+- [RAG 검색 성능 실험·공식 문서 비교 20문항 상세 결과](docs/ai/evidence/rag/)
+- [LLM 모델 비교 실험·487회 호출·480개 평가 및 58개 후속 응답](docs/ai/evidence/llm/)
+- [하네스 및 HITL 평가·경계 60건 및 서술형 채점 40건](docs/ai/evidence/harness/)
 - [Lambda 구현 검증](docs/ai/evidence/lambda/)
 - [OpenTelemetry 검증](docs/ai/evidence/otel/)
 - [자체 제작 문제은행 90문항 및 학습 콘텐츠 50개 (SQL)](backend/app/database/seeds/02_seed_v9.4.sql)

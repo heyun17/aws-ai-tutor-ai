@@ -42,6 +42,6 @@ PASS: Lambda runtime, psycopg binary, RDS TLS CA, S3 test event
 
 ## 공개 저장소에 반영한 자료
 
-
+- [Lambda 콘텐츠 처리 전체 소스·검증 코드](../../../../lambda/content_processor/)
 
 목록에 없는 원본은 비공개 보존 자료이다. 실행 코드 발췌에는 원본 질문 데이터나 의존성 일부가 빠져 있을 수 있다.

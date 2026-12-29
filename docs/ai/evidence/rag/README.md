@@ -9,14 +9,14 @@
 
 - [embedding_benchmark](embedding_benchmark/): Bedrock 임베딩 비교 코드, 실행 스크립트, 의존성, 모델별 90개 질의 상세 결과 및 집계. v3 접근 실패 기록도 유지.
 - [chunk_benchmark](chunk_benchmark/): 청킹 비교 코드, 실행 스크립트, 90개 질의의 비교 상세 결과 및 집계.
-- [aws_tutor_rag_official_ablation](aws_tutor_rag_official_ablation/): 공식 문서 추가 효과 비교 실행 코드, 평가 문항, 프롬프트, 모의 검증 코드, 실제 20문항 결과 JSON. 원본 README는 실험 실행 전 작성되어 실제 결과 대기로 표기되어 있으나, 함께 보존한 JSON은 complete=true이다.
+- [aws_tutor_rag_official_ablation](aws_tutor_rag_official_ablation/): 공식 문서 추가 효과 비교 실행 코드, 평가 문항, 프롬프트, 모의 검증 코드, 실제 20문항 결과 공개 검증본 JSON. 원본 README는 실험 실행 전 작성되어 실제 결과 대기로 표기되어 있으나, 함께 보존한 JSON은 complete=true이다.
 
 ## 보존·검토 범위
 
 - 첨부된 ZIP 3개에서 코드와 결과를 추출해 보존했다. 실제 비교 실행 결과 JSON과 지표는 그대로 유지했다.
 - 두 PowerShell 실행 스크립트의 로컬 DB 평문 접속 문자열만 제거했다. 실행 전 BENCHMARK_DATABASE_URL을 로컬 테스트 DB의 접속 문자열로 설정해야 한다. 키나 비밀번호를 Git에 기록하지 않는다.
 - Titan/Cohere 벡터 캐시 3개는 재생성 가능한 중간 산출물이므로 제외했다. 기존 캐시는 외부 원본 ZIP에 보관한다. 캐시 없이 재실행 시 Bedrock 호출 및 비용이 발생한다.
-- 공식 문서 JSON에는 평가에 실제 제공한 교재·공식 문서 발췌와 인용이 포함된다. AWS 문서의 예시 계정 번호/엔드포인트 및 지원 이메일은 실제 프로젝트 자격증명이나 운영 정보가 아니다. 공개 포트폴리오에 복제하기 전 외부 문서 이용 조건과 내부 식별자 등을 별도 검토한다. 이 자료는 현재 비공개 저장소용이다.
+- 원본 공식 문서 JSON에는 평가에 실제 제공한 외부 문서 발췌와 인용이 포함되어 비공개로 보존한다. 공개 상세 검증본은 외부 문서 본문 58개와 직접 인용 7개 필드만 생략했다. 검색 순서·점수·출처 URL·질문·튜터 응답·평가 사유 및 수치를 유지했다. 문맥 길이 집계는 원본 실험 기준이다.
 - 운영 DB나 서비스에 대한 추가 실행은 하지 않았다. 원본 결과 재집계 및 정적 검토만 수행했다.
 
 ## 실행 순서
@@ -49,5 +49,6 @@
 - [chunk_benchmark/run.ps1](chunk_benchmark/run.ps1)
 - [embedding_benchmark/results/titan-v2.json](embedding_benchmark/results/titan-v2.json)
 - [aws_tutor_rag_official_ablation/summary.json](aws_tutor_rag_official_ablation/summary.json)
+- [20문항 실측 상세 검증본 (외부 원문 제외)](aws_tutor_rag_official_ablation/aws-tutor-rag-ablation-1798015541_public.json)
 
 목록에 없는 원본은 비공개 보존 자료이다. 실행 코드 발췌에는 원본 질문 데이터나 의존성 일부가 빠져 있을 수 있다.

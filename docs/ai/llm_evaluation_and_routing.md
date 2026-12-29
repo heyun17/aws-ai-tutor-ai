@@ -324,13 +324,13 @@ MODEL EVALUATION IMPORT: ALL DB TESTS PASS (disposable database)
 |---|---|
 | [공개용 실행 코드 발췌](evidence/llm/code/generation_benchmark_v2/) | 최초 5종 실험 코드 |
 | [공개용 실행 코드 발췌](evidence/llm/code/generation_benchmark_gpt6/) | GPT-6 계열 3종 실험 코드 |
-| `generation_results_v2.zip` (비공개 원본) | results(2).jsonl의 307회 호출 기록 및 contexts.json |
-| `generation_results_gpt6.zip` (비공개 원본) | results(1).jsonl의 180회 호출 기록 |
+| [최초 5종 호출 기록](evidence/llm/code/generation_results_v2/results_v2_public.jsonl) · [검색 문맥](evidence/llm/code/generation_results_v2/contexts_public.json) | 307회 호출 기록 (외부 원문 제외) |
+| [GPT-6 계열 호출 기록](evidence/llm/code/generation_results_gpt6/results_gpt6_public.jsonl) | 180회 호출 기록 (외부 원문 제외) |
 | [aws_tutor_model_evaluation_rows.csv](evidence/llm/aws_tutor_model_evaluation_rows.csv) | 최종 평가 결과 480건 |
 | [model_summary.json](evidence/llm/model_summary.json) | 모델별 집계 |
 | [공개용 실행 코드 발췌](evidence/llm/code/luna_followup/) | 후속 질문 비교 코드 |
-| `followup_results.zip` (비공개 원본) | 실제 응답 58건 |
-| [공개용 실행 코드 발췌](evidence/llm/code/aws_tutor_model_eval_db_import/) | PostgreSQL 적재 및 검증 패키지 |
+| [후속 응답 58건](evidence/llm/code/followup_results/results.jsonl) · [29개 사례](evidence/llm/code/luna_followup/cases.json) | 실제 응답 전체 |
+| [DB 이관 상세 검증본](evidence/llm/code/aws_tutor_model_eval_db_import/evaluation_payload_public.json) · [이관 코드](evidence/llm/code/aws_tutor_model_eval_db_import/) | 480개 최종 결과 (열람용, 외부 원문 제외) |
 
 ### 기존 GitHub 구현 및 기술 문서
 
