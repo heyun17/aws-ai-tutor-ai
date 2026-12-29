@@ -14,7 +14,7 @@ IT 입문자를 대상으로 AWS 학습 콘텐츠, AI 튜터, 객관식·서술�
 | 담당자 | 박혜윤 |
 | 담당 영역 | AI 백엔드, 데이터베이스, 학습 콘텐츠, LLMOps, 컴퓨터 비전 |
 
-이 저장소는 3인 팀 프로젝트 중 박혜윤이 개인 기술·검증 문서 및 실험 집계 자료를 선별한 **공개 포트폴리오**이다. 전체 팀 저장소는 별도 비공개로 보존한다. 공동 변경 파일, 원본 모델 가중치, 원본 문제은행, 내부 원문·식별자가 포함된 실험 자료 및 배포 패키지는 공개 범위에서 제외했다. 현재 공개본에는 전체 실행 소스가 포함되지 않는다. [원본 기여 이력 및 공개 범위](docs/contribution_history.md).
+본 저장소는 3인 팀 프로젝트에서 박혜윤이 작성한 소스·실험·학습 자료를 선별한 **개인 공개 포트폴리오**이다. 단독 변경 파일은 검토한 버전을 유지하고, 후속 팀원 변경이 있는 개인 제작 파일은 개인 마지막 버전을 보존했다. 공동 파일은 개인 변경 부분만 별도 기록했다. 전체 팀 프로젝트는 비공개로 보존하며, 이 저장소만으로 모든 기능을 실행할 수 있는 것은 아니다. [기여 이력](docs/contribution_history.md) · [공동 파일 기여](docs/personal_integration_changes.md) · [라이선스·공개 범위](THIRD_PARTY_NOTICES.md).
 
 ## 2. Key Achievements
 
@@ -101,11 +101,16 @@ flowchart TD
 
 ## 6. Repository Structure
 
-- [docs/](docs/) — 기술 문서 및 원본 기여 이력
-- [docs/ai/evidence/](docs/ai/evidence/) — 공개용 실험 집계
-- [vision/results/](vision/results/) — YOLO 성능 비교 집계
+| 경로 | 내용 |
+|---|---|
+| [docs/](docs/) | 기술 설계·검증 문서, 개인 기여 이력 및 공개 기준 |
+| [backend/](backend/) | AI 튜터·하네스·LangGraph·MCP·DB·Vision 소스와 검증 발췌 |
+| [frontend/src/learner/vision/](frontend/src/learner/vision/) | 브라우저 시험 관제 구현 |
+| [frontend/public/images/learning/](frontend/public/images/learning/) | 자체 제작 AWS 학습 다이어그램 50장 |
+| [lambda/content_processor/](lambda/content_processor/) | Lambda 자동 임베딩 구현 및 테스트 |
+| [vision/](vision/) | 모델 비교 실험 코드와 측정값 (가중치 제외) |
 
-팀 소스 및 상세 실험 원본은 별도 비공개 저장소에 보존한다.
+독립 실행 가능한 완성형 서비스가 아닌 개인 기여 발췌이다. 공유 설정 및 문제은행 전체, 운영 자격증명, 외부 원문, 모델 가중치와 배포 패키지는 제외했다. 로컬 테스트에 필요한 DB·모델·환경변수는 별도로 준비해야 하며 운영 환경에는 실행하지 않는다.
 
 ## 7. My Contributions
 
