@@ -106,7 +106,7 @@ export_manifest.py는 DB 읽기 전용으로 이 형식의 파일을 생성한�
 기존 AWS_TUTOR_REGION, S3_CONTENT_BUCKET, DB_HOST, DB_APP_SECRET_ARN,
 EMBEDDING_MODEL_ID는 그대로 사용. DB_NAME(Secret에 dbname이 없는 경우)과
 DB_SSLROOTCERT 설정을 추가로 합의한다. 자격증명은 코드/ZIP/Git에 넣지 않는다.
-실제 Bedrock 모델 ARN/리전 정책, VPC 네트워크 및 운영 배포는 승호님 담당이다. ZIP 빌드와 로컬 런타임 검증은 AI 담당자가 완료했다.
+실제 Bedrock 모델 ARN/리전 정책, VPC 네트워크 및 운영 배포는 인프라 담당자의 역할이다. ZIP 빌드와 로컬 런타임 검증은 AI 담당자가 완료했다.
 Lambda가 외부 서비스 호출에서 60초를 넘을 가능성이 있어 실측 전 300초를 권장한다.
 
 ## 6. 빌드 및 검증 방법

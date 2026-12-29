@@ -43,7 +43,7 @@ flowchart TD
 중앙 수집: OTEL_TRACES_EXPORTER=otlp,
 OTEL_EXPORTER_OTLP_ENDPOINT=http://<실제 승인된 수집기>:4318,
 OTEL_SERVICE_NAME=aws-tutor-api.
-HTTP/protobuf exporter가 /v1/traces를 사용. 실제 수집기 주소는 승호님 확인 후 설정하며, 기존 Prometheus만으로 trace 조회 UI가 제공되지는 않음. 필요 시 별도 trace backend 및 Grafana datasource 구성. 배치 전송이며 exporter의 장애가 외부 AI 호출이나 DB 트랜잭션 재시도를 일으키지 않음. 잘못된 초기 설정은 로그 남기고 추적 비활성화. 운영 접근 제어와 로그 보존 정책은 인프라 담당 결정.
+HTTP/protobuf exporter가 /v1/traces를 사용. 실제 수집기 주소는 인프라 담당자 확인 후 설정하며, 기존 Prometheus만으로 trace 조회 UI가 제공되지는 않음. 필요 시 별도 trace backend 및 Grafana datasource 구성. 배치 전송이며 exporter의 장애가 외부 AI 호출이나 DB 트랜잭션 재시도를 일으키지 않음. 잘못된 초기 설정은 로그 남기고 추적 비활성화. 운영 접근 제어와 로그 보존 정책은 인프라 담당 결정.
 SDK 및 exporter가 포함된 FastAPI 최신 이미지 롤아웃을 2026-12-23 담당자 메시지로 확인했다. 운영 환경 변수는 Console 모드 활성화가 보고되었으며, 실제 Pod stdout에서 Span 출력 확인은 별도 수행해야 한다.
 
 ## 4. 검증
@@ -67,7 +67,7 @@ SDK 및 exporter가 포함된 FastAPI 최신 이미지 롤아웃을 2026-12-23 �
 | 실제 SDK 로컬 테스트 및 OTLP 전송 | 혜윤, 검증 완료 |
 | 운영 FastAPI 이미지 반영 | 완료 (2026-12-23 담당자 보고) |
 | 운영 Console exporter 활성화 | 완료 보고, Pod stdout 확인 대기 |
-| API Pod 로그에서 실제 Span 확인 | 승호 협조 필요 |
+| API Pod 로그에서 실제 Span 확인 | 인프라 담당자 협조 필요 |
 | OTLP 수집기·Trace 저장소 구축 | 별도 구성 여부 확인 필요 |
 | Grafana Trace 데이터 소스 연결 및 시각화 | 별도 구성 여부 확인 필요 |
 | 운영 Trace 및 HITL 실행 추적 | 검증 대기 |

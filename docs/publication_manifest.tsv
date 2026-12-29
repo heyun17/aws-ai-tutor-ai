@@ -219,7 +219,7 @@ lambda/content_processor/repository.py	546b874676039e5b0e91e6c6d6ff2461048680fd	
 lambda/content_processor/requirements.txt	546b874676039e5b0e91e6c6d6ff2461048680fd	included	lambda/content_processor/requirements.txt
 lambda/content_processor/test_processor.py	546b874676039e5b0e91e6c6d6ff2461048680fd	included	lambda/content_processor/test_processor.py
 lambda/content_processor/verify_db.py	546b874676039e5b0e91e6c6d6ff2461048680fd	included	lambda/content_processor/verify_db.py
-README.md	f70945db1b3f838c62b6f37d6918266465755e16	included	README.md
+README.md	f70945db1b3f838c62b6f37d6918266465755e16	adapted	README.md
 vision/.gitignore	adcc9b6082afb86439eaeeeda4d1fb5afd3c222a	included	vision/.gitignore
 vision/models/yolo26n_int8.onnx	adcc9b6082afb86439eaeeeda4d1fb5afd3c222a	withheld	Ultralytics YOLO model weights: AGPL/enterprise redistribution conditions; not republished.
 vision/README.md	adcc9b6082afb86439eaeeeda4d1fb5afd3c222a	adapted	vision/README.md
