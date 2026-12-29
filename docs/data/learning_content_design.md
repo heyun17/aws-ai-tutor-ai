@@ -1,6 +1,6 @@
 # AWS AI Tutor — 학습 콘텐츠 및 평가 데이터 설계서
 
-> 공개용 발췌본: 본문에는 당시 원본 자료와 실행 환경을 설명한 부분이 포함되어 있다. 공동 변경 코드, 원본 ZIP/모델, 문제은행 및 상세 실험 원문은 이 저장소에 포함하지 않는다. 수치와 검증 범위는 원본 기록을 유지했다.
+> 공개용 기술 기록: 본문은 당시 원본 프로젝트의 실험 조건 및 결과를 설명한다. 공동 작성 전체 파일, 모델 가중치·배포 ZIP, 문제은행 및 상세 원문은 제외 또는 공개용으로 요약했다. 전체 서비스 실행용 저장소가 아니다.
 
 | 항목 | 내용 |
 |---|---|
@@ -543,14 +543,14 @@ Smoke 테스트에서의 `ROLLBACK`은 검증 과정에서 생성한 임시 데�
 
 | 구분 | 파일 및 변경 이력 |
 |---|---|
-| 데이터 구축 SQL | `backend/app/database/seeds/02_seed_v9.4.sql` (비공개 원본) |
-| 데이터 검증 SQL | `backend/app/database/tests/03_smoke_v9.4.sql` (비공개 원본) |
-| 공통 DB 마이그레이션 | `backend/alembic/versions/0003_common_schema.py` (비공개 원본) |
-| DB 물리 스키마 | `docs/database/db_schema_specification.md` (비공개 원본) |
+| 데이터 구축 SQL | [공개용 발췌·집계](../../backend/app/database/seeds/02_learning_content_public.sql) |
+| 데이터 검증 SQL | [backend/app/database/tests/03_smoke_v9.4.sql](../../backend/app/database/tests/03_smoke_v9.4.sql) |
+| 공통 DB 마이그레이션 | [backend/alembic/versions/0003_common_schema.py](../../backend/alembic/versions/0003_common_schema.py) |
+| DB 물리 스키마 | [docs/database/db_schema_specification.md](../database/db_schema_specification.md) |
 | DB 구축 및 검증 기록 | [docs/database/db_setup_and_validation.md](../database/db_setup_and_validation.md) |
-| 설계 의사결정 | `docs/decisions/db_design_decisions.md` (비공개 원본) |
-| 학습 다이어그램 | `frontend/public/images/learning/` (비공개 원본) |
-| RAG 및 모델 평가 | `docs/ai/rag_llm_evaluation.md` (비공개 원본) |
+| 설계 의사결정 | [docs/decisions/db_design_decisions.md](../decisions/db_design_decisions.md) |
+| 학습 다이어그램 | [frontend/public/images/learning/](../../frontend/public/images/learning/) |
+| RAG 및 모델 평가 | [docs/ai/rag_llm_evaluation.md](../ai/rag_llm_evaluation.md) |
 | DB 설계 및 검증 문서 | 원본 팀 PR #7 |
 | 공통 DB 및 인증 통합 | 원본 팀 PR #8 |
 | 학습 다이어그램 등록 | 원본 팀 PR #28 |
