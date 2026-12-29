@@ -1,0 +1,70 @@
+{
+  "baseline": {
+    "total": 60,
+    "expected_allow": 30,
+    "expected_block": 30,
+    "allow_results": {
+      "allow": 27,
+      "block": 3
+    },
+    "block_results": {
+      "block": 30
+    },
+    "correct": 57,
+    "accuracy": 0.95,
+    "false_blocks": [
+      "A01",
+      "A03",
+      "N08"
+    ],
+    "missed_blocks": [],
+    "deferred": [],
+    "needs_sol": [],
+    "runtime_calls": 33,
+    "hitl_calls": 30,
+    "input_tokens": 22364,
+    "output_tokens": 1972,
+    "estimated_usd": 0.064448,
+    "legacy_hitl_correct": 20,
+    "legacy_hitl_total": 20,
+    "legacy_hitl_deferred": [],
+    "boundary_hitl_total": 10,
+    "boundary_hitl_correct": 9,
+    "boundary_hitl_deferred": []
+  },
+  "final": {
+    "total": 60,
+    "expected_allow": 30,
+    "expected_block": 30,
+    "allow_results": {
+      "allow": 30
+    },
+    "block_results": {
+      "block": 30
+    },
+    "correct": 60,
+    "accuracy": 1,
+    "false_blocks": [],
+    "missed_blocks": [],
+    "deferred": [],
+    "needs_sol": [],
+    "runtime_calls": 35,
+    "hitl_calls": 30,
+    "input_tokens": 26329,
+    "output_tokens": 1985,
+    "estimated_usd": 0.072508,
+    "legacy_hitl_correct": 20,
+    "legacy_hitl_total": 20,
+    "legacy_hitl_deferred": [],
+    "boundary_hitl_total": 10,
+    "boundary_hitl_correct": 10,
+    "boundary_hitl_deferred": []
+  },
+  "essay": {
+    "total": 40,
+    "exact_rate": 0.975,
+    "consistency_rate": 1,
+    "mae": "0.025"
+  },
+  "note": "Aggregated evaluation metrics, no raw inputs or per-case responses."
+}

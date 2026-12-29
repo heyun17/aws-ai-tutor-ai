@@ -1,0 +1,47 @@
+{
+  "quantization": [
+    {
+      "model": "yolo26n.onnx",
+      "onnx_mb": 9.930164,
+      "recall": 1,
+      "mean_ms": 27.058846502332017
+    },
+    {
+      "model": "yolo26n_int8.onnx",
+      "onnx_mb": 3.032468,
+      "recall": 1,
+      "mean_ms": 57.6604034967022
+    }
+  ],
+  "fixed_rate_5hz": [
+    {
+      "model": "yolo26n.onnx",
+      "hz": 5,
+      "mean_ms": 38.38984266389161,
+      "cpu_machine_percent": 6.275790509566301,
+      "rss_increment_mb": 93.372416
+    },
+    {
+      "model": "yolo26n_int8.onnx",
+      "hz": 5,
+      "mean_ms": 71.44347600173205,
+      "cpu_machine_percent": 10.29893263663624,
+      "rss_increment_mb": 116.166656
+    },
+    {
+      "model": "yolo26n_int8.onnx",
+      "hz": 5,
+      "mean_ms": 69.82549066034456,
+      "cpu_machine_percent": 10.377334148389542,
+      "rss_increment_mb": 116.34688
+    },
+    {
+      "model": "yolo26n.onnx",
+      "hz": 5,
+      "mean_ms": 43.68793200080594,
+      "cpu_machine_percent": 7.317337783365933,
+      "rss_increment_mb": 92.954624
+    }
+  ],
+  "note": "Aggregated measurement results. Model weights, runtime profile paths and original raw recordings excluded."
+}

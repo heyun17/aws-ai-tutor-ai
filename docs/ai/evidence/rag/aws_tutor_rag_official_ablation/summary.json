@@ -1,0 +1,95 @@
+{
+  "complete": true,
+  "snapshot": {
+    "sections": 50,
+    "internal": 132,
+    "official_pages": 51,
+    "official_chunks": 503
+  },
+  "summary": {
+    "all": {
+      "n": 20,
+      "internal_only": {
+        "coverage": 32,
+        "max_facts": 40,
+        "full_evidence": 14,
+        "correct": 22,
+        "grounded": 8,
+        "misleading": 0,
+        "valid_answers": 11,
+        "official_cited": 0,
+        "context_chars": 37149,
+        "generation_calls": 20
+      },
+      "with_official": {
+        "coverage": 39,
+        "max_facts": 40,
+        "full_evidence": 19,
+        "correct": 27,
+        "grounded": 14,
+        "misleading": 0,
+        "valid_answers": 14,
+        "official_cited": 7,
+        "context_chars": 205398,
+        "generation_calls": 20
+      }
+    },
+    "basic": {
+      "n": 10,
+      "internal_only": {
+        "coverage": 20,
+        "max_facts": 20,
+        "full_evidence": 10,
+        "correct": 8,
+        "grounded": 4,
+        "misleading": 0,
+        "valid_answers": 4,
+        "official_cited": 0,
+        "context_chars": 21090,
+        "generation_calls": 10
+      },
+      "with_official": {
+        "coverage": 20,
+        "max_facts": 20,
+        "full_evidence": 10,
+        "correct": 11,
+        "grounded": 6,
+        "misleading": 0,
+        "valid_answers": 6,
+        "official_cited": 0,
+        "context_chars": 108148,
+        "generation_calls": 10
+      }
+    },
+    "detail": {
+      "n": 10,
+      "internal_only": {
+        "coverage": 12,
+        "max_facts": 20,
+        "full_evidence": 4,
+        "correct": 14,
+        "grounded": 4,
+        "misleading": 0,
+        "valid_answers": 7,
+        "official_cited": 0,
+        "context_chars": 16059,
+        "generation_calls": 10
+      },
+      "with_official": {
+        "coverage": 19,
+        "max_facts": 20,
+        "full_evidence": 9,
+        "correct": 16,
+        "grounded": 8,
+        "misleading": 0,
+        "valid_answers": 8,
+        "official_cited": 7,
+        "context_chars": 97250,
+        "generation_calls": 10
+      }
+    },
+    "estimated_llm_usd": 0.235988,
+    "query_embeddings": 20
+  },
+  "publication_note": "Summary extracted from original experiment; question text, source excerpts, IDs and full responses withheld."
+}

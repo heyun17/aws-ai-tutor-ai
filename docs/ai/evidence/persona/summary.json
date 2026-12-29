@@ -1,0 +1,48 @@
+{
+  "reports": 5,
+  "counts": {
+    "harness": 439,
+    "messages": 170,
+    "retrieval": 380,
+    "model_calls": 230
+  },
+  "tutor_model_calls": 216,
+  "models": {
+    "gpt-6-luna": {
+      "calls": 76,
+      "recorded_cost_usd": 0.0191936
+    },
+    "gpt-6.2-sol": {
+      "calls": 140,
+      "recorded_cost_usd": 0.45554
+    }
+  },
+  "report_statuses": [
+    {
+      "persona": "P01",
+      "status": "completed_with_failures",
+      "event_count": 51
+    },
+    {
+      "persona": "P02",
+      "status": "completed_with_failures",
+      "event_count": 47
+    },
+    {
+      "persona": "P03",
+      "status": "completed_with_failures",
+      "event_count": 47
+    },
+    {
+      "persona": "P04",
+      "status": "completed_with_failures",
+      "event_count": 56
+    },
+    {
+      "persona": "P05",
+      "status": "completed",
+      "event_count": 57
+    }
+  ],
+  "publication_note": "Aggregate from synthetic persona reports and anonymized local database evidence; no per-user identifiers or message text."
+}

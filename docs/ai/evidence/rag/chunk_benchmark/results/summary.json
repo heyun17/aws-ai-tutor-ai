@@ -1,0 +1,62 @@
+{
+  "A_content": {
+    "chunks": 50,
+    "metrics": {
+      "hit1": 0.8,
+      "hit3": 0.9444,
+      "recall5": 0.8541,
+      "mrr": 0.8751,
+      "top3_context_chars": 2220.9333,
+      "child_context_chars": 2220.9333
+    },
+    "by_kind": {
+      "mcq": {
+        "hit1": 0.775,
+        "hit3": 0.9375,
+        "recall5": 0.8358,
+        "mrr": 0.8595,
+        "top3_context_chars": 2216.35,
+        "child_context_chars": 2216.35
+      },
+      "essay": {
+        "hit1": 1,
+        "hit3": 1,
+        "recall5": 1.0,
+        "mrr": 1.0,
+        "top3_context_chars": 2257.6,
+        "child_context_chars": 2257.6
+      }
+    }
+  },
+  "B_paragraph_and_C_parent_child": {
+    "chunks": 132,
+    "metrics": {
+      "hit1": 0.8333,
+      "hit3": 0.9556,
+      "recall5": 0.8806,
+      "mrr": 0.8966,
+      "top3_context_chars": 2258.1444,
+      "child_context_chars": 898.2222
+    },
+    "by_kind": {
+      "mcq": {
+        "hit1": 0.8125,
+        "hit3": 0.95,
+        "recall5": 0.8656,
+        "mrr": 0.8837,
+        "top3_context_chars": 2253.5375,
+        "child_context_chars": 896.425
+      },
+      "essay": {
+        "hit1": 1,
+        "hit3": 1,
+        "recall5": 1.0,
+        "mrr": 1.0,
+        "top3_context_chars": 2295,
+        "child_context_chars": 912.6
+      }
+    }
+  },
+  "new_calls_this_run": 128,
+  "note": "B and C have identical section-level retrieval; context differs. No answer generation evaluated."
+}
