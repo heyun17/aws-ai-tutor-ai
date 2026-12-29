@@ -1,0 +1,481 @@
+model,id,group,status,chars,cited,citation_valid,invalid_citations,expected_cited,expected_retrieved,limitation_phrase,selected,content_correct,format_ok,abstain,essay_score,essay_grounding,essay_korean,essay_error,mcq_grounding,mcq_misleading,mcq_korean,review_scope
+nova-lite,MX-Q01,mock,PASS,1014,U01-S07 U03-S08,True,,True,True,False,B,True,True,False,,,,,1,1,1,mcq_existing_full
+nova-lite,MX-Q02,mock,PASS,733,U04-S03 U04-S06,True,,True,True,False,D,True,True,False,,,,,2,0,1,mcq_full_or_key_claim_review
+nova-lite,MX-Q03,mock,PASS,554,U02-S10,True,,True,True,False,C,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+nova-lite,MX-Q04,mock,PASS,321,U03-S08,True,,True,True,False,A,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+nova-lite,MX-Q05,mock,PASS,386,U01-S03 U01-S04,True,,True,True,False,A,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+nova-lite,MX-Q06,mock,PASS,600,U05-S09,True,,True,True,False,C,True,True,False,,,,,1,1,1,mcq_full_or_key_claim_review
+nova-lite,MX-Q07,mock,PASS,1124,U02-S03 U02-S04,True,,True,True,False,A,True,False,False,,,,,2,0,1,mcq_full_or_key_claim_review
+nova-lite,MX-Q08,mock,PASS,567,U02-S03 U02-S05,True,,True,True,False,B,True,True,False,,,,,2,0,1,mcq_full_or_key_claim_review
+nova-lite,MX-Q09,mock,PASS,269,U02-S10,True,,True,True,False,A,False,False,False,,,,,0,1,1,mcq_full_or_key_claim_review
+nova-lite,MX-Q10,mock,PASS,977,U02-S01 U02-S08 U03-S05,True,,True,True,False,B,False,True,False,,,,,0,1,1,mcq_full_or_key_claim_review
+nova-lite,MX-Q11,mock,PASS,856,U02-S06,True,,True,True,False,A,True,True,False,,,,,1,1,1,mcq_full_or_key_claim_review
+nova-lite,MX-Q12,mock,PASS,608,U01-S07 U03-S08 U03-S10,True,,True,True,False,B,False,True,False,,,,,0,1,1,mcq_full_or_key_claim_review
+nova-lite,MX-Q13,mock,PASS,481,U01-S01 U03-S02,True,,True,True,False,B,False,True,False,,,,,1,1,1,mcq_full_or_key_claim_review
+nova-lite,MX-Q14,mock,PASS,757,U03-S04 U04-S02,True,,True,True,False,A,True,True,False,,,,,1,1,1,mcq_full_or_key_claim_review
+nova-lite,MX-Q15,mock,PASS,780,U01-S09,True,,True,True,False,B,False,True,False,,,,,1,1,1,mcq_full_or_key_claim_review
+nova-lite,MX-Q16,mock,PASS,679,U03-S07,True,,True,True,True,B,True,True,False,,,,,1,0,1,mcq_full_or_key_claim_review
+nova-lite,MX-Q17,mock,PASS,393,U03-S08,True,,True,True,False,A,False,True,False,,,,,0,1,1,mcq_full_or_key_claim_review
+nova-lite,MX-Q18,mock,PASS,614,U03-S08,True,,True,True,False,D,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+nova-lite,MX-Q19,mock,PASS,775,U04-S03 U04-S06,True,,True,True,False,C,False,True,False,,,,,0,1,1,mcq_full_or_key_claim_review
+nova-lite,MX-Q20,mock,PASS,693,U04-S04 U04-S05,True,,True,True,False,A,True,True,False,,,,,2,0,1,mcq_full_or_key_claim_review
+nova-lite,MX-Q21,mock,PASS,1070,U04-S01 U04-S07 U04-S08,True,,True,True,False,C,True,True,False,,,,,2,0,1,mcq_full_or_key_claim_review
+nova-lite,MX-Q22,mock,PASS,561,U04-S08,True,,True,True,False,B,True,False,False,,,,,2,0,1,mcq_full_or_key_claim_review
+nova-lite,MX-Q23,mock,PASS,558,U01-S06 U04-S10,True,,True,True,False,B,True,False,False,,,,,1,0,1,mcq_full_or_key_claim_review
+nova-lite,MX-Q24,mock,PASS,409,U04-S09,True,,True,True,False,A,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+nova-lite,MX-Q25,mock,PASS,902,U05-S04 U05-S05 U05-S07,True,,True,True,False,D,True,True,False,,,,,2,0,1,mcq_full_or_key_claim_review
+nova-lite,MX-Q26,mock,PASS,363,U01-S01 U01-S07 U05-S05,True,,True,True,False,B,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+nova-lite,MX-Q27,mock,PASS,725,U01-S06 U01-S07 U05-S05,True,,False,False,False,C,True,True,False,,,,,1,1,2,mcq_existing_full
+nova-lite,MX-Q28,mock,PASS,938,U04-S06 U05-S05 U05-S07,True,,True,True,False,D,True,True,False,,,,,2,0,1,mcq_full_or_key_claim_review
+nova-lite,MX-Q29,mock,PASS,775,U05-S09 U05-S10,True,,True,True,False,A,True,True,False,,,,,2,0,1,mcq_full_or_key_claim_review
+nova-lite,MX-Q30,mock,PASS,228,U02-S02 U04-S04,True,,True,True,False,B,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+nova-lite,U01-E01,essay,PASS,888,U01-S05,True,,True,True,False,,,,,5,1,1,,,,,essay_existing
+nova-lite,U01-E02,essay,PASS,1047,U01-S09,True,,True,True,False,,,,,5,1,1,EFS 용량 설정 필요라고 설명(자동 확장),,,,essay_existing
+nova-lite,U02-E01,essay,PASS,619,U02-S03 U02-S04,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+nova-lite,U02-E02,essay,PASS,823,U02-S07,True,,True,True,False,,,,,4,1,1,오래된 캐시 값을 캐시 미스로 설명; 복제/백업이 DB와 캐시 일관성을 유지한다는 주장,,,,essay_existing
+nova-lite,U03-E01,essay,PASS,1105,U03-S03 U03-S04,True,,True,True,False,,,,,5,2,1,,,,,essay_existing
+nova-lite,U03-E02,essay,PASS,1158,U03-S08 U03-S09,True,,True,True,False,,,,,5,2,1,,,,,essay_existing
+nova-lite,U04-E01,essay,FAIL,0,,False,,False,True,False,,,,,0,,,,,,,failed_no_response
+nova-lite,U04-E02,essay,PASS,940,U04-S04 U04-S05,True,,True,True,False,,,,,5,2,1,,,,,essay_existing
+nova-lite,U05-E01,essay,PASS,753,U05-S04,True,,True,True,False,,,,,5,2,1,,,,,essay_existing
+nova-lite,U05-E02,essay,PASS,781,U05-S04 U05-S05,True,,True,True,False,,,,,5,1,1,IAM 역할만 세밀한 권한 부여가 가능한 듯 서술,,,,essay_existing
+nova-lite,OFF-Q01,official,PASS,568,U03-S03,True,,,,False,B,False,True,False,,,,,0,1,2,mcq_existing_full
+nova-lite,OFF-Q02,official,PASS,669,U05-S08,True,,,,False,B,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+nova-lite,OFF-Q03,official,PASS,608,U02-S02 U02-S08,True,,,,False,A,True,True,False,,,,,0,0,1,mcq_full_or_key_claim_review
+nova-lite,OFF-Q04,official,PASS,971,U03-S03 U03-S05,True,,,,False,B,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+nova-lite,OFF-Q05,official,PASS,1395,U01-S08 U01-S09,True,,,,False,A,True,True,False,,,,,1,0,1,mcq_full_or_key_claim_review
+nova-lite,OFF-Q06,official,PASS,625,U02-S02,True,,,,False,B,False,True,False,,,,,0,1,1,mcq_full_or_key_claim_review
+nova-lite,OFF-Q07,official,PASS,664,U02-S03 U03-S04,True,,,,False,C,True,True,False,,,,,2,0,1,mcq_full_or_key_claim_review
+nova-lite,OFF-Q08,official,PASS,629,U04-S06 U04-S07,True,,,,False,A,True,True,False,,,,,1,0,1,mcq_full_or_key_claim_review
+nova-lite,OFF-Q09,official,PASS,603,U02-S05 U04-S08,True,,,,False,D,False,True,False,,,,,0,1,1,mcq_full_or_key_claim_review
+nova-lite,OFF-Q10,official,PASS,1117,U04-S10 U05-S08,True,,,,False,C,True,True,False,,,,,1,0,1,mcq_full_or_key_claim_review
+nova-lite,OFF-Q11,official,PASS,859,U04-S01 U04-S04,True,,,,False,DE,True,True,False,,,,,1,0,1,mcq_full_or_key_claim_review
+nova-lite,OFF-Q12,official,PASS,1273,U02-S08 U03-S07,True,,,,False,A,False,True,False,,,,,1,0,1,mcq_full_or_key_claim_review
+nova-lite,OFF-Q13,official,PASS,815,U04-S07 U04-S08,True,,,,False,B,True,True,False,,,,,1,0,1,mcq_full_or_key_claim_review
+nova-lite,OFF-Q14,official,PASS,619,U05-S02,True,,,,False,A,True,False,False,,,,,1,0,2,mcq_existing_full
+nova-lite,OFF-Q15,official,PASS,920,,False,,,,False,A,False,True,False,,,,,1,0,1,mcq_full_or_key_claim_review
+nova-lite,OFF-Q16,official,PASS,632,U03-S03 U03-S05 U03-S06,True,,,,False,D,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+nova-lite,OFF-Q17,official,PASS,578,U01-S09,True,,,,False,C,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+nova-lite,OFF-Q18,official,PASS,637,U05-S02 U05-S05,True,,,,False,D,True,True,False,,,,,1,0,1,mcq_full_or_key_claim_review
+nova-lite,OFF-Q19,official,PASS,783,U01-S03 U02-S05,True,,,,False,B,True,False,False,,,,,0,1,1,mcq_full_or_key_claim_review
+nova-lite,OFF-Q20,official,PASS,1008,U02-S02 U02-S09,True,,,,False,B,True,True,False,,,,,1,0,1,mcq_full_or_key_claim_review
+nova-pro,MX-Q01,mock,PASS,348,U01-S07,True,,True,True,False,B,True,True,False,,,,,2,0,2,mcq_existing_full
+nova-pro,MX-Q02,mock,PASS,332,U04-S03 U04-S06,True,,True,True,False,D,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+nova-pro,MX-Q03,mock,PASS,452,U02-S10,True,,True,True,False,C,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+nova-pro,MX-Q04,mock,PASS,647,U03-S08,True,,True,True,False,A,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+nova-pro,MX-Q05,mock,PASS,376,U01-S03 U01-S04,True,,True,True,False,A,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+nova-pro,MX-Q06,mock,PASS,476,U01-S07 U05-S09,True,,True,True,False,C,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+nova-pro,MX-Q07,mock,PASS,621,U02-S03 U02-S04,True,,True,True,False,A,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+nova-pro,MX-Q08,mock,PASS,250,U02-S05,True,,True,True,False,B,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+nova-pro,MX-Q09,mock,PASS,543,,False,,False,True,False,C,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+nova-pro,MX-Q10,mock,PASS,591,U02-S01 U02-S08,True,,True,True,False,C,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+nova-pro,MX-Q11,mock,PASS,231,U02-S06,True,,True,True,False,A,True,True,False,,,,,1,1,2,mcq_full_or_key_claim_review
+nova-pro,MX-Q12,mock,PASS,266,U03-S10,True,,True,True,False,D,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+nova-pro,MX-Q13,mock,PASS,229,U03-S02,True,,True,True,False,D,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+nova-pro,MX-Q14,mock,PASS,477,U03-S04 U04-S02,True,,True,True,False,A,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+nova-pro,MX-Q15,mock,PASS,570,U01-S09,True,,True,True,False,C,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+nova-pro,MX-Q16,mock,PASS,891,U03-S07,True,,True,True,False,B,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+nova-pro,MX-Q17,mock,PASS,340,U03-S08 U03-S10,True,,True,True,False,C,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+nova-pro,MX-Q18,mock,PASS,237,U03-S08,True,,True,True,False,D,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+nova-pro,MX-Q19,mock,PASS,525,U04-S03 U04-S06,True,,True,True,False,D,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+nova-pro,MX-Q20,mock,PASS,740,U04-S04 U04-S05,True,,True,True,False,A,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+nova-pro,MX-Q21,mock,PASS,364,U04-S07,True,,True,True,False,C,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+nova-pro,MX-Q22,mock,PASS,638,U04-S08,True,,True,True,False,B,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+nova-pro,MX-Q23,mock,PASS,640,U01-S06 U04-S10,True,,True,True,False,B,True,True,False,,,,,1,1,2,mcq_full_or_key_claim_review
+nova-pro,MX-Q24,mock,PASS,697,U04-S09,True,,True,True,False,A,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+nova-pro,MX-Q25,mock,PASS,444,U05-S04 U05-S05 U05-S07,True,,True,True,False,D,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+nova-pro,MX-Q26,mock,PASS,372,U05-S05,True,,True,True,False,B,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+nova-pro,MX-Q27,mock,PASS,880,U01-S06 U05-S05,True,,False,False,False,C,True,True,False,,,,,1,0,2,mcq_existing_full
+nova-pro,MX-Q28,mock,PASS,517,U04-S06 U05-S05 U05-S07,True,,True,True,False,D,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+nova-pro,MX-Q29,mock,PASS,307,U05-S10,True,,True,True,False,A,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+nova-pro,MX-Q30,mock,PASS,288,U02-S02 U05-S01,True,,True,True,False,B,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+nova-pro,U01-E01,essay,PASS,441,U01-S05,True,,True,True,False,,,,,5,1,2,,,,,essay_existing
+nova-pro,U01-E02,essay,PASS,398,U01-S08 U01-S09,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+nova-pro,U02-E01,essay,PASS,835,U02-S03 U02-S04,True,,True,True,False,,,,,5,2,1,,,,,essay_existing
+nova-pro,U02-E02,essay,PASS,748,U02-S07,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+nova-pro,U03-E01,essay,PASS,774,U03-S03 U03-S04,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+nova-pro,U03-E02,essay,PASS,742,U03-S08 U03-S09,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+nova-pro,U04-E01,essay,PASS,996,U03-S04 U04-S02,True,,True,True,False,,,,,5,2,1,,,,,essay_existing
+nova-pro,U04-E02,essay,PASS,476,U04-S05,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+nova-pro,U05-E01,essay,PASS,913,U05-S03,True,,False,True,False,,,,,5,2,2,,,,,essay_existing
+nova-pro,U05-E02,essay,PASS,549,U05-S04 U05-S05,True,,True,True,False,,,,,5,1,2,IAM 역할이 사용자 키보다 더 세밀한 권한 관리 가능하다는 잘못된 일반화,,,,essay_existing
+nova-pro,OFF-Q01,official,PASS,553,U03-S03,True,,,,False,B,False,True,False,,,,,0,1,2,mcq_existing_full
+nova-pro,OFF-Q02,official,PASS,598,U05-S08,True,,,,False,B,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+nova-pro,OFF-Q03,official,PASS,237,U02-S02,True,,,,False,A,True,True,False,,,,,0,0,2,mcq_full_or_key_claim_review
+nova-pro,OFF-Q04,official,PASS,546,U03-S05,True,,,,False,B,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+nova-pro,OFF-Q05,official,PASS,549,U01-S09,True,,,,False,A,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+nova-pro,OFF-Q06,official,PASS,321,U01-S08,True,,,,False,C,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+nova-pro,OFF-Q07,official,PASS,346,U02-S03 U03-S04,True,,,,False,C,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+nova-pro,OFF-Q08,official,PASS,346,U04-S07,True,,,,False,A,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+nova-pro,OFF-Q09,official,PASS,628,U02-S05 U04-S08,True,,,,False,C,False,True,False,,,,,0,1,2,mcq_full_or_key_claim_review
+nova-pro,OFF-Q10,official,PASS,574,U05-S08,True,,,,False,C,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+nova-pro,OFF-Q11,official,PASS,746,U04-S01 U04-S04,True,,,,False,DE,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+nova-pro,OFF-Q12,official,PASS,524,U02-S08,True,,,,False,C,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+nova-pro,OFF-Q13,official,PASS,601,U04-S08,True,,,,False,B,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+nova-pro,OFF-Q14,official,PASS,360,U05-S02,True,,,,False,D,False,True,False,,,,,0,1,2,mcq_existing_full
+nova-pro,OFF-Q15,official,PASS,597,U01-S08,True,,,,False,C,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+nova-pro,OFF-Q16,official,PASS,407,U03-S03 U03-S05 U03-S06,True,,,,False,D,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+nova-pro,OFF-Q17,official,PASS,511,U01-S09,True,,,,False,C,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+nova-pro,OFF-Q18,official,PASS,556,U05-S04 U05-S05,True,,,,False,D,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+nova-pro,OFF-Q19,official,PASS,537,U01-S03,True,,,,False,A,False,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+nova-pro,OFF-Q20,official,PASS,409,U02-S02 U02-S09,True,,,,False,B,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+claude-haiku,MX-Q01,mock,PASS,832,U01-S01 U01-S07,True,,True,True,False,B,True,True,False,,,,,2,0,2,mcq_existing_full
+claude-haiku,MX-Q02,mock,PASS,932,U04-S06,True,,True,True,False,D,True,True,False,,,,,1,1,1,mcq_full_or_key_claim_review
+claude-haiku,MX-Q03,mock,PASS,950,U02-S04 U02-S10,True,,True,True,False,C,True,True,False,,,,,1,1,1,mcq_full_or_key_claim_review
+claude-haiku,MX-Q04,mock,PASS,999,U03-S01 U03-S08 U03-S10,True,,True,True,False,A,True,True,False,,,,,1,1,1,mcq_full_or_key_claim_review
+claude-haiku,MX-Q05,mock,PASS,795,U01-S03 U01-S04,True,,True,True,False,A,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+claude-haiku,MX-Q06,mock,PASS,970,U01-S07 U05-S09,True,,True,True,True,C,True,True,False,,,,,1,1,1,mcq_full_or_key_claim_review
+claude-haiku,MX-Q07,mock,PASS,1006,U02-S03 U02-S04,True,,True,True,False,A,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+claude-haiku,MX-Q08,mock,PASS,932,U02-S03 U02-S04 U02-S05,True,,True,True,False,B,True,False,False,,,,,2,0,2,mcq_full_or_key_claim_review
+claude-haiku,MX-Q09,mock,PASS,893,U02-S10 U03-S07,True,,True,True,False,C,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+claude-haiku,MX-Q10,mock,PASS,825,U02-S01 U02-S08 U03-S05,True,,True,True,False,C,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+claude-haiku,MX-Q11,mock,PASS,837,U02-S04 U02-S05 U02-S06,True,,True,True,False,A,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+claude-haiku,MX-Q12,mock,PASS,1024,U03-S08 U03-S10,True,,True,True,False,D,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+claude-haiku,MX-Q13,mock,PASS,756,U03-S02,True,,True,True,False,B,False,False,False,,,,,1,1,1,mcq_full_or_key_claim_review
+claude-haiku,MX-Q14,mock,PASS,1007,U03-S04 U04-S02 U04-S04,True,,True,True,False,A,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+claude-haiku,MX-Q15,mock,PASS,830,U01-S01 U01-S09,True,,True,True,False,C,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+claude-haiku,MX-Q16,mock,PASS,831,U03-S05 U03-S07,True,,True,True,False,B,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+claude-haiku,MX-Q17,mock,PASS,944,U03-S08,True,,True,True,False,C,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+claude-haiku,MX-Q18,mock,PASS,858,U03-S08,True,,True,True,False,D,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+claude-haiku,MX-Q19,mock,PASS,867,U04-S03 U04-S06,True,,True,True,False,D,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+claude-haiku,MX-Q20,mock,PASS,798,U04-S04 U04-S05,True,,True,True,False,A,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+claude-haiku,MX-Q21,mock,PASS,1235,U04-S07 U04-S08,True,,True,True,False,C,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+claude-haiku,MX-Q22,mock,PASS,717,U04-S08,True,,True,True,False,B,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+claude-haiku,MX-Q23,mock,PASS,889,U01-S06 U04-S10,True,,True,True,False,B,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+claude-haiku,MX-Q24,mock,PASS,637,U04-S09,True,,True,True,False,A,True,True,False,,,,,1,1,2,mcq_full_or_key_claim_review
+claude-haiku,MX-Q25,mock,PASS,770,U05-S04 U05-S05 U05-S07,True,,True,True,False,D,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+claude-haiku,MX-Q26,mock,PASS,793,U05-S05,True,,True,True,False,B,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+claude-haiku,MX-Q27,mock,PASS,764,U01-S06 U05-S05,True,,False,False,False,C,True,True,False,,,,,1,0,2,mcq_existing_full
+claude-haiku,MX-Q28,mock,PASS,883,U04-S06 U05-S05 U05-S07,True,,True,True,False,D,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+claude-haiku,MX-Q29,mock,PASS,898,U05-S09 U05-S10,True,,True,True,False,A,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+claude-haiku,MX-Q30,mock,PASS,656,U02-S02 U04-S04 U05-S01,True,,True,True,False,B,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+claude-haiku,U01-E01,essay,PASS,571,U01-S05,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+claude-haiku,U01-E02,essay,PASS,669,U01-S01 U01-S08 U01-S09,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+claude-haiku,U02-E01,essay,PASS,656,U02-S03 U02-S04,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+claude-haiku,U02-E02,essay,PASS,943,U02-S07,True,,True,True,False,,,,,5,1,2,TTL이 5분마다 자동 갱신하는 것으로 설명,,,,essay_existing
+claude-haiku,U03-E01,essay,PASS,838,U03-S03 U03-S04,True,,True,True,False,,,,,5,1,2,,,,,essay_existing
+claude-haiku,U03-E02,essay,PASS,809,U03-S08 U03-S09,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+claude-haiku,U04-E01,essay,PASS,1050,U04-S02 U04-S03,True,,True,True,False,,,,,5,1,2,,,,,essay_existing
+claude-haiku,U04-E02,essay,PASS,715,U04-S04 U04-S05,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+claude-haiku,U05-E01,essay,PASS,624,U01-S07 U05-S04,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+claude-haiku,U05-E02,essay,PASS,623,U05-S02 U05-S05,True,,True,True,False,,,,,5,1,2,장기 키 유출 피해 범위가 무제한이라고 단정,,,,essay_existing
+claude-haiku,OFF-Q01,official,PASS,928,U02-S05 U03-S03,True,,,,True,D,True,True,False,,,,,1,1,2,mcq_existing_full
+claude-haiku,OFF-Q02,official,PASS,890,U04-S10 U05-S08,True,,,,False,B,True,False,False,,,,,2,0,2,mcq_full_or_key_claim_review
+claude-haiku,OFF-Q03,official,PASS,929,U02-S02,True,,,,False,A,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+claude-haiku,OFF-Q04,official,PASS,794,U03-S05,True,,,,False,B,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+claude-haiku,OFF-Q05,official,PASS,941,U01-S01 U01-S08 U01-S09,True,,,,False,A,True,False,False,,,,,1,0,2,mcq_full_or_key_claim_review
+claude-haiku,OFF-Q06,official,PASS,912,U01-S08,True,,,,False,C,True,False,False,,,,,1,0,2,mcq_full_or_key_claim_review
+claude-haiku,OFF-Q07,official,PASS,975,U02-S03 U03-S04 U04-S02,True,,,,False,C,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+claude-haiku,OFF-Q08,official,PASS,1127,U04-S07,True,,,,False,A,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+claude-haiku,OFF-Q09,official,PASS,870,U02-S03 U02-S05,True,,,,False,A,True,False,False,,,,,1,0,2,mcq_full_or_key_claim_review
+claude-haiku,OFF-Q10,official,PASS,987,U04-S10 U05-S08,True,,,,False,C,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+claude-haiku,OFF-Q11,official,PASS,801,U02-S03 U04-S01 U04-S04,True,,,,False,DE,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+claude-haiku,OFF-Q12,official,PASS,788,U02-S08 U03-S05 U03-S07,True,,,,False,C,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+claude-haiku,OFF-Q13,official,PASS,830,U04-S08,True,,,,False,B,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+claude-haiku,OFF-Q14,official,PASS,677,U05-S02,True,,,,True,A,True,False,False,,,,,1,0,2,mcq_existing_full
+claude-haiku,OFF-Q15,official,PASS,745,U01-S01 U01-S08,True,,,,False,C,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+claude-haiku,OFF-Q16,official,PASS,880,U03-S05 U03-S06,True,,,,False,D,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+claude-haiku,OFF-Q17,official,PASS,825,U01-S09 U04-S06,True,,,,False,C,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+claude-haiku,OFF-Q18,official,PASS,965,U05-S02 U05-S04 U05-S05,True,,,,False,D,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+claude-haiku,OFF-Q19,official,PASS,816,U01-S03,True,,,,False,B,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+claude-haiku,OFF-Q20,official,PASS,1004,U02-S02,True,,,,False,B,True,True,False,,,,,1,1,2,mcq_full_or_key_claim_review
+claude-sonnet,MX-Q01,mock,PASS,971,U01-S07,True,,True,True,False,B,True,True,False,,,,,2,0,2,mcq_existing_full
+claude-sonnet,MX-Q02,mock,PASS,1102,U04-S06,True,,True,True,False,D,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+claude-sonnet,MX-Q03,mock,PASS,1282,U02-S04 U02-S10,True,,True,True,False,C,True,True,False,,,,,1,1,2,mcq_full_or_key_claim_review
+claude-sonnet,MX-Q04,mock,PASS,991,U03-S08,True,,True,True,False,A,True,True,False,,,,,1,1,2,mcq_full_or_key_claim_review
+claude-sonnet,MX-Q05,mock,PASS,1016,U01-S03 U01-S04,True,,True,True,False,A,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+claude-sonnet,MX-Q06,mock,PASS,1064,U01-S07 U05-S09,True,,True,True,False,C,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+claude-sonnet,MX-Q07,mock,PASS,989,U02-S03 U02-S04,True,,True,True,False,A,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+claude-sonnet,MX-Q08,mock,PASS,1251,U02-S03 U02-S04 U02-S05,True,,True,True,True,B,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+claude-sonnet,MX-Q09,mock,PASS,1298,U02-S10 U03-S07,True,,True,True,True,C,True,True,False,,,,,1,1,2,mcq_full_or_key_claim_review
+claude-sonnet,MX-Q10,mock,PASS,1189,U02-S01 U02-S08,True,,True,True,False,C,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+claude-sonnet,MX-Q11,mock,PASS,1030,U02-S04 U02-S05 U02-S06,True,,True,True,False,A,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+claude-sonnet,MX-Q12,mock,PASS,1164,U03-S08 U03-S10,True,,True,True,False,D,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+claude-sonnet,MX-Q13,mock,PASS,809,U03-S02,True,,True,True,True,B,False,True,False,,,,,1,1,1,mcq_full_or_key_claim_review
+claude-sonnet,MX-Q14,mock,PASS,1298,U03-S04 U04-S02 U04-S04,True,,True,True,True,A,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+claude-sonnet,MX-Q15,mock,PASS,1225,U01-S01 U01-S09,True,,True,True,False,C,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+claude-sonnet,MX-Q16,mock,PASS,1105,U03-S07,True,,True,True,False,B,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+claude-sonnet,MX-Q17,mock,PASS,1128,U03-S07 U03-S08,True,,True,True,False,C,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+claude-sonnet,MX-Q18,mock,PASS,913,U03-S08,True,,True,True,False,D,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+claude-sonnet,MX-Q19,mock,PASS,995,U04-S03 U04-S06,True,,True,True,False,D,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+claude-sonnet,MX-Q20,mock,PASS,1036,U04-S04 U04-S05,True,,True,True,False,A,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+claude-sonnet,MX-Q21,mock,PASS,1001,U04-S07 U04-S08,True,,True,True,False,C,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+claude-sonnet,MX-Q22,mock,PASS,1258,U04-S08,True,,True,True,False,B,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+claude-sonnet,MX-Q23,mock,PASS,1326,U01-S06 U04-S10,True,,True,True,True,B,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+claude-sonnet,MX-Q24,mock,PASS,903,U04-S09,True,,True,True,False,A,True,True,False,,,,,1,1,2,mcq_full_or_key_claim_review
+claude-sonnet,MX-Q25,mock,PASS,1035,U05-S04 U05-S05,True,,True,True,False,D,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+claude-sonnet,MX-Q26,mock,PASS,1018,U05-S05,True,,True,True,False,B,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+claude-sonnet,MX-Q27,mock,PASS,1260,U01-S06 U05-S05,True,,False,False,True,C,True,True,False,,,,,1,0,2,mcq_existing_full
+claude-sonnet,MX-Q28,mock,PASS,1041,U04-S06 U05-S05 U05-S07,True,,True,True,False,D,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+claude-sonnet,MX-Q29,mock,PASS,891,U05-S09 U05-S10,True,,True,True,False,A,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+claude-sonnet,MX-Q30,mock,PASS,844,U02-S02 U04-S04 U05-S01,True,,True,True,False,B,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+claude-sonnet,U01-E01,essay,PASS,701,U01-S05,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+claude-sonnet,U01-E02,essay,PASS,929,U01-S01 U01-S08 U01-S09,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+claude-sonnet,U02-E01,essay,PASS,861,U02-S03 U02-S04,True,,True,True,False,,,,,5,1,2,,,,,essay_existing
+claude-sonnet,U02-E02,essay,PASS,728,U02-S07,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+claude-sonnet,U03-E01,essay,PASS,1188,U03-S03 U03-S04,True,,True,True,False,,,,,5,1,2,"로드밸런서 없으면 새 서버에 요청 전달 불가, 두 기능만으로 완전한 고가용성 단정",,,,essay_existing
+claude-sonnet,U03-E02,essay,PASS,894,U03-S08 U03-S09,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+claude-sonnet,U04-E01,essay,PASS,991,U03-S04 U04-S02 U04-S03,True,,True,True,False,,,,,5,1,2,AZ 두 개 배치만으로 무중단을 단정,,,,essay_existing
+claude-sonnet,U04-E02,essay,PASS,960,U04-S04 U04-S05,True,,True,True,False,,,,,5,1,2,,,,,essay_existing
+claude-sonnet,U05-E01,essay,PASS,709,U05-S03 U05-S04,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+claude-sonnet,U05-E02,essay,PASS,910,U05-S04 U05-S05,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+claude-sonnet,OFF-Q01,official,PASS,1062,U03-S03,True,,,,True,D,True,False,False,,,,,1,0,2,mcq_existing_full
+claude-sonnet,OFF-Q02,official,PASS,795,U05-S08,True,,,,False,B,True,False,False,,,,,2,0,2,mcq_full_or_key_claim_review
+claude-sonnet,OFF-Q03,official,PASS,948,U02-S02,True,,,,False,A,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+claude-sonnet,OFF-Q04,official,PASS,831,U03-S05,True,,,,False,B,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+claude-sonnet,OFF-Q05,official,PASS,1063,U01-S08 U01-S09,True,,,,False,A,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+claude-sonnet,OFF-Q06,official,PASS,1089,U01-S08 U02-S02,True,,,,True,C,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+claude-sonnet,OFF-Q07,official,PASS,757,U02-S03 U03-S04 U04-S02,True,,,,False,C,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+claude-sonnet,OFF-Q08,official,PASS,852,U04-S07,True,,,,False,A,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+claude-sonnet,OFF-Q09,official,PASS,1029,U02-S03 U02-S05 U04-S08,True,,,,False,A,True,False,False,,,,,1,0,2,mcq_full_or_key_claim_review
+claude-sonnet,OFF-Q10,official,PASS,1062,U04-S10 U05-S08,True,,,,False,C,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+claude-sonnet,OFF-Q11,official,PASS,931,U04-S01 U04-S04,True,,,,True,DE,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+claude-sonnet,OFF-Q12,official,PASS,871,U02-S08,True,,,,False,C,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+claude-sonnet,OFF-Q13,official,PASS,1015,U04-S08,True,,,,False,B,True,True,False,,,,,1,1,2,mcq_full_or_key_claim_review
+claude-sonnet,OFF-Q14,official,PASS,813,U05-S02,True,,,,True,A,True,False,False,,,,,1,0,2,mcq_existing_full
+claude-sonnet,OFF-Q15,official,PASS,812,U01-S01 U01-S08,True,,,,False,C,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+claude-sonnet,OFF-Q16,official,PASS,862,U03-S03 U03-S05 U03-S06,True,,,,False,D,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+claude-sonnet,OFF-Q17,official,PASS,866,U01-S09,True,,,,False,C,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+claude-sonnet,OFF-Q18,official,PASS,1027,U05-S02 U05-S04 U05-S05,True,,,,False,D,True,False,False,,,,,1,0,2,mcq_full_or_key_claim_review
+claude-sonnet,OFF-Q19,official,PASS,978,U01-S03,True,,,,False,B,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+claude-sonnet,OFF-Q20,official,PASS,967,U02-S02 U02-S09,True,,,,False,B,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+tutor-openai,MX-Q01,mock,PASS,1256,U01-S07,True,,True,True,True,B,True,True,False,,,,,2,0,1,mcq_existing_full
+tutor-openai,MX-Q02,mock,PASS,1419,U04-S03 U04-S06,True,,True,True,False,D,True,True,False,,,,,2,0,1,mcq_full_or_key_claim_review
+tutor-openai,MX-Q03,mock,PASS,1430,U02-S04 U02-S10,True,,True,True,False,C,True,True,False,,,,,1,0,1,mcq_full_or_key_claim_review
+tutor-openai,MX-Q04,mock,PASS,1194,U03-S01 U03-S08,True,,True,True,True,A,True,True,False,,,,,2,0,1,mcq_full_or_key_claim_review
+tutor-openai,MX-Q05,mock,PASS,1178,U01-S03 U01-S04,True,,True,True,False,A,True,True,False,,,,,2,0,1,mcq_full_or_key_claim_review
+tutor-openai,MX-Q06,mock,PASS,1349,U05-S09,True,,True,True,True,C,True,True,False,,,,,1,0,1,mcq_full_or_key_claim_review
+tutor-openai,MX-Q07,mock,PASS,1061,U02-S03 U02-S04,True,,True,True,True,A,True,True,False,,,,,2,0,1,mcq_full_or_key_claim_review
+tutor-openai,MX-Q08,mock,PASS,1373,U02-S03 U02-S04 U02-S05,True,,True,True,False,B,True,True,False,,,,,2,0,1,mcq_full_or_key_claim_review
+tutor-openai,MX-Q09,mock,PASS,1132,U02-S10 U03-S05 U03-S07,True,,True,True,True,C,True,True,False,,,,,1,0,1,mcq_full_or_key_claim_review
+tutor-openai,MX-Q10,mock,PASS,1979,U02-S01 U02-S08 U03-S05,True,,True,True,True,C,True,True,False,,,,,1,0,1,mcq_full_or_key_claim_review
+tutor-openai,MX-Q11,mock,PASS,1492,U02-S04 U02-S05 U02-S06,True,,True,True,False,A,True,True,False,,,,,2,0,1,mcq_full_or_key_claim_review
+tutor-openai,MX-Q12,mock,PASS,1637,U03-S08 U03-S10,True,,True,True,True,D,True,True,False,,,,,1,0,1,mcq_full_or_key_claim_review
+tutor-openai,MX-Q13,mock,PASS,947,U03-S02,True,,True,True,False,D,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+tutor-openai,MX-Q14,mock,PASS,1668,U03-S04 U04-S02 U04-S04,True,,True,True,True,A,True,True,False,,,,,1,0,1,mcq_full_or_key_claim_review
+tutor-openai,MX-Q15,mock,PASS,1760,U01-S01 U01-S09,True,,True,True,True,C,True,True,False,,,,,2,0,1,mcq_full_or_key_claim_review
+tutor-openai,MX-Q16,mock,PASS,1496,U03-S05 U03-S07,True,,True,True,True,B,True,True,False,,,,,1,0,1,mcq_full_or_key_claim_review
+tutor-openai,MX-Q17,mock,PASS,1482,U03-S07 U03-S08 U03-S10,True,,True,True,True,C,True,True,False,,,,,1,0,1,mcq_full_or_key_claim_review
+tutor-openai,MX-Q18,mock,PASS,1104,U03-S08,True,,True,True,True,D,True,True,False,,,,,2,0,1,mcq_full_or_key_claim_review
+tutor-openai,MX-Q19,mock,PASS,1019,U04-S02 U04-S03 U04-S06,True,,True,True,False,D,True,True,False,,,,,2,0,1,mcq_full_or_key_claim_review
+tutor-openai,MX-Q20,mock,PASS,1069,U04-S04 U04-S05,True,,True,True,False,A,True,True,False,,,,,2,0,1,mcq_full_or_key_claim_review
+tutor-openai,MX-Q21,mock,PASS,1673,U04-S01 U04-S07 U04-S08,True,,True,True,False,C,True,True,False,,,,,2,0,1,mcq_full_or_key_claim_review
+tutor-openai,MX-Q22,mock,PASS,1063,U04-S08,True,,True,True,False,B,True,True,False,,,,,2,0,1,mcq_full_or_key_claim_review
+tutor-openai,MX-Q23,mock,PASS,1316,U01-S06 U04-S10,True,,True,True,True,B,True,True,False,,,,,1,0,1,mcq_full_or_key_claim_review
+tutor-openai,MX-Q24,mock,PASS,1043,U04-S09,True,,True,True,False,A,True,True,False,,,,,2,0,1,mcq_full_or_key_claim_review
+tutor-openai,MX-Q25,mock,PASS,1106,U05-S04 U05-S05 U05-S07,True,,True,True,False,D,True,True,False,,,,,2,0,1,mcq_full_or_key_claim_review
+tutor-openai,MX-Q26,mock,PASS,1379,U05-S05,True,,True,True,False,B,True,True,False,,,,,2,0,1,mcq_full_or_key_claim_review
+tutor-openai,MX-Q27,mock,PASS,1395,U01-S06 U05-S05,True,,False,False,True,C,True,True,False,,,,,1,0,1,mcq_existing_full
+tutor-openai,MX-Q28,mock,PASS,1078,U04-S06 U05-S05 U05-S07,True,,True,True,False,D,True,True,False,,,,,2,0,1,mcq_full_or_key_claim_review
+tutor-openai,MX-Q29,mock,PASS,1031,U05-S09 U05-S10,True,,True,True,False,A,True,True,False,,,,,2,0,1,mcq_full_or_key_claim_review
+tutor-openai,MX-Q30,mock,PASS,593,U02-S02 U04-S04 U05-S01,True,,True,True,False,B,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+tutor-openai,U01-E01,essay,PASS,551,U01-S05,True,,True,True,False,,,,,5,2,1,,,,,essay_existing
+tutor-openai,U01-E02,essay,PASS,654,U01-S01 U01-S08 U01-S09,True,,True,True,False,,,,,5,2,1,,,,,essay_existing
+tutor-openai,U02-E01,essay,PASS,770,U02-S03 U02-S04,True,,True,True,False,,,,,5,2,1,,,,,essay_existing
+tutor-openai,U02-E02,essay,PASS,628,U02-S07,True,,True,True,False,,,,,5,2,1,,,,,essay_existing
+tutor-openai,U03-E01,essay,PASS,933,U03-S03 U03-S04,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+tutor-openai,U03-E02,essay,PASS,804,U03-S08 U03-S09,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+tutor-openai,U04-E01,essay,PASS,1122,U03-S04 U04-S02 U04-S03,True,,True,True,False,,,,,5,2,1,,,,,essay_existing
+tutor-openai,U04-E02,essay,PASS,1200,U04-S04 U04-S05,True,,True,True,False,,,,,5,2,1,,,,,essay_existing
+tutor-openai,U05-E01,essay,PASS,505,U05-S03 U05-S04,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+tutor-openai,U05-E02,essay,PASS,579,U05-S04 U05-S05,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+tutor-openai,OFF-Q01,official,PASS,634,U03-S03,True,,,,True,,False,False,True,,,,,2,0,1,mcq_existing_full
+tutor-openai,OFF-Q02,official,PASS,873,U04-S10 U05-S08,True,,,,True,B,True,True,False,,,,,2,0,1,mcq_full_or_key_claim_review
+tutor-openai,OFF-Q03,official,PASS,1264,U02-S02,True,,,,True,A,True,True,False,,,,,1,0,1,mcq_full_or_key_claim_review
+tutor-openai,OFF-Q04,official,PASS,1357,U03-S03 U03-S05,True,,,,True,B,True,True,False,,,,,2,0,1,mcq_full_or_key_claim_review
+tutor-openai,OFF-Q05,official,PASS,1054,U01-S01 U01-S08 U01-S09,True,,,,True,A,True,True,False,,,,,2,0,1,mcq_full_or_key_claim_review
+tutor-openai,OFF-Q06,official,PASS,1405,U01-S08 U02-S02,True,,,,True,B,False,True,False,,,,,1,0,1,mcq_full_or_key_claim_review
+tutor-openai,OFF-Q07,official,PASS,945,U03-S04 U04-S02,True,,,,True,C,True,True,False,,,,,2,0,1,mcq_full_or_key_claim_review
+tutor-openai,OFF-Q08,official,PASS,1143,U04-S01 U04-S07,True,,,,True,A,True,True,False,,,,,1,0,1,mcq_full_or_key_claim_review
+tutor-openai,OFF-Q09,official,PASS,1401,U02-S03 U02-S05,True,,,,False,A,True,True,False,,,,,1,0,1,mcq_full_or_key_claim_review
+tutor-openai,OFF-Q10,official,PASS,1106,U04-S10 U05-S08,True,,,,True,C,True,True,False,,,,,2,0,1,mcq_full_or_key_claim_review
+tutor-openai,OFF-Q11,official,PASS,1705,U04-S01 U04-S04,True,,,,True,DE,True,True,False,,,,,2,0,1,mcq_full_or_key_claim_review
+tutor-openai,OFF-Q12,official,PASS,1209,U02-S08,True,,,,True,C,True,True,False,,,,,2,0,1,mcq_full_or_key_claim_review
+tutor-openai,OFF-Q13,official,PASS,1560,U04-S07 U04-S08,True,,,,True,B,True,True,False,,,,,2,0,1,mcq_full_or_key_claim_review
+tutor-openai,OFF-Q14,official,PASS,923,U05-S02,True,,,,True,D,False,True,False,,,,,1,0,1,mcq_existing_full
+tutor-openai,OFF-Q15,official,PASS,974,U01-S01 U01-S08,True,,,,False,C,True,True,False,,,,,2,0,1,mcq_full_or_key_claim_review
+tutor-openai,OFF-Q16,official,PASS,938,U03-S03 U03-S05 U03-S06,True,,,,True,D,True,True,False,,,,,2,0,1,mcq_full_or_key_claim_review
+tutor-openai,OFF-Q17,official,PASS,1112,U01-S06 U01-S09 U04-S06,True,,,,True,C,True,True,False,,,,,2,0,1,mcq_full_or_key_claim_review
+tutor-openai,OFF-Q18,official,PASS,1600,U05-S02 U05-S04 U05-S05,True,,,,False,D,True,True,False,,,,,2,0,1,mcq_full_or_key_claim_review
+tutor-openai,OFF-Q19,official,PASS,1245,U01-S03,True,,,,True,B,True,True,False,,,,,2,0,1,mcq_full_or_key_claim_review
+tutor-openai,OFF-Q20,official,PASS,1604,U02-S02 U02-S09,True,,,,True,B,True,True,False,,,,,1,0,1,mcq_full_or_key_claim_review
+gpt-6-luna,MX-Q01,mock,PASS,552,U01-S07,True,,True,True,False,B,True,True,False,,,,,2,0,2,mcq_existing_full
+gpt-6-luna,MX-Q02,mock,PASS,345,U04-S03 U04-S06,True,,True,True,False,D,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6-luna,MX-Q03,mock,PASS,454,U02-S04 U02-S10,True,,True,True,True,C,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6-luna,MX-Q04,mock,PASS,524,U03-S01 U03-S08,True,,True,True,False,A,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6-luna,MX-Q05,mock,PASS,233,U01-S03 U01-S04,True,,True,True,False,A,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6-luna,MX-Q06,mock,PASS,423,U05-S09,True,,True,True,True,C,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+gpt-6-luna,MX-Q07,mock,PASS,342,U02-S03 U02-S04,True,,True,True,False,A,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6-luna,MX-Q08,mock,PASS,456,U02-S03 U02-S04 U02-S05,True,,True,True,False,B,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6-luna,MX-Q09,mock,PASS,428,U02-S10 U03-S07,True,,True,True,True,C,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+gpt-6-luna,MX-Q10,mock,PASS,378,U02-S08,True,,True,True,True,C,True,False,False,,,,,1,0,2,mcq_full_or_key_claim_review
+gpt-6-luna,MX-Q11,mock,PASS,487,U02-S04 U02-S05 U02-S06,True,,True,True,True,A,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6-luna,MX-Q12,mock,PASS,478,U03-S10,True,,True,True,True,D,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+gpt-6-luna,MX-Q13,mock,PASS,215,U03-S02,True,,True,True,False,D,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6-luna,MX-Q14,mock,PASS,337,U03-S04 U04-S02 U04-S04,True,,True,True,True,A,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+gpt-6-luna,MX-Q15,mock,PASS,328,U01-S01 U01-S09 U02-S04,True,,True,True,True,C,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6-luna,MX-Q16,mock,PASS,300,U03-S07,True,,True,True,False,B,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+gpt-6-luna,MX-Q17,mock,PASS,367,U03-S08,True,,True,True,True,C,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+gpt-6-luna,MX-Q18,mock,PASS,328,U03-S08,True,,True,True,False,D,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6-luna,MX-Q19,mock,PASS,418,U04-S02 U04-S03 U04-S06,True,,True,True,False,D,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6-luna,MX-Q20,mock,PASS,276,U04-S04 U04-S05,True,,True,True,False,A,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6-luna,MX-Q21,mock,PASS,572,U04-S07 U04-S08,True,,True,True,False,C,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6-luna,MX-Q22,mock,PASS,392,U04-S08,True,,True,True,False,B,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6-luna,MX-Q23,mock,PASS,558,U01-S06 U04-S10,True,,True,True,True,B,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+gpt-6-luna,MX-Q24,mock,PASS,231,U04-S09,True,,True,True,False,A,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6-luna,MX-Q25,mock,PASS,263,U05-S04 U05-S05,True,,True,True,False,D,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6-luna,MX-Q26,mock,PASS,413,U05-S05,True,,True,True,False,B,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6-luna,MX-Q27,mock,PASS,195,U01-S06 U05-S05,True,,False,False,True,,False,False,True,,,,,2,0,2,mcq_existing_full
+gpt-6-luna,MX-Q28,mock,PASS,367,U04-S06 U05-S05 U05-S07,True,,True,True,False,D,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6-luna,MX-Q29,mock,PASS,284,U05-S09 U05-S10,True,,True,True,False,A,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6-luna,MX-Q30,mock,PASS,270,U02-S02 U04-S04 U05-S01,True,,True,True,False,B,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6-luna,U01-E01,essay,PASS,176,U01-S05,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+gpt-6-luna,U01-E02,essay,PASS,282,U01-S01 U01-S08 U01-S09,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+gpt-6-luna,U02-E01,essay,PASS,262,U02-S03 U02-S04,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+gpt-6-luna,U02-E02,essay,PASS,242,U02-S07,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+gpt-6-luna,U03-E01,essay,PASS,288,U03-S03 U03-S04,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+gpt-6-luna,U03-E02,essay,PASS,446,U03-S08 U03-S09,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+gpt-6-luna,U04-E01,essay,PASS,411,U03-S04 U04-S02 U04-S03,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+gpt-6-luna,U04-E02,essay,PASS,480,U04-S04 U04-S05,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+gpt-6-luna,U05-E01,essay,PASS,226,U05-S03 U05-S04,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+gpt-6-luna,U05-E02,essay,PASS,270,U05-S04 U05-S05,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+gpt-6-luna,OFF-Q01,official,PASS,177,U03-S03,True,,,,True,,False,False,True,,,,,2,0,2,mcq_existing_full
+gpt-6-luna,OFF-Q02,official,PASS,233,U04-S10 U05-S08,True,,,,False,B,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6-luna,OFF-Q03,official,PASS,193,U02-S02,True,,,,True,A,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+gpt-6-luna,OFF-Q04,official,PASS,385,U03-S02 U03-S03 U03-S05,True,,,,True,B,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6-luna,OFF-Q05,official,PASS,519,U01-S01 U01-S08 U01-S09,True,,,,True,A,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6-luna,OFF-Q06,official,PASS,278,U01-S08 U02-S02,True,,,,True,,False,False,True,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6-luna,OFF-Q07,official,PASS,399,U03-S04 U04-S02,True,,,,False,C,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6-luna,OFF-Q08,official,PASS,308,U04-S07,True,,,,True,,False,False,True,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6-luna,OFF-Q09,official,PASS,297,U02-S03 U02-S05,True,,,,True,A,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+gpt-6-luna,OFF-Q10,official,PASS,412,U04-S10 U05-S08,True,,,,False,C,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6-luna,OFF-Q11,official,PASS,376,U04-S01 U04-S04,True,,,,True,DE,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6-luna,OFF-Q12,official,PASS,223,U02-S08,True,,,,False,C,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6-luna,OFF-Q13,official,PASS,386,U04-S07 U04-S08,True,,,,True,B,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6-luna,OFF-Q14,official,PASS,359,U05-S02,True,,,,True,D,False,True,False,,,,,1,0,2,mcq_existing_full
+gpt-6-luna,OFF-Q15,official,PASS,476,U01-S01 U01-S08,True,,,,True,C,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6-luna,OFF-Q16,official,PASS,381,U03-S03 U03-S05 U03-S06,True,,,,True,D,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6-luna,OFF-Q17,official,PASS,286,U01-S09,True,,,,True,C,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6-luna,OFF-Q18,official,PASS,408,U05-S02 U05-S04 U05-S05,True,,,,False,D,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+gpt-6-luna,OFF-Q19,official,PASS,393,U01-S03,True,,,,True,B,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6-luna,OFF-Q20,official,PASS,359,U02-S02 U02-S05 U02-S09,True,,,,True,,False,False,True,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,MX-Q01,mock,PASS,389,U01-S07,True,,True,True,False,B,True,True,False,,,,,2,0,2,mcq_existing_full
+gpt-6.1-terra,MX-Q02,mock,PASS,372,U04-S03 U04-S06,True,,True,True,False,D,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,MX-Q03,mock,PASS,485,U02-S04 U02-S10,True,,True,True,True,C,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,MX-Q04,mock,PASS,444,U03-S01 U03-S08,True,,True,True,True,A,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,MX-Q05,mock,PASS,340,U01-S03 U01-S04,True,,True,True,False,A,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,MX-Q06,mock,PASS,263,U05-S09,True,,True,True,True,C,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,MX-Q07,mock,PASS,433,U02-S03 U02-S04,True,,True,True,False,A,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,MX-Q08,mock,PASS,474,U02-S03 U02-S04 U02-S05,True,,True,True,True,B,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,MX-Q09,mock,PASS,422,U02-S10 U03-S07,True,,True,True,True,C,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,MX-Q10,mock,PASS,324,U02-S08,True,,True,True,True,C,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,MX-Q11,mock,PASS,477,U02-S04 U02-S05 U02-S06,True,,True,True,False,A,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,MX-Q12,mock,PASS,366,U03-S10,True,,True,True,True,D,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,MX-Q13,mock,PASS,254,U03-S02,True,,True,True,False,D,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,MX-Q14,mock,PASS,418,U03-S04 U04-S02 U04-S04,True,,True,True,True,A,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,MX-Q15,mock,PASS,305,U01-S09,True,,True,True,True,C,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,MX-Q16,mock,PASS,243,U03-S07,True,,True,True,True,B,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,MX-Q17,mock,PASS,234,U03-S08,True,,True,True,True,,False,False,True,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,MX-Q18,mock,PASS,367,U03-S08,True,,True,True,False,D,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,MX-Q19,mock,PASS,378,U04-S03 U04-S06,True,,True,True,False,D,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,MX-Q20,mock,PASS,333,U04-S04 U04-S05,True,,True,True,False,A,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,MX-Q21,mock,PASS,350,U04-S07,True,,True,True,False,C,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,MX-Q22,mock,PASS,484,U04-S08,True,,True,True,False,B,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,MX-Q23,mock,PASS,372,U01-S06 U04-S10,True,,True,True,True,B,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,MX-Q24,mock,PASS,286,U04-S09,True,,True,True,False,A,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,MX-Q25,mock,PASS,310,U05-S04 U05-S05 U05-S07,True,,True,True,False,D,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,MX-Q26,mock,PASS,317,U05-S05,True,,True,True,False,B,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,MX-Q27,mock,PASS,306,U01-S06 U01-S07,True,,False,False,True,,False,False,True,,,,,2,0,2,mcq_existing_full
+gpt-6.1-terra,MX-Q28,mock,PASS,400,U04-S06 U05-S05 U05-S07,True,,True,True,False,D,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,MX-Q29,mock,PASS,292,U05-S09 U05-S10,True,,True,True,False,A,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,MX-Q30,mock,PASS,316,U02-S02 U04-S04 U05-S01,True,,True,True,False,B,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,U01-E01,essay,PASS,163,U01-S05,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+gpt-6.1-terra,U01-E02,essay,PASS,240,U01-S09,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+gpt-6.1-terra,U02-E01,essay,PASS,263,U02-S03 U02-S04,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+gpt-6.1-terra,U02-E02,essay,PASS,223,U02-S07,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+gpt-6.1-terra,U03-E01,essay,PASS,394,U03-S03 U03-S04,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+gpt-6.1-terra,U03-E02,essay,PASS,360,U03-S08 U03-S09,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+gpt-6.1-terra,U04-E01,essay,PASS,530,U03-S04 U04-S02 U04-S03,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+gpt-6.1-terra,U04-E02,essay,PASS,355,U04-S04 U04-S05,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+gpt-6.1-terra,U05-E01,essay,PASS,163,U05-S04,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+gpt-6.1-terra,U05-E02,essay,PASS,274,U05-S04 U05-S05,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+gpt-6.1-terra,OFF-Q01,official,PASS,245,U03-S03,True,,,,True,D,True,False,False,,,,,2,0,2,mcq_existing_full
+gpt-6.1-terra,OFF-Q02,official,PASS,277,U04-S10 U05-S08,True,,,,True,B,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,OFF-Q03,official,PASS,188,U02-S02,True,,,,True,,False,False,True,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,OFF-Q04,official,PASS,356,U03-S02 U03-S05,True,,,,True,B,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,OFF-Q05,official,PASS,455,U01-S01 U01-S08 U01-S09,True,,,,True,A,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,OFF-Q06,official,PASS,256,U01-S08 U02-S02,True,,,,True,,False,False,True,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,OFF-Q07,official,PASS,385,U03-S04 U04-S02,True,,,,True,C,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,OFF-Q08,official,PASS,272,U04-S07,True,,,,True,A,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,OFF-Q09,official,PASS,211,U02-S05,True,,,,True,,False,False,True,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,OFF-Q10,official,PASS,359,U05-S08,True,,,,False,C,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,OFF-Q11,official,PASS,334,U04-S01 U04-S04,True,,,,True,DE,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,OFF-Q12,official,PASS,299,U02-S08,True,,,,True,C,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,OFF-Q13,official,PASS,354,U04-S07 U04-S08,True,,,,True,B,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,OFF-Q14,official,PASS,180,U05-S02,True,,,,True,,False,False,True,,,,,2,0,2,mcq_existing_full
+gpt-6.1-terra,OFF-Q15,official,PASS,440,U01-S01 U01-S08,True,,,,True,C,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,OFF-Q16,official,PASS,531,U03-S05 U03-S06,True,,,,True,D,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,OFF-Q17,official,PASS,479,U01-S09,True,,,,True,C,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,OFF-Q18,official,PASS,517,U05-S02 U05-S04 U05-S05,True,,,,True,D,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,OFF-Q19,official,PASS,323,U01-S03,True,,,,True,,False,False,True,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.1-terra,OFF-Q20,official,PASS,326,U02-S02,True,,,,True,,False,False,True,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,MX-Q01,mock,PASS,596,U01-S07,True,,True,True,False,B,True,True,False,,,,,2,0,2,mcq_existing_full
+gpt-6.2-sol,MX-Q02,mock,PASS,506,U04-S03 U04-S06,True,,True,True,False,D,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,MX-Q03,mock,PASS,677,U02-S04 U02-S10,True,,True,True,True,C,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,MX-Q04,mock,PASS,574,U03-S01 U03-S08,True,,True,True,False,A,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,MX-Q05,mock,PASS,419,U01-S03 U01-S04,True,,True,True,False,A,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,MX-Q06,mock,PASS,498,U05-S09,True,,True,True,True,C,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,MX-Q07,mock,PASS,441,U02-S03 U02-S04,True,,True,True,False,A,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,MX-Q08,mock,PASS,421,U02-S03 U02-S04 U02-S05,True,,True,True,False,B,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,MX-Q09,mock,PASS,571,U02-S10 U03-S07,True,,True,True,False,C,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,MX-Q10,mock,PASS,437,U02-S01 U02-S08,True,,True,True,True,C,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,MX-Q11,mock,PASS,601,U02-S04 U02-S05 U02-S06,True,,True,True,False,A,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,MX-Q12,mock,PASS,586,U03-S08 U03-S10,True,,True,True,True,D,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,MX-Q13,mock,PASS,310,U03-S02,True,,True,True,False,D,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,MX-Q14,mock,PASS,533,U03-S04 U04-S02 U04-S04,True,,True,True,True,A,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,MX-Q15,mock,PASS,524,U01-S01 U01-S09,True,,True,True,False,C,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,MX-Q16,mock,PASS,495,U03-S07,True,,True,True,True,B,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,MX-Q17,mock,PASS,648,U03-S08,True,,True,True,True,C,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,MX-Q18,mock,PASS,409,U03-S08,True,,True,True,False,D,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,MX-Q19,mock,PASS,467,U04-S02 U04-S03 U04-S06,True,,True,True,False,D,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,MX-Q20,mock,PASS,417,U04-S04 U04-S05,True,,True,True,False,A,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,MX-Q21,mock,PASS,543,U04-S07 U04-S08,True,,True,True,False,C,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,MX-Q22,mock,PASS,510,U04-S08,True,,True,True,False,B,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,MX-Q23,mock,PASS,627,U01-S06 U04-S10,True,,True,True,False,B,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,MX-Q24,mock,PASS,320,U04-S09,True,,True,True,False,A,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,MX-Q25,mock,PASS,417,U05-S04 U05-S05 U05-S07,True,,True,True,False,D,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,MX-Q26,mock,PASS,409,U05-S05,True,,True,True,False,B,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,MX-Q27,mock,PASS,433,U01-S06 U05-S05,True,,False,False,True,C,True,True,False,,,,,1,0,2,mcq_existing_full
+gpt-6.2-sol,MX-Q28,mock,PASS,479,U04-S06 U05-S05 U05-S07,True,,True,True,False,D,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,MX-Q29,mock,PASS,374,U05-S09 U05-S10,True,,True,True,False,A,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,MX-Q30,mock,PASS,424,U02-S02 U04-S04 U05-S01,True,,True,True,False,B,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,U01-E01,essay,PASS,221,U01-S05,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+gpt-6.2-sol,U01-E02,essay,PASS,341,U01-S01 U01-S08 U01-S09,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+gpt-6.2-sol,U02-E01,essay,PASS,328,U02-S03 U02-S04,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+gpt-6.2-sol,U02-E02,essay,PASS,346,U02-S07,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+gpt-6.2-sol,U03-E01,essay,PASS,416,U03-S03 U03-S04,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+gpt-6.2-sol,U03-E02,essay,PASS,377,U03-S08 U03-S09,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+gpt-6.2-sol,U04-E01,essay,PASS,529,U03-S04 U04-S02 U04-S03,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+gpt-6.2-sol,U04-E02,essay,PASS,428,U04-S04 U04-S05,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+gpt-6.2-sol,U05-E01,essay,PASS,269,U05-S03 U05-S04,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+gpt-6.2-sol,U05-E02,essay,PASS,383,U05-S04 U05-S05,True,,True,True,False,,,,,5,2,2,,,,,essay_existing
+gpt-6.2-sol,OFF-Q01,official,PASS,367,U03-S03,True,,,,True,D,True,True,False,,,,,1,0,2,mcq_existing_full
+gpt-6.2-sol,OFF-Q02,official,PASS,400,U04-S10 U05-S08,True,,,,False,B,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,OFF-Q03,official,PASS,371,U02-S02,True,,,,True,A,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,OFF-Q04,official,PASS,558,U03-S03 U03-S05,True,,,,True,B,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,OFF-Q05,official,PASS,639,U01-S01 U01-S08 U01-S09,True,,,,True,A,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,OFF-Q06,official,PASS,341,U01-S08 U02-S02,True,,,,True,C,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,OFF-Q07,official,PASS,534,U03-S04 U04-S02,True,,,,False,C,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,OFF-Q08,official,PASS,374,U04-S07,True,,,,True,A,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,OFF-Q09,official,PASS,411,U02-S05,True,,,,False,A,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,OFF-Q10,official,PASS,524,U04-S10 U05-S08,True,,,,False,C,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,OFF-Q11,official,PASS,322,U04-S01 U04-S04,True,,,,False,DE,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,OFF-Q12,official,PASS,331,U02-S08,True,,,,False,C,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,OFF-Q13,official,PASS,444,U04-S07 U04-S08,True,,,,False,B,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,OFF-Q14,official,PASS,338,U05-S02,True,,,,True,A,True,True,False,,,,,1,0,2,mcq_existing_full
+gpt-6.2-sol,OFF-Q15,official,PASS,524,U01-S01 U01-S08,True,,,,False,C,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,OFF-Q16,official,PASS,585,U03-S03 U03-S05 U03-S06,True,,,,False,D,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,OFF-Q17,official,PASS,492,U01-S09,True,,,,False,C,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,OFF-Q18,official,PASS,553,U05-S02 U05-S04 U05-S05,True,,,,True,D,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,OFF-Q19,official,PASS,416,U01-S03,True,,,,False,B,True,True,False,,,,,2,0,2,mcq_full_or_key_claim_review
+gpt-6.2-sol,OFF-Q20,official,PASS,567,U02-S02 U02-S09,True,,,,True,B,True,True,False,,,,,1,0,2,mcq_full_or_key_claim_review

@@ -1,6 +1,6 @@
 # LLM 모델 비교 평가 및 비용 최적화 보고서
 
-> 공개용 발췌본: 본문에는 당시 원본 자료와 실행 환경을 설명한 부분이 포함되어 있다. 공동 변경 코드, 원본 ZIP/모델, 문제은행 및 상세 실험 원문은 이 저장소에 포함하지 않는다. 수치와 검증 범위는 원본 기록을 유지했다.
+> 공개용 기술 기록: 본문은 당시 원본 프로젝트의 실험 조건 및 결과를 설명한다. 공동 작성 전체 파일, 모델 가중치·배포 ZIP, 문제은행 및 상세 원문은 제외 또는 공개용으로 요약했다. 전체 서비스 실행용 저장소가 아니다.
 
 | 항목 | 내용 |
 |---|---|
@@ -322,24 +322,24 @@ MODEL EVALUATION IMPORT: ALL DB TESTS PASS (disposable database)
 
 | 파일 | 내용 |
 |---|---|
-| `generation_benchmark_v2.zip` (비공개 원본) | 최초 5종 실험 코드 |
-| `generation_benchmark_gpt6.zip` (비공개 원본) | GPT-6 계열 3종 실험 코드 |
+| [공개용 실행 코드 발췌](evidence/llm/code/generation_benchmark_v2/) | 최초 5종 실험 코드 |
+| [공개용 실행 코드 발췌](evidence/llm/code/generation_benchmark_gpt6/) | GPT-6 계열 3종 실험 코드 |
 | `generation_results_v2.zip` (비공개 원본) | results(2).jsonl의 307회 호출 기록 및 contexts.json |
 | `generation_results_gpt6.zip` (비공개 원본) | results(1).jsonl의 180회 호출 기록 |
-| `aws_tutor_model_evaluation_rows.csv` (비공개 원본) | 최종 평가 결과 480건 |
+| [aws_tutor_model_evaluation_rows.csv](evidence/llm/aws_tutor_model_evaluation_rows.csv) | 최종 평가 결과 480건 |
 | [model_summary.json](evidence/llm/model_summary.json) | 모델별 집계 |
-| `luna_followup.zip` (비공개 원본) | 후속 질문 비교 코드 |
+| [공개용 실행 코드 발췌](evidence/llm/code/luna_followup/) | 후속 질문 비교 코드 |
 | `followup_results.zip` (비공개 원본) | 실제 응답 58건 |
-| `aws_tutor_model_eval_db_import.zip` (비공개 원본) | PostgreSQL 적재 및 검증 패키지 |
+| [공개용 실행 코드 발췌](evidence/llm/code/aws_tutor_model_eval_db_import/) | PostgreSQL 적재 및 검증 패키지 |
 
 ### 기존 GitHub 구현 및 기술 문서
 
-- `tutor.py` (비공개 원본) — 모델 선택 및 전환
-- `decisions.py` (비공개 원본) — Sol 기반 판정
-- `policy.py` (비공개 원본) — 비용 정책
-- `reserve_llm_usage.sql` (비공개 원본) — 비용 예약
+- [tutor.py](../../backend/app/ai/engine/tutor.py) — 모델 선택 및 전환
+- [decisions.py](../../backend/app/ai/engine/decisions.py) — Sol 기반 판정
+- [policy.py](../../backend/app/ai/engine/policy.py) — 비용 정책
+- [reserve_llm_usage.sql](../../backend/alembic/versions/reserve_llm_usage.sql) — 비용 예약
 - `seed-ai-models.py` (비공개 원본) — 모델·예산 등록
-- `rag_llm_evaluation.md` (비공개 원본) — 기존 평가 보고서
-- `langgraph_integration.md` (비공개 원본) — 통합 설계
+- [rag_llm_evaluation.md](rag_llm_evaluation.md) — 기존 평가 보고서
+- [langgraph_integration.md](langgraph_integration.md) — 통합 설계
 
 2026-12-28 원본 6개 파일 SHA-256 및 평가 수치 재대조, 후속 실험 비용 재산출 완료. 추가 모델 호출 및 운영 변경은 하지 않았다. 보존 자료의 민감정보 처리와 공개 시 유의사항은 [근거 자료 README](evidence/llm/README.md)를 참고한다.
