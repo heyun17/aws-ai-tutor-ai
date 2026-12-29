@@ -1,0 +1,11 @@
+.vision-monitor{color:#182c40;background:#fff;border:1px solid #d5e0e7;border-radius:12px;padding:16px;min-width:0;font-family:inherit}
+.vision-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.vision-pill{padding:5px 10px;border-radius:6px;font-size:13px;font-weight:700}.vision-pill.ok{color:#145d46;background:#e3f4e9}.vision-pill.warn{color:#92400e;background:#fff1d5}.vision-pill.neutral{color:#4b5563;background:#edf1f5}
+.vision-preview{position:relative;background:#142333;border-radius:8px;overflow:hidden;width:100%;color:white}.vision-preview video{position:absolute;width:100%;height:100%;object-fit:fill;display:block}.vision-placeholder{position:absolute;inset:0;display:grid;place-items:center;font-size:14px}.vision-overlay{position:absolute;inset:0;pointer-events:none}.vision-roi{position:absolute;box-sizing:border-box;border:2px dashed #ffc65b;background:#ffce5814}.vision-help{font-size:12px;color:#4c5e6c;line-height:1.6}.vision-error{margin:10px 0;color:#9f2c2c;font-size:13px}.vision-help button,.vision-error button{font:inherit;padding:4px 8px;margin-left:5px;cursor:pointer}.vision-monitor small{display:block}
+
+
+.vision-help button{margin:8px 0 0;padding:7px 10px}.vision-help button:disabled{cursor:not-allowed;opacity:.55}
+
+.vision-pill.away{color:#991b1b;background:#fee2e2}
+.vision-preview-away{outline:2px solid #dc2626;outline-offset:2px}
+.vision-away-warning{margin:10px 0;padding:10px 12px;border:1px solid #fca5a5;border-radius:8px;background:#fef2f2;color:#991b1b;font-size:13px;line-height:1.5}
+.vision-away-warning p{margin:4px 0 0}
