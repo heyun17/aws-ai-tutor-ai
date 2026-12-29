@@ -1,6 +1,6 @@
 # YOLO 기반 브라우저 시험 관제 시스템 설계 및 성능 검증
 
-> 공개용 발췌본: 본문에는 당시 원본 자료와 실행 환경을 설명한 부분이 포함되어 있다. 공동 변경 코드, 원본 ZIP/모델, 문제은행 및 상세 실험 원문은 이 저장소에 포함하지 않는다. 수치와 검증 범위는 원본 기록을 유지했다.
+> 공개용 기술 기록: 본문은 당시 원본 프로젝트의 실험 조건 및 결과를 설명한다. 공동 작성 전체 파일, 모델 가중치·배포 ZIP, 문제은행 및 상세 원문은 제외 또는 공개용으로 요약했다. 전체 서비스 실행용 저장소가 아니다.
 
 - 담당: 박혜윤
 - 개발 및 검증 기간: 2026-12-20~22
@@ -226,17 +226,17 @@ INT8에서는 양자화·역양자화 연산이 추가되었으며 Conv 누적 �
 
 | 자료 | 저장소 경로 |
 |---|---|
-| YOLO 모델 선정 및 재현 | `vision/README.md` (비공개 원본) |
-| 모델 3종 비교 결과 | `comparison.json` (비공개 원본) |
-| 양자화 비교 결과 | `quant_comparison.json` (비공개 원본) |
-| 고정 주기 및 프로파일링 | `fixed_rate_comparison.json` (비공개 원본) |
-| 실험 재현 코드 | `vision/scripts/` (비공개 원본) |
-| 브라우저 추론 | `frontend/src/learner/vision/` (비공개 원본) |
-| 백엔드 | `backend/app/vision/` (비공개 원본) |
-| 프론트엔드 테스트 | `frontend/tests/vision/` (비공개 원본) |
-| 백엔드 테스트 | `backend/tests/vision/` (비공개 원본) |
-| 시스템 연동 명세 | `VISION_INTEGRATION.md` (비공개 원본) |
-| 성능 비교 연동 명세 | `VISION_BENCHMARK.md` (비공개 원본) |
+| YOLO 모델 선정 및 재현 | [vision/README.md](../vision/README.md) |
+| 모델 3종 비교 결과 | [comparison.json](../vision/results/comparison.json) |
+| 양자화 비교 결과 | [quant_comparison.json](../vision/results/quant_comparison.json) |
+| 고정 주기 및 프로파일링 | [fixed_rate_comparison.json](../vision/results/fixed_rate_comparison.json) |
+| 실험 재현 코드 | [vision/scripts/](../vision/scripts/) |
+| 브라우저 추론 | [frontend/src/learner/vision/](../frontend/src/learner/vision/) |
+| 백엔드 | [backend/app/vision/](../backend/app/vision/) |
+| 프론트엔드 테스트 | [frontend/tests/vision/](../frontend/tests/vision/) |
+| 백엔드 테스트 | [backend/tests/vision/](../backend/tests/vision/) |
+| 시스템 연동 명세 | [VISION_INTEGRATION.md](VISION_INTEGRATION.md) |
+| 성능 비교 연동 명세 | [VISION_BENCHMARK.md](VISION_BENCHMARK.md) |
 
 주요 구현 PR: #26, 학생 화면 개선 PR: #30.
 
